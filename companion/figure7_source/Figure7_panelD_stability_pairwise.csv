@@ -1,0 +1,21 @@
+dataset,dataset_label,replicate_left,replicate_right,pairwise_spearman,top10_overlap
+source_repeated_oof,Source repeats,0,1,0.8775701455904502,8
+source_repeated_oof,Source repeats,0,2,0.8791415980683567,9
+source_repeated_oof,Source repeats,0,3,0.8771972045358558,8
+source_repeated_oof,Source repeats,0,4,0.8852393436874947,9
+source_repeated_oof,Source repeats,1,2,0.9047326857334109,9
+source_repeated_oof,Source repeats,1,3,0.9179561555196075,8
+source_repeated_oof,Source repeats,1,4,0.884230490321861,8
+source_repeated_oof,Source repeats,2,3,0.9366303022575685,9
+source_repeated_oof,Source repeats,2,4,0.8932241072922726,9
+source_repeated_oof,Source repeats,3,4,0.8974938042378218,8
+target_frozen_ensemble,Target frozen seeds,0,1,0.7870673665971696,7
+target_frozen_ensemble,Target frozen seeds,0,2,0.7371533509524731,7
+target_frozen_ensemble,Target frozen seeds,0,3,0.7216203982981764,8
+target_frozen_ensemble,Target frozen seeds,0,4,0.7012488753985413,6
+target_frozen_ensemble,Target frozen seeds,1,2,0.7907685785514408,7
+target_frozen_ensemble,Target frozen seeds,1,3,0.7438483529405359,7
+target_frozen_ensemble,Target frozen seeds,1,4,0.728236594914407,6
+target_frozen_ensemble,Target frozen seeds,2,3,0.7411792034279305,6
+target_frozen_ensemble,Target frozen seeds,2,4,0.7409321697249629,6
+target_frozen_ensemble,Target frozen seeds,3,4,0.7240222043543294,8

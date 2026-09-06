@@ -1,0 +1,57 @@
+drug,feature_group,state2_signed_shap_sum,feature_n
+Linagliptin,explicit_dili_cases,0.2033608444653189,1
+Linagliptin,explicit_dili_fraction,0.12540180685959332,1
+Linagliptin,other_phenotype,0.4182920041448157,21
+Linagliptin,context,0.1931454693302163,70
+Linagliptin,dynamic,0.16011956839275443,94
+Linagliptin,pv,0.016614677046900995,6
+Linagliptin,core,0.029439901036222516,3
+Bosutinib monohydrate,explicit_dili_cases,0.19132232791064716,1
+Bosutinib monohydrate,explicit_dili_fraction,0.18451335404635227,1
+Bosutinib monohydrate,other_phenotype,0.3023029644443655,21
+Bosutinib monohydrate,context,0.14586958519932472,70
+Bosutinib monohydrate,dynamic,0.1397719591810989,94
+Bosutinib monohydrate,pv,0.05181648936440123,6
+Bosutinib monohydrate,core,0.033027478763458865,3
+Trametinib dimethyl sulfoxide,explicit_dili_cases,0.19856937089881238,1
+Trametinib dimethyl sulfoxide,explicit_dili_fraction,0.1263769259699215,1
+Trametinib dimethyl sulfoxide,other_phenotype,0.28806802554920174,21
+Trametinib dimethyl sulfoxide,context,0.24407506215736147,70
+Trametinib dimethyl sulfoxide,dynamic,-0.0324172843897653,94
+Trametinib dimethyl sulfoxide,pv,-0.03697042865396856,6
+Trametinib dimethyl sulfoxide,core,0.017198127872394026,3
+Alpelisib,explicit_dili_cases,0.17993731409526176,1
+Alpelisib,explicit_dili_fraction,0.1111063092916229,1
+Alpelisib,other_phenotype,0.30777129440498885,21
+Alpelisib,context,0.27585005870703977,70
+Alpelisib,dynamic,-0.22106654575152282,94
+Alpelisib,pv,0.03396564787382292,6
+Alpelisib,core,0.027407841675795012,3
+Vortioxetine hydrobromide,explicit_dili_cases,0.20591483928964677,1
+Vortioxetine hydrobromide,explicit_dili_fraction,0.16190439514149021,1
+Vortioxetine hydrobromide,other_phenotype,0.31397010875285924,21
+Vortioxetine hydrobromide,context,0.18456052995525957,70
+Vortioxetine hydrobromide,dynamic,-0.006210454554488296,94
+Vortioxetine hydrobromide,pv,-0.20348626806873438,6
+Vortioxetine hydrobromide,core,0.0013975032757987463,3
+Remdesivir,explicit_dili_cases,0.16729925179769817,1
+Remdesivir,explicit_dili_fraction,0.1597055540824313,1
+Remdesivir,other_phenotype,0.48950376706252974,21
+Remdesivir,context,-0.11278101580587359,70
+Remdesivir,dynamic,-0.28242920460745763,94
+Remdesivir,pv,0.13922310953499764,6
+Remdesivir,core,0.04545771435924432,3
+Pomalidomide,explicit_dili_cases,0.20267179728215648,1
+Pomalidomide,explicit_dili_fraction,0.05919497972953406,1
+Pomalidomide,other_phenotype,0.25654654562984036,21
+Pomalidomide,context,-0.025081443442859452,70
+Pomalidomide,dynamic,0.08928594966933538,94
+Pomalidomide,pv,-0.28170878158419227,6
+Pomalidomide,core,0.020925589104999084,3
+Macitentan,explicit_dili_cases,0.1842217891673866,1
+Macitentan,explicit_dili_fraction,-0.20789891416259598,1
+Macitentan,other_phenotype,0.19627522183807664,21
+Macitentan,context,-0.3090440567726615,70
+Macitentan,dynamic,0.08197644274486322,94
+Macitentan,pv,0.08946496332716072,6
+Macitentan,core,0.05037120212032514,3

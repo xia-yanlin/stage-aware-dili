@@ -1,0 +1,634 @@
+{
+  "created_utc": "2026-08-26T08:48:04.429053+00:00",
+  "quarter_audits": [
+    {
+      "selected_pairs": 35611,
+      "demo_matches": 35611,
+      "outcome_rows": 28834,
+      "reporter_rows": 39654,
+      "quarter": "2004Q1",
+      "selected_drug_case_rows": 35611
+    },
+    {
+      "selected_pairs": 30339,
+      "demo_matches": 30339,
+      "outcome_rows": 30973,
+      "reporter_rows": 39545,
+      "quarter": "2004Q2",
+      "selected_drug_case_rows": 30339
+    },
+    {
+      "selected_pairs": 43154,
+      "demo_matches": 43154,
+      "outcome_rows": 35699,
+      "reporter_rows": 48723,
+      "quarter": "2004Q3",
+      "selected_drug_case_rows": 43154
+    },
+    {
+      "selected_pairs": 33988,
+      "demo_matches": 33988,
+      "outcome_rows": 32014,
+      "reporter_rows": 37071,
+      "quarter": "2004Q4",
+      "selected_drug_case_rows": 33988
+    },
+    {
+      "selected_pairs": 38395,
+      "demo_matches": 38395,
+      "outcome_rows": 34314,
+      "reporter_rows": 35493,
+      "quarter": "2005Q1",
+      "selected_drug_case_rows": 38395
+    },
+    {
+      "selected_pairs": 41809,
+      "demo_matches": 41809,
+      "outcome_rows": 36682,
+      "reporter_rows": 45914,
+      "quarter": "2005Q2",
+      "selected_drug_case_rows": 41809
+    },
+    {
+      "selected_pairs": 42936,
+      "demo_matches": 42936,
+      "outcome_rows": 40106,
+      "reporter_rows": 43164,
+      "quarter": "2005Q3",
+      "selected_drug_case_rows": 42936
+    },
+    {
+      "selected_pairs": 37776,
+      "demo_matches": 37776,
+      "outcome_rows": 37856,
+      "reporter_rows": 40807,
+      "quarter": "2005Q4",
+      "selected_drug_case_rows": 37776
+    },
+    {
+      "selected_pairs": 39163,
+      "demo_matches": 39163,
+      "outcome_rows": 37443,
+      "reporter_rows": 35805,
+      "quarter": "2006Q1",
+      "selected_drug_case_rows": 39163
+    },
+    {
+      "selected_pairs": 34656,
+      "demo_matches": 34656,
+      "outcome_rows": 35488,
+      "reporter_rows": 37094,
+      "quarter": "2006Q2",
+      "selected_drug_case_rows": 34656
+    },
+    {
+      "selected_pairs": 35865,
+      "demo_matches": 35865,
+      "outcome_rows": 36225,
+      "reporter_rows": 34936,
+      "quarter": "2006Q3",
+      "selected_drug_case_rows": 35865
+    },
+    {
+      "selected_pairs": 42858,
+      "demo_matches": 42858,
+      "outcome_rows": 38374,
+      "reporter_rows": 32954,
+      "quarter": "2006Q4",
+      "selected_drug_case_rows": 42858
+    },
+    {
+      "selected_pairs": 45198,
+      "demo_matches": 45198,
+      "outcome_rows": 44217,
+      "reporter_rows": 29164,
+      "quarter": "2007Q1",
+      "selected_drug_case_rows": 45198
+    },
+    {
+      "selected_pairs": 42631,
+      "demo_matches": 42631,
+      "outcome_rows": 43005,
+      "reporter_rows": 28717,
+      "quarter": "2007Q2",
+      "selected_drug_case_rows": 42631
+    },
+    {
+      "selected_pairs": 51924,
+      "demo_matches": 51924,
+      "outcome_rows": 44772,
+      "reporter_rows": 24810,
+      "quarter": "2007Q3",
+      "selected_drug_case_rows": 51924
+    },
+    {
+      "selected_pairs": 59921,
+      "demo_matches": 59921,
+      "outcome_rows": 44244,
+      "reporter_rows": 25289,
+      "quarter": "2007Q4",
+      "selected_drug_case_rows": 59921
+    },
+    {
+      "selected_pairs": 52187,
+      "demo_matches": 52187,
+      "outcome_rows": 44041,
+      "reporter_rows": 24063,
+      "quarter": "2008Q1",
+      "selected_drug_case_rows": 52187
+    },
+    {
+      "selected_pairs": 52395,
+      "demo_matches": 52395,
+      "outcome_rows": 45680,
+      "reporter_rows": 22100,
+      "quarter": "2008Q2",
+      "selected_drug_case_rows": 52395
+    },
+    {
+      "selected_pairs": 55162,
+      "demo_matches": 55162,
+      "outcome_rows": 48685,
+      "reporter_rows": 24287,
+      "quarter": "2008Q3",
+      "selected_drug_case_rows": 55162
+    },
+    {
+      "selected_pairs": 65175,
+      "demo_matches": 65175,
+      "outcome_rows": 46392,
+      "reporter_rows": 20535,
+      "quarter": "2008Q4",
+      "selected_drug_case_rows": 65175
+    },
+    {
+      "selected_pairs": 51832,
+      "demo_matches": 51832,
+      "outcome_rows": 45886,
+      "reporter_rows": 18044,
+      "quarter": "2009Q1",
+      "selected_drug_case_rows": 51832
+    },
+    {
+      "selected_pairs": 51011,
+      "demo_matches": 51011,
+      "outcome_rows": 49540,
+      "reporter_rows": 17394,
+      "quarter": "2009Q2",
+      "selected_drug_case_rows": 51011
+    },
+    {
+      "selected_pairs": 67933,
+      "demo_matches": 67933,
+      "outcome_rows": 52893,
+      "reporter_rows": 19962,
+      "quarter": "2009Q3",
+      "selected_drug_case_rows": 67933
+    },
+    {
+      "selected_pairs": 70489,
+      "demo_matches": 70489,
+      "outcome_rows": 56623,
+      "reporter_rows": 20878,
+      "quarter": "2009Q4",
+      "selected_drug_case_rows": 70489
+    },
+    {
+      "selected_pairs": 64236,
+      "demo_matches": 64236,
+      "outcome_rows": 53809,
+      "reporter_rows": 18626,
+      "quarter": "2010Q1",
+      "selected_drug_case_rows": 64236
+    },
+    {
+      "selected_pairs": 68624,
+      "demo_matches": 68624,
+      "outcome_rows": 62133,
+      "reporter_rows": 20806,
+      "quarter": "2010Q2",
+      "selected_drug_case_rows": 68624
+    },
+    {
+      "selected_pairs": 130921,
+      "demo_matches": 130921,
+      "outcome_rows": 79281,
+      "reporter_rows": 21524,
+      "quarter": "2010Q3",
+      "selected_drug_case_rows": 130921
+    },
+    {
+      "selected_pairs": 97577,
+      "demo_matches": 97577,
+      "outcome_rows": 71273,
+      "reporter_rows": 17206,
+      "quarter": "2010Q4",
+      "selected_drug_case_rows": 97577
+    },
+    {
+      "selected_pairs": 93138,
+      "demo_matches": 93138,
+      "outcome_rows": 73127,
+      "reporter_rows": 18765,
+      "quarter": "2011Q1",
+      "selected_drug_case_rows": 93138
+    },
+    {
+      "selected_pairs": 95141,
+      "demo_matches": 95141,
+      "outcome_rows": 88914,
+      "reporter_rows": 20253,
+      "quarter": "2011Q2",
+      "selected_drug_case_rows": 95141
+    },
+    {
+      "selected_pairs": 110930,
+      "demo_matches": 110930,
+      "outcome_rows": 92852,
+      "reporter_rows": 26733,
+      "quarter": "2011Q3",
+      "selected_drug_case_rows": 110930
+    },
+    {
+      "selected_pairs": 112875,
+      "demo_matches": 112875,
+      "outcome_rows": 79232,
+      "reporter_rows": 17705,
+      "quarter": "2011Q4",
+      "selected_drug_case_rows": 112875
+    },
+    {
+      "selected_pairs": 122789,
+      "demo_matches": 122788,
+      "outcome_rows": 92088,
+      "reporter_rows": 25132,
+      "demo_malformed_rows_excluded": 1,
+      "quarter": "2012Q1",
+      "selected_drug_case_rows": 122789
+    },
+    {
+      "selected_pairs": 114112,
+      "demo_matches": 114112,
+      "outcome_rows": 98881,
+      "reporter_rows": 24258,
+      "quarter": "2012Q2",
+      "selected_drug_case_rows": 114112
+    },
+    {
+      "selected_pairs": 69677,
+      "demo_matches": 69677,
+      "outcome_rows": 55517,
+      "reporter_rows": 6162,
+      "quarter": "2012Q3",
+      "selected_drug_case_rows": 69677
+    },
+    {
+      "selected_pairs": 152256,
+      "demo_matches": 152256,
+      "outcome_rows": 117529,
+      "reporter_rows": 18082,
+      "quarter": "2012Q4",
+      "selected_drug_case_rows": 152256
+    },
+    {
+      "selected_pairs": 155711,
+      "demo_matches": 155711,
+      "outcome_rows": 100236,
+      "reporter_rows": 39752,
+      "quarter": "2013Q1",
+      "selected_drug_case_rows": 155711
+    },
+    {
+      "selected_pairs": 112095,
+      "demo_matches": 112095,
+      "outcome_rows": 88276,
+      "reporter_rows": 18687,
+      "quarter": "2013Q2",
+      "selected_drug_case_rows": 112095
+    },
+    {
+      "selected_pairs": 123619,
+      "demo_matches": 123619,
+      "outcome_rows": 93846,
+      "reporter_rows": 16537,
+      "quarter": "2013Q3",
+      "selected_drug_case_rows": 123619
+    },
+    {
+      "selected_pairs": 139943,
+      "demo_matches": 139943,
+      "outcome_rows": 94103,
+      "reporter_rows": 17180,
+      "quarter": "2013Q4",
+      "selected_drug_case_rows": 139943
+    },
+    {
+      "selected_pairs": 175952,
+      "demo_matches": 175952,
+      "outcome_rows": 108511,
+      "reporter_rows": 28260,
+      "quarter": "2014Q1",
+      "selected_drug_case_rows": 175952
+    },
+    {
+      "selected_pairs": 124042,
+      "demo_matches": 124042,
+      "outcome_rows": 96359,
+      "reporter_rows": 14519,
+      "quarter": "2014Q2",
+      "selected_drug_case_rows": 124042
+    },
+    {
+      "selected_pairs": 142635,
+      "demo_matches": 142635,
+      "outcome_rows": 116514,
+      "reporter_rows": 17072,
+      "quarter": "2014Q3",
+      "selected_drug_case_rows": 142635
+    },
+    {
+      "selected_pairs": 143262,
+      "demo_matches": 143262,
+      "outcome_rows": 118035,
+      "reporter_rows": 16821,
+      "quarter": "2014Q4",
+      "selected_drug_case_rows": 143262
+    },
+    {
+      "selected_pairs": 240293,
+      "demo_matches": 240293,
+      "outcome_rows": 185404,
+      "reporter_rows": 20834,
+      "quarter": "2015Q1",
+      "selected_drug_case_rows": 240294
+    },
+    {
+      "selected_pairs": 201703,
+      "demo_matches": 201703,
+      "outcome_rows": 139871,
+      "reporter_rows": 14856,
+      "quarter": "2015Q2",
+      "selected_drug_case_rows": 201703
+    },
+    {
+      "selected_pairs": 280829,
+      "demo_matches": 280829,
+      "outcome_rows": 156230,
+      "reporter_rows": 8501,
+      "quarter": "2015Q3",
+      "selected_drug_case_rows": 280829
+    },
+    {
+      "selected_pairs": 231786,
+      "demo_matches": 231786,
+      "outcome_rows": 148313,
+      "reporter_rows": 4208,
+      "quarter": "2015Q4",
+      "selected_drug_case_rows": 231786
+    },
+    {
+      "selected_pairs": 44495,
+      "demo_matches": 44495,
+      "outcome_rows": 24363,
+      "reporter_rows": 1134,
+      "quarter": "2016Q1",
+      "selected_drug_case_rows": 44495
+    },
+    {
+      "selected_pairs": 39099,
+      "demo_matches": 39099,
+      "outcome_rows": 26382,
+      "reporter_rows": 1722,
+      "quarter": "2016Q2",
+      "selected_drug_case_rows": 39099
+    },
+    {
+      "selected_pairs": 46853,
+      "demo_matches": 46853,
+      "outcome_rows": 30613,
+      "reporter_rows": 1226,
+      "quarter": "2016Q3",
+      "selected_drug_case_rows": 46853
+    },
+    {
+      "selected_pairs": 42836,
+      "demo_matches": 42836,
+      "outcome_rows": 28725,
+      "reporter_rows": 1336,
+      "quarter": "2016Q4",
+      "selected_drug_case_rows": 42836
+    },
+    {
+      "selected_pairs": 50168,
+      "demo_matches": 50168,
+      "outcome_rows": 30053,
+      "reporter_rows": 1738,
+      "quarter": "2017Q1",
+      "selected_drug_case_rows": 50168
+    },
+    {
+      "selected_pairs": 43724,
+      "demo_matches": 43724,
+      "outcome_rows": 31495,
+      "reporter_rows": 1906,
+      "quarter": "2017Q2",
+      "selected_drug_case_rows": 43724
+    },
+    {
+      "selected_pairs": 57024,
+      "demo_matches": 57024,
+      "outcome_rows": 34514,
+      "reporter_rows": 1925,
+      "quarter": "2017Q3",
+      "selected_drug_case_rows": 57024
+    },
+    {
+      "selected_pairs": 47762,
+      "demo_matches": 47762,
+      "outcome_rows": 33647,
+      "reporter_rows": 2331,
+      "quarter": "2017Q4",
+      "selected_drug_case_rows": 47762
+    },
+    {
+      "selected_pairs": 60739,
+      "demo_matches": 60739,
+      "outcome_rows": 36966,
+      "reporter_rows": 2892,
+      "quarter": "2018Q1",
+      "selected_drug_case_rows": 60739
+    },
+    {
+      "selected_pairs": 52190,
+      "demo_matches": 52190,
+      "outcome_rows": 35402,
+      "reporter_rows": 2548,
+      "quarter": "2018Q2",
+      "selected_drug_case_rows": 52190
+    },
+    {
+      "selected_pairs": 61062,
+      "demo_matches": 61062,
+      "outcome_rows": 36065,
+      "reporter_rows": 3546,
+      "quarter": "2018Q3",
+      "selected_drug_case_rows": 61062
+    },
+    {
+      "selected_pairs": 56952,
+      "demo_matches": 56952,
+      "outcome_rows": 39131,
+      "reporter_rows": 3232,
+      "quarter": "2018Q4",
+      "selected_drug_case_rows": 56952
+    },
+    {
+      "selected_pairs": 58921,
+      "demo_matches": 58921,
+      "outcome_rows": 37075,
+      "reporter_rows": 2635,
+      "quarter": "2019Q1",
+      "selected_drug_case_rows": 58921
+    },
+    {
+      "selected_pairs": 61726,
+      "demo_matches": 61726,
+      "outcome_rows": 41687,
+      "reporter_rows": 4071,
+      "quarter": "2019Q2",
+      "selected_drug_case_rows": 61726
+    },
+    {
+      "selected_pairs": 62184,
+      "demo_matches": 62184,
+      "outcome_rows": 39738,
+      "reporter_rows": 3406,
+      "quarter": "2019Q3",
+      "selected_drug_case_rows": 62184
+    },
+    {
+      "selected_pairs": 66170,
+      "demo_matches": 66170,
+      "outcome_rows": 47300,
+      "reporter_rows": 4455,
+      "quarter": "2019Q4",
+      "selected_drug_case_rows": 66170
+    },
+    {
+      "selected_pairs": 71947,
+      "demo_matches": 71947,
+      "outcome_rows": 47748,
+      "reporter_rows": 2995,
+      "quarter": "2020Q1",
+      "selected_drug_case_rows": 71947
+    },
+    {
+      "selected_pairs": 64511,
+      "demo_matches": 64511,
+      "outcome_rows": 44558,
+      "reporter_rows": 3381,
+      "quarter": "2020Q2",
+      "selected_drug_case_rows": 64511
+    },
+    {
+      "selected_pairs": 65032,
+      "demo_matches": 65032,
+      "outcome_rows": 52113,
+      "reporter_rows": 4175,
+      "quarter": "2020Q3",
+      "selected_drug_case_rows": 65032
+    },
+    {
+      "selected_pairs": 69209,
+      "demo_matches": 69209,
+      "outcome_rows": 52826,
+      "reporter_rows": 3373,
+      "quarter": "2020Q4",
+      "selected_drug_case_rows": 69209
+    },
+    {
+      "selected_pairs": 64367,
+      "demo_matches": 64367,
+      "outcome_rows": 45875,
+      "reporter_rows": 2631,
+      "quarter": "2021Q1",
+      "selected_drug_case_rows": 64367
+    },
+    {
+      "selected_pairs": 62453,
+      "demo_matches": 62453,
+      "outcome_rows": 44297,
+      "reporter_rows": 2553,
+      "quarter": "2021Q2",
+      "selected_drug_case_rows": 62453
+    },
+    {
+      "selected_pairs": 65929,
+      "demo_matches": 65929,
+      "outcome_rows": 45845,
+      "reporter_rows": 3296,
+      "quarter": "2021Q3",
+      "selected_drug_case_rows": 65929
+    },
+    {
+      "selected_pairs": 63231,
+      "demo_matches": 63231,
+      "outcome_rows": 46722,
+      "reporter_rows": 858,
+      "quarter": "2021Q4",
+      "selected_drug_case_rows": 63231
+    },
+    {
+      "selected_pairs": 71401,
+      "demo_matches": 71401,
+      "outcome_rows": 48147,
+      "reporter_rows": 2721,
+      "quarter": "2022Q1",
+      "selected_drug_case_rows": 71401
+    },
+    {
+      "selected_pairs": 74605,
+      "demo_matches": 74605,
+      "outcome_rows": 47242,
+      "reporter_rows": 2678,
+      "quarter": "2022Q2",
+      "selected_drug_case_rows": 74605
+    },
+    {
+      "selected_pairs": 70202,
+      "demo_matches": 70202,
+      "outcome_rows": 52440,
+      "reporter_rows": 2984,
+      "quarter": "2022Q3",
+      "selected_drug_case_rows": 70202
+    },
+    {
+      "selected_pairs": 93548,
+      "demo_matches": 93548,
+      "outcome_rows": 59287,
+      "reporter_rows": 2812,
+      "quarter": "2022Q4",
+      "selected_drug_case_rows": 93548
+    }
+  ],
+  "cohorts": {
+    "source": {
+      "fixed_members": 812,
+      "panel_rows": 65216,
+      "feature_rows": 812,
+      "mapped_cases": 4089276,
+      "mapped_dili_cases": 68044,
+      "mean_demographic_completeness": 0.832197666157899,
+      "cutoff": "2015Q4"
+    },
+    "target": {
+      "fixed_members": 264,
+      "panel_rows": 12956,
+      "feature_rows": 264,
+      "mapped_cases": 2025619,
+      "mapped_dili_cases": 22983,
+      "mean_demographic_completeness": 0.7593754318933836,
+      "cutoff": "2022Q4"
+    }
+  }
+}

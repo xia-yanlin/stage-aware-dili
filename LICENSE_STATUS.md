@@ -1,0 +1,1 @@
+No open-source license has been granted for the original code in this repository. Third-party code, software, and data retain their respective terms. A distribution license will be added after the authors select one.

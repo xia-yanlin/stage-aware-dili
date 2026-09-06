@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-08-26T09:26:43.198018+00:00",
+  "selection_origin": "best of prespecified source-only CatBoost feature-block ablations",
+  "model": "catboost_d5_full_no_dynamic",
+  "feature_count": 102,
+  "excluded_block": "dynamic",
+  "source_oof_raw": {
+    "ranked_probability_score": 0.1536325166081936,
+    "ordinal_log_loss": 0.801409369509089,
+    "multiclass_brier": 0.46731985573861456,
+    "expected_state_spearman": 0.6063510046973015,
+    "any_auc": 0.8283304371285519,
+    "any_ap": 0.9355587254680121,
+    "any_brier": 0.14189257915829687,
+    "any_ece": 0.024044663878203705,
+    "definite_conditional_auc": 0.7720560747663552,
+    "definite_conditional_ap": 0.8999539437265356,
+    "definite_conditional_brier": 0.16934569691750856,
+    "definite_conditional_ece": 0.05405929430157113
+  },
+  "source_oof_temperature": {
+    "ranked_probability_score": 0.15362313184062845,
+    "ordinal_log_loss": 0.8014031897631961,
+    "multiclass_brier": 0.4672686735064735,
+    "expected_state_spearman": 0.60638683974244,
+    "any_auc": 0.8283463067437931,
+    "any_ap": 0.9355677590413776,
+    "any_brier": 0.14189498345524712,
+    "any_ece": 0.022360226012381676,
+    "definite_conditional_auc": 0.7720560747663552,
+    "definite_conditional_ap": 0.8999539437265356,
+    "definite_conditional_brier": 0.16928990503082658,
+    "definite_conditional_ece": 0.05305175073616607
+  },
+  "temperature": 1.005794878472353,
+  "paired_source_bootstrap": {
+    "catboost_full_d5": {
+      "positive_means_winner_lower_rps": true,
+      "mean_delta": 0.002109927057435856,
+      "ci95": [
+        0.0003901838697504906,
+        0.003884992847118911
+      ],
+      "probability_delta_positive": 0.9905
+    },
+    "ebm_full": {
+      "positive_means_winner_lower_rps": true,
+      "mean_delta": 0.0024337986382902497,
+      "ci95": [
+        -0.0005382229475366374,
+        0.005484183126869441
+      ],
+      "probability_delta_positive": 0.9445
+    },
+    "multinomial_core": {
+      "positive_means_winner_lower_rps": true,
+      "mean_delta": 0.013259400658588901,
+      "ci95": [
+        0.007306643678698725,
+        0.019300786074420283
+      ],
+      "probability_delta_positive": 1.0
+    },
+    "legacy_rate_then_count": {
+      "positive_means_winner_lower_rps": true,
+      "mean_delta": 0.028192013317300684,
+      "ci95": [
+        0.020494400429692722,
+        0.0357531319660339
+      ],
+      "probability_delta_positive": 1.0
+    },
+    "univariate_count_multinomial": {
+      "positive_means_winner_lower_rps": true,
+      "mean_delta": 0.019262670581235257,
+      "ci95": [
+        0.01285105115212053,
+        0.02604616314983125
+      ],
+      "probability_delta_positive": 1.0
+    }
+  },
+  "label_shift": {
+    "method": "source-calibrated EM prior shift with source-prior shrinkage",
+    "source_prior": [
+      0.25738916256157635,
+      0.21551724137931033,
+      0.5270935960591133
+    ],
+    "estimated_target_prior": [
+      0.4810486423428111,
+      0.2160837435906264,
+      0.3028676140665625
+    ],
+    "shrinkage_equivalent_n": 50.0,
+    "iterations": 72,
+    "converged": true
+  },
+  "target_rows_scored_without_labels": 264,
+  "target_labels_read": false,
+  "single_target_evaluation_allowed": true
+}

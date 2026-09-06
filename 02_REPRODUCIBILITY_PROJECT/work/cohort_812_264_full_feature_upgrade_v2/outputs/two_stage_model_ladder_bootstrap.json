@@ -1,0 +1,62 @@
+{
+  "source_rows": 812,
+  "state_counts": {
+    "0": 209,
+    "1": 175,
+    "2": 428
+  },
+  "metric": "ranked probability score; lower is better",
+  "comparisons": [
+    {
+      "simpler_model": "legacy_rate_then_count",
+      "simpler_label": "rate-then-count two-stage logistic model",
+      "more_flexible_model": "continuation_catboost_full",
+      "more_flexible_label": "two-stage CatBoost with all features",
+      "simpler_rps": 0.18183670318364384,
+      "more_flexible_rps": 0.16058848252249214,
+      "absolute_rps_reduction": 0.021248220661151736,
+      "relative_rps_reduction": 0.11685331008059657,
+      "bootstrap_95_ci": [
+        0.012818903883062043,
+        0.029211086838494747
+      ],
+      "probability_reduction_positive": 1.0,
+      "bootstrap_replicates": 10000,
+      "sampling": "paired stratified bootstrap by observed three-state outcome"
+    },
+    {
+      "simpler_model": "continuation_catboost_full",
+      "simpler_label": "two-stage CatBoost with all features",
+      "more_flexible_model": "catboost_full_d5",
+      "more_flexible_label": "direct three-state CatBoost with all features",
+      "simpler_rps": 0.16058848252249214,
+      "more_flexible_rps": 0.15573107733790345,
+      "absolute_rps_reduction": 0.00485740518458866,
+      "relative_rps_reduction": 0.03024753150593056,
+      "bootstrap_95_ci": [
+        0.0021953021057625863,
+        0.007471776100729821
+      ],
+      "probability_reduction_positive": 0.9999,
+      "bootstrap_replicates": 10000,
+      "sampling": "paired stratified bootstrap by observed three-state outcome"
+    },
+    {
+      "simpler_model": "legacy_rate_then_count",
+      "simpler_label": "rate-then-count two-stage logistic model",
+      "more_flexible_model": "catboost_full_d5",
+      "more_flexible_label": "direct three-state CatBoost with all features",
+      "simpler_rps": 0.18183670318364384,
+      "more_flexible_rps": 0.15573107733790345,
+      "absolute_rps_reduction": 0.026105625845740395,
+      "relative_rps_reduction": 0.143566317408292,
+      "bootstrap_95_ci": [
+        0.018785799265096048,
+        0.03343787167840307
+      ],
+      "probability_reduction_positive": 1.0,
+      "bootstrap_replicates": 10000,
+      "sampling": "paired stratified bootstrap by observed three-state outcome"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+dataset,dataset_label,block,feature_count,state_2_mean_abs_shap_sum,state_2_mean_abs_shap_share,state_2_mean_abs_shap_per_feature
+source_repeated_oof,Source repeats,phenotype,23,0.6833078519402945,0.3585844449171869,0.0297090370408823
+source_repeated_oof,Source repeats,context,70,0.6249689857056427,0.3279695326101665,0.0089281283672234
+source_repeated_oof,Source repeats,dynamic,94,0.4283060205412113,0.2247652740918294,0.0045564470270341
+source_repeated_oof,Source repeats,pv,6,0.1377988256854483,0.0723136947400016,0.0229664709475747
+source_repeated_oof,Source repeats,core,3,0.0311885705708174,0.0163670536408153,0.0103961901902724
+target_frozen_ensemble,Target frozen seeds,phenotype,23,0.7004702493114874,0.3305824051470735,0.0304552282309342
+target_frozen_ensemble,Target frozen seeds,context,70,0.6908485734475112,0.3260415174337334,0.0098692653349644
+target_frozen_ensemble,Target frozen seeds,dynamic,94,0.5369534540315218,0.2534117108617336,0.0057122707875693
+target_frozen_ensemble,Target frozen seeds,pv,6,0.1478907405345778,0.0697960787813015,0.0246484567557629
+target_frozen_ensemble,Target frozen seeds,core,3,0.0427345356159107,0.0201682877761577,0.0142448452053035

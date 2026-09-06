@@ -1,0 +1,792 @@
+{
+  "analysis_id": "external_validations_264_full_feature_upgrade_v2",
+  "created_utc": "2026-08-26T09:47:31.866641+00:00",
+  "formal_target_n": 264,
+  "primary_model": "source-selected full CatBoost depth 5",
+  "livertox": {
+    "role": "independent clinical-knowledge validation using standard unambiguous grades",
+    "n": 125,
+    "grade_counts": {
+      "A": 2,
+      "B": 7,
+      "C": 8,
+      "D": 28,
+      "E": 80
+    },
+    "state_counts": {
+      "0": 80,
+      "1": 28,
+      "2": 17
+    },
+    "model_metrics": {
+      "full_catboost_raw": {
+        "ranked_probability_score": 0.20719006194552356,
+        "ordinal_log_loss": 1.0246909095734964,
+        "multiclass_brier": 0.6172520508730887,
+        "expected_state_spearman": 0.6089672577259457,
+        "any_auc": 0.855,
+        "any_ap": 0.7898966217636176,
+        "any_brier": 0.22830388459058198,
+        "any_ece": 0.2792559334937944,
+        "definite_conditional_auc": 0.6995798319327731,
+        "definite_conditional_ap": 0.6035147119664453,
+        "definite_conditional_brier": 0.355801697687136,
+        "definite_conditional_ece": 0.38068721011235424
+      },
+      "full_catboost_label_shift": {
+        "ranked_probability_score": 0.14045212759175893,
+        "ordinal_log_loss": 0.7854678417146076,
+        "multiclass_brier": 0.46284470690406837,
+        "expected_state_spearman": 0.6046133140414255,
+        "any_auc": 0.8572222222222222,
+        "any_ap": 0.7934847806546925,
+        "any_brier": 0.16400339001440803,
+        "any_ece": 0.1555746286263623,
+        "definite_conditional_auc": 0.6995798319327731,
+        "definite_conditional_ap": 0.6035147119664453,
+        "definite_conditional_brier": 0.2826017507384891,
+        "definite_conditional_ece": 0.30315853473983756
+      },
+      "reduced_catboost_raw": {
+        "ranked_probability_score": 0.20742170431081042,
+        "ordinal_log_loss": 1.040914182492362,
+        "multiclass_brier": 0.6201507284487762,
+        "expected_state_spearman": 0.610266942407892,
+        "any_auc": 0.8658333333333333,
+        "any_ap": 0.8051319053779528,
+        "any_brier": 0.22217472080603146,
+        "any_ece": 0.2722149141439366,
+        "definite_conditional_auc": 0.5819327731092436,
+        "definite_conditional_ap": 0.42927155942183665,
+        "definite_conditional_brier": 0.3760579819455598,
+        "definite_conditional_ece": 0.44888846249961134
+      },
+      "legacy_rate_then_count": {
+        "ranked_probability_score": 0.22285075725633333,
+        "ordinal_log_loss": 1.121533846968944,
+        "multiclass_brier": 0.6528079847608568,
+        "expected_state_spearman": 0.605425616967642,
+        "any_auc": 0.7813888888888889,
+        "any_ap": 0.6729882088764838,
+        "any_brier": 0.26460276725348986,
+        "any_ece": 0.28433409673392795,
+        "definite_conditional_auc": 0.7436974789915967,
+        "definite_conditional_ap": 0.6959156915988035,
+        "definite_conditional_brier": 0.38628003216751644,
+        "definite_conditional_ece": 0.4534212654238112
+      }
+    },
+    "transparent_score_metrics": {
+      "raw_dili_log_rate": {
+        "n": 125,
+        "state_counts": {
+          "0": 80,
+          "1": 28,
+          "2": 17
+        },
+        "any_concern": {
+          "auc": 0.7813888888888889,
+          "average_precision": 0.6729882088764838
+        },
+        "definite_given_concern": {
+          "auc": 0.5567226890756303,
+          "average_precision": 0.4753436689887194
+        },
+        "spearman_state": 0.47035588639637127
+      },
+      "log_observed_dili": {
+        "n": 125,
+        "state_counts": {
+          "0": 80,
+          "1": 28,
+          "2": 17
+        },
+        "any_concern": {
+          "auc": 0.8158333333333334,
+          "average_precision": 0.756292777307998
+        },
+        "definite_given_concern": {
+          "auc": 0.7447478991596638,
+          "average_precision": 0.6959156915988036
+        },
+        "spearman_state": 0.5569195487450047
+      },
+      "log_total_cases": {
+        "n": 125,
+        "state_counts": {
+          "0": 80,
+          "1": 28,
+          "2": 17
+        },
+        "any_concern": {
+          "auc": 0.7119444444444445,
+          "average_precision": 0.586471832176352
+        },
+        "definite_given_concern": {
+          "auc": 0.6911764705882353,
+          "average_precision": 0.6570795282332658
+        },
+        "spearman_state": 0.3805151827568322
+      },
+      "log_ror_haldane": {
+        "n": 125,
+        "state_counts": {
+          "0": 80,
+          "1": 28,
+          "2": 17
+        },
+        "any_concern": {
+          "auc": 0.7811111111111111,
+          "average_precision": 0.6728322634573806
+        },
+        "definite_given_concern": {
+          "auc": 0.5567226890756303,
+          "average_precision": 0.4753436689887194
+        },
+        "spearman_state": 0.4699659809917873
+      },
+      "ic025": {
+        "n": 125,
+        "state_counts": {
+          "0": 80,
+          "1": 28,
+          "2": 17
+        },
+        "any_concern": {
+          "auc": 0.8505555555555555,
+          "average_precision": 0.7635367918178134
+        },
+        "definite_given_concern": {
+          "auc": 0.634453781512605,
+          "average_precision": 0.5406743367943613
+        },
+        "spearman_state": 0.5945732498733902
+      }
+    },
+    "paired_state_stratified_bootstrap": {
+      "legacy_minus_catboost_rps": {
+        "mean": 0.015286639017381318,
+        "ci95_low": -0.012052705144864407,
+        "ci95_high": 0.03961524395806815,
+        "probability_positive": 0.881
+      },
+      "catboost_minus_legacy_any_auc": {
+        "mean": 0.07270125,
+        "ci95_low": -0.015847222222222363,
+        "ci95_high": 0.16611805555555562,
+        "probability_positive": 0.935
+      },
+      "catboost_minus_legacy_definite_auc": {
+        "mean": -0.043207983193277316,
+        "ci95_low": -0.18067226890756305,
+        "ci95_high": 0.09663865546218486,
+        "probability_positive": 0.2545
+      },
+      "rate_minus_count_any_auc": {
+        "mean": -0.03335715277777778,
+        "ci95_low": -0.1359756944444445,
+        "ci95_high": 0.06708333333333338,
+        "probability_positive": 0.263
+      },
+      "count_minus_rate_definite_auc": {
+        "mean": 0.18110871848739496,
+        "ci95_low": -0.052573529411764734,
+        "ci95_high": 0.4012605042016807,
+        "probability_positive": 0.941
+      }
+    },
+    "boundary": "LiverTox grades are an independent drug-knowledge reference, not patient outcomes."
+  },
+  "canada": {
+    "role": "primary independent national spontaneous-report replication and review-ranking evidence",
+    "n": 264,
+    "suspect_report_covered_n": 162,
+    "suspect_hepatic_covered_n": 67,
+    "metrics": {
+      "raw_probability_state_2": {
+        "n": 264,
+        "state_counts": {
+          "0": 98,
+          "1": 118,
+          "2": 48
+        },
+        "any_concern": {
+          "auc": 0.729837718219818,
+          "average_precision": 0.8307849207599041
+        },
+        "definite_given_concern": {
+          "auc": 0.8338629943502825,
+          "average_precision": 0.7188731811513167
+        },
+        "spearman_state": 0.509176792994656
+      },
+      "suspect_hepatic_count": {
+        "n": 264,
+        "state_counts": {
+          "0": 98,
+          "1": 118,
+          "2": 48
+        },
+        "any_concern": {
+          "auc": 0.6114457831325301,
+          "average_precision": 0.6900326098255878
+        },
+        "definite_given_concern": {
+          "auc": 0.7390536723163843,
+          "average_precision": 0.5450421796242579
+        },
+        "spearman_state": 0.38184490236372637
+      },
+      "suspect_hepatic_proportion": {
+        "n": 264,
+        "state_counts": {
+          "0": 98,
+          "1": 118,
+          "2": 48
+        },
+        "any_concern": {
+          "auc": 0.6093557905089746,
+          "average_precision": 0.6900929057602748
+        },
+        "definite_given_concern": {
+          "auc": 0.6959745762711865,
+          "average_precision": 0.4003819304525155
+        },
+        "spearman_state": 0.35486579009712066
+      },
+      "suspect_total_report_count": {
+        "n": 264,
+        "state_counts": {
+          "0": 98,
+          "1": 118,
+          "2": 48
+        },
+        "any_concern": {
+          "auc": 0.5943570199164003,
+          "average_precision": 0.6937575919313999
+        },
+        "definite_given_concern": {
+          "auc": 0.7919314971751413,
+          "average_precision": 0.6325559810133611
+        },
+        "spearman_state": 0.3007885308392266
+      },
+      "fusion_model_canada_count": {
+        "n": 264,
+        "state_counts": {
+          "0": 98,
+          "1": 118,
+          "2": 48
+        },
+        "any_concern": {
+          "auc": 0.7300835997049423,
+          "average_precision": 0.8240386503286385
+        },
+        "definite_given_concern": {
+          "auc": 0.8324505649717515,
+          "average_precision": 0.7176410279073928
+        },
+        "spearman_state": 0.5080762078177217
+      },
+      "fusion_faers_count_canada_visibility": {
+        "n": 264,
+        "state_counts": {
+          "0": 98,
+          "1": 118,
+          "2": 48
+        },
+        "any_concern": {
+          "auc": 0.6737767396115073,
+          "average_precision": 0.765933654010879
+        },
+        "definite_given_concern": {
+          "auc": 0.8293608757062148,
+          "average_precision": 0.7100326601485348
+        },
+        "spearman_state": 0.42605141540699104
+      }
+    },
+    "ranking_utility": {
+      "raw_probability_state_2": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 9,
+          "precision": 0.9,
+          "recall": 0.1875
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 16,
+          "precision": 0.8,
+          "recall": 0.3333333333333333
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 27,
+          "precision": 0.675,
+          "recall": 0.5625
+        },
+        "reviews_for_50pct_recall": 35,
+        "work_reduction": 0.8674242424242424
+      },
+      "suspect_hepatic_count": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 6,
+          "precision": 0.6,
+          "recall": 0.125
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 12,
+          "precision": 0.6,
+          "recall": 0.25
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 22,
+          "precision": 0.55,
+          "recall": 0.4583333333333333
+        },
+        "reviews_for_50pct_recall": 46,
+        "work_reduction": 0.8257575757575757
+      },
+      "suspect_hepatic_proportion": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 2,
+          "precision": 0.2,
+          "recall": 0.041666666666666664
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 5,
+          "precision": 0.25,
+          "recall": 0.10416666666666667
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 15,
+          "precision": 0.375,
+          "recall": 0.3125
+        },
+        "reviews_for_50pct_recall": 55,
+        "work_reduction": 0.7916666666666666
+      },
+      "suspect_total_report_count": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 6,
+          "precision": 0.6,
+          "recall": 0.125
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 10,
+          "precision": 0.5,
+          "recall": 0.20833333333333334
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 20,
+          "precision": 0.5,
+          "recall": 0.4166666666666667
+        },
+        "reviews_for_50pct_recall": 51,
+        "work_reduction": 0.8068181818181819
+      },
+      "fusion_model_canada_count": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 9,
+          "precision": 0.9,
+          "recall": 0.1875
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 15,
+          "precision": 0.75,
+          "recall": 0.3125
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 27,
+          "precision": 0.675,
+          "recall": 0.5625
+        },
+        "reviews_for_50pct_recall": 36,
+        "work_reduction": 0.8636363636363636
+      },
+      "fusion_faers_count_canada_visibility": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 8,
+          "precision": 0.8,
+          "recall": 0.16666666666666666
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 15,
+          "precision": 0.75,
+          "recall": 0.3125
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 25,
+          "precision": 0.625,
+          "recall": 0.5208333333333334
+        },
+        "reviews_for_50pct_recall": 38,
+        "work_reduction": 0.8560606060606061
+      }
+    },
+    "boundary": "Canada supplies independent reporting evidence; it is not an independent clinical outcome."
+  },
+  "australia": {
+    "role": "third-country suspect hepatobiliary case-ranking support",
+    "mapped_n": 82,
+    "state_counts": {
+      "0": 16,
+      "1": 33,
+      "2": 33
+    },
+    "metrics": {
+      "australia_suspect_hepatobiliary_cases": {
+        "n": 82,
+        "state_counts": {
+          "0": 16,
+          "1": 33,
+          "2": 33
+        },
+        "any_concern": {
+          "auc": 0.6202651515151515,
+          "average_precision": 0.8685520322898452
+        },
+        "definite_given_concern": {
+          "auc": 0.8172635445362718,
+          "average_precision": 0.8133496702005829
+        },
+        "spearman_state": 0.46123017803302846
+      },
+      "raw_probability_state_2": {
+        "n": 82,
+        "state_counts": {
+          "0": 16,
+          "1": 33,
+          "2": 33
+        },
+        "any_concern": {
+          "auc": 0.7301136363636362,
+          "average_precision": 0.9188045020118127
+        },
+        "definite_given_concern": {
+          "auc": 0.8622589531680441,
+          "average_precision": 0.878124132424539
+        },
+        "spearman_state": 0.5986430945132484
+      },
+      "fusion_model_australia_cases": {
+        "n": 82,
+        "state_counts": {
+          "0": 16,
+          "1": 33,
+          "2": 33
+        },
+        "any_concern": {
+          "auc": 0.6941287878787878,
+          "average_precision": 0.9069825181234034
+        },
+        "definite_given_concern": {
+          "auc": 0.8861340679522498,
+          "average_precision": 0.8891981747498108
+        },
+        "spearman_state": 0.5880555370845534
+      }
+    },
+    "ranking_utility": {
+      "australia_suspect_hepatobiliary_cases": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 8,
+          "precision": 0.8,
+          "recall": 0.24242424242424243
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 15,
+          "precision": 0.75,
+          "recall": 0.45454545454545453
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 25,
+          "precision": 0.625,
+          "recall": 0.7575757575757576
+        },
+        "reviews_for_50pct_recall": 23,
+        "work_reduction": 0.7195121951219512
+      },
+      "raw_probability_state_2": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 10,
+          "precision": 1.0,
+          "recall": 0.30303030303030304
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 17,
+          "precision": 0.85,
+          "recall": 0.5151515151515151
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 29,
+          "precision": 0.725,
+          "recall": 0.8787878787878788
+        },
+        "reviews_for_50pct_recall": 20,
+        "work_reduction": 0.7560975609756098
+      },
+      "fusion_model_australia_cases": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 10,
+          "precision": 1.0,
+          "recall": 0.30303030303030304
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 16,
+          "precision": 0.8,
+          "recall": 0.48484848484848486
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 27,
+          "precision": 0.675,
+          "recall": 0.8181818181818182
+        },
+        "reviews_for_50pct_recall": 22,
+        "work_reduction": 0.7317073170731707
+      }
+    },
+    "boundary": "Only uniquely name-mapped drugs are analysed; unmapped drugs are not treated as zero."
+  },
+  "jader": {
+    "role": "complete quarterly Japanese report source within the authoritative JAN-mapped drug universe",
+    "mapped_n": 184,
+    "unmapped_n": 80,
+    "state_counts": {
+      "0": 62,
+      "1": 80,
+      "2": 42
+    },
+    "metrics": {
+      "raw_probability_state_2": {
+        "n": 184,
+        "state_counts": {
+          "0": 62,
+          "1": 80,
+          "2": 42
+        },
+        "any_concern": {
+          "auc": 0.7636171337916445,
+          "average_precision": 0.864774360666153
+        },
+        "definite_given_concern": {
+          "auc": 0.8238095238095238,
+          "average_precision": 0.7404103387914583
+        },
+        "spearman_state": 0.565771036990707
+      },
+      "jader_suspect_narrow_hepatic_reports": {
+        "n": 184,
+        "state_counts": {
+          "0": 62,
+          "1": 80,
+          "2": 42
+        },
+        "any_concern": {
+          "auc": 0.6363035430988895,
+          "average_precision": 0.7802118790847701
+        },
+        "definite_given_concern": {
+          "auc": 0.6672619047619048,
+          "average_precision": 0.487087448781641
+        },
+        "spearman_state": 0.30997374174726233
+      },
+      "jader_suspect_narrow_hepatic_proportion": {
+        "n": 184,
+        "state_counts": {
+          "0": 62,
+          "1": 80,
+          "2": 42
+        },
+        "any_concern": {
+          "auc": 0.5941300898995241,
+          "average_precision": 0.7319891387633123
+        },
+        "definite_given_concern": {
+          "auc": 0.6313988095238097,
+          "average_precision": 0.465585154732294
+        },
+        "spearman_state": 0.22420431071846575
+      },
+      "jader_suspect_reports": {
+        "n": 184,
+        "state_counts": {
+          "0": 62,
+          "1": 80,
+          "2": 42
+        },
+        "any_concern": {
+          "auc": 0.5860655737704918,
+          "average_precision": 0.7752361179110907
+        },
+        "definite_given_concern": {
+          "auc": 0.6514880952380953,
+          "average_precision": 0.49755950328423504
+        },
+        "spearman_state": 0.22533812557044225
+      },
+      "fusion_model_jader_count": {
+        "n": 184,
+        "state_counts": {
+          "0": 62,
+          "1": 80,
+          "2": 42
+        },
+        "any_concern": {
+          "auc": 0.722104706504495,
+          "average_precision": 0.8462831704829904
+        },
+        "definite_given_concern": {
+          "auc": 0.7614583333333333,
+          "average_precision": 0.6503717388186069
+        },
+        "spearman_state": 0.47892197696706
+      }
+    },
+    "ranking_utility": {
+      "raw_probability_state_2": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 9,
+          "precision": 0.9,
+          "recall": 0.21428571428571427
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 16,
+          "precision": 0.8,
+          "recall": 0.38095238095238093
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 27,
+          "precision": 0.675,
+          "recall": 0.6428571428571429
+        },
+        "reviews_for_50pct_recall": 30,
+        "work_reduction": 0.8369565217391304
+      },
+      "jader_suspect_narrow_hepatic_reports": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 6,
+          "precision": 0.6,
+          "recall": 0.14285714285714285
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 10,
+          "precision": 0.5,
+          "recall": 0.23809523809523808
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 16,
+          "precision": 0.4,
+          "recall": 0.38095238095238093
+        },
+        "reviews_for_50pct_recall": 54,
+        "work_reduction": 0.7065217391304348
+      },
+      "jader_suspect_narrow_hepatic_proportion": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 4,
+          "precision": 0.4,
+          "recall": 0.09523809523809523
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 10,
+          "precision": 0.5,
+          "recall": 0.23809523809523808
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 14,
+          "precision": 0.35,
+          "recall": 0.3333333333333333
+        },
+        "reviews_for_50pct_recall": 62,
+        "work_reduction": 0.6630434782608696
+      },
+      "jader_suspect_reports": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 6,
+          "precision": 0.6,
+          "recall": 0.14285714285714285
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 10,
+          "precision": 0.5,
+          "recall": 0.23809523809523808
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 17,
+          "precision": 0.425,
+          "recall": 0.40476190476190477
+        },
+        "reviews_for_50pct_recall": 55,
+        "work_reduction": 0.7010869565217391
+      },
+      "fusion_model_jader_count": {
+        "top_10": {
+          "reviewed": 10,
+          "definite_hits": 8,
+          "precision": 0.8,
+          "recall": 0.19047619047619047
+        },
+        "top_20": {
+          "reviewed": 20,
+          "definite_hits": 13,
+          "precision": 0.65,
+          "recall": 0.30952380952380953
+        },
+        "top_40": {
+          "reviewed": 40,
+          "definite_hits": 22,
+          "precision": 0.55,
+          "recall": 0.5238095238095238
+        },
+        "reviews_for_50pct_recall": 36,
+        "work_reduction": 0.8043478260869565
+      }
+    },
+    "model_external_signal_spearman": {
+      "hepatic_count": 0.6193001918131172,
+      "hepatic_proportion": 0.43389317365286234,
+      "total_reports": 0.5259645125716612
+    },
+    "boundary": "The source is complete for 184 authoritative JAN identities, but not for all 264; the 80 unmapped drugs are not zero-filled."
+  },
+  "common_boundary": "Associations and fixed-budget prioritization only; not incidence, causality, treatment effect, or regulatory action."
+}

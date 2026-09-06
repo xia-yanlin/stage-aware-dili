@@ -1,0 +1,1 @@
+Figure7_panelA through Figure7_panelE provide the data for manuscript Figure 7. Figure7C_all_eight_case_bridge.csv and Figure7D_case_signed_shap.csv support Supplementary Table S8B. The C and D prefixes in these two case-analysis filenames are retained identifiers; they are not manuscript panel labels.

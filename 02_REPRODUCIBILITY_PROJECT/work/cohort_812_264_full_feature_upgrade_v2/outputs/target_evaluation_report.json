@@ -1,0 +1,128 @@
+{
+  "created_utc": "2026-08-26T09:11:14.634608+00:00",
+  "winner_selected_source_only": "catboost_full_d5",
+  "target_n": 264,
+  "target_state_counts": {
+    "0": 98,
+    "1": 118,
+    "2": 48
+  },
+  "target_metrics": {
+    "raw": {
+      "ranked_probability_score": 0.1709543344885125,
+      "ordinal_log_loss": 1.001305014287042,
+      "multiclass_brier": 0.617881378935941,
+      "expected_state_spearman": 0.5269831244916845,
+      "any_auc": 0.7519670518809933,
+      "any_ap": 0.8460444415198449,
+      "any_brier": 0.19115785263849716,
+      "any_ece": 0.02615452891378898,
+      "definite_conditional_auc": 0.8329802259887006,
+      "definite_conditional_ap": 0.7183276210556442,
+      "definite_conditional_brier": 0.24810596030104262,
+      "definite_conditional_ece": 0.30761691235673927
+    },
+    "temperature": {
+      "ranked_probability_score": 0.17076878470420928,
+      "ordinal_log_loss": 1.0004760798025674,
+      "multiclass_brier": 0.6172376655722476,
+      "expected_state_spearman": 0.5267544037731213,
+      "any_auc": 0.7519055815097123,
+      "any_ap": 0.846017202599401,
+      "any_brier": 0.1911516694993788,
+      "any_ece": 0.027571962252168538,
+      "definite_conditional_auc": 0.8329802259887006,
+      "definite_conditional_ap": 0.7183276210556442,
+      "definite_conditional_brier": 0.24776416884125568,
+      "definite_conditional_ece": 0.30728213330167664
+    },
+    "label_shift": {
+      "ranked_probability_score": 0.15591853681136952,
+      "ordinal_log_loss": 0.931308082481947,
+      "multiclass_brier": 0.5803120181521614,
+      "expected_state_spearman": 0.5308311388030666,
+      "any_auc": 0.7537496926481436,
+      "any_ap": 0.8477772519517482,
+      "any_brier": 0.20946482035090924,
+      "any_ece": 0.13623133510544863,
+      "definite_conditional_auc": 0.8329802259887006,
+      "definite_conditional_ap": 0.7183276210556442,
+      "definite_conditional_brier": 0.1736546290110416,
+      "definite_conditional_ece": 0.1701557137887315
+    },
+    "target_crossfit_intercept_secondary": {
+      "ranked_probability_score": 0.1453344656317676,
+      "ordinal_log_loss": 0.8413251187629798,
+      "multiclass_brier": 0.5194053217407762,
+      "expected_state_spearman": 0.527900831078512,
+      "any_auc": 0.7504917629702482,
+      "any_ap": 0.8466076657515152,
+      "any_brier": 0.19245808181024857,
+      "any_ece": 0.033182226577801906,
+      "definite_conditional_auc": 0.8324505649717514,
+      "definite_conditional_ap": 0.718404217736666,
+      "definite_conditional_brier": 0.1394324815214474,
+      "definite_conditional_ece": 0.06763365048179988
+    }
+  },
+  "predicted_class_proportions": {
+    "raw": [
+      0.36274731780068054,
+      0.25401431289574783,
+      0.3832383693035716
+    ],
+    "temperature": [
+      0.36239014741251724,
+      0.254640903401757,
+      0.3829689491857257
+    ],
+    "label_shift": [
+      0.5074434563175699,
+      0.2541124563113537,
+      0.23844408737107642
+    ]
+  },
+  "observed_class_proportions": [
+    0.3712121212121212,
+    0.44696969696969696,
+    0.18181818181818182
+  ],
+  "ranking_50pct_recall": {
+    "selected_model_raw": {
+      "reviews_for_at_least_50pct_recall": 35,
+      "work_reduction_vs_review_all": 0.8674242424242424,
+      "reviews_per_high_concern_hit": 1.4583333333333333
+    },
+    "selected_model_label_shift": {
+      "reviews_for_at_least_50pct_recall": 35,
+      "work_reduction_vs_review_all": 0.8674242424242424,
+      "reviews_per_high_concern_hit": 1.4583333333333333
+    },
+    "dili_count": {
+      "reviews_for_at_least_50pct_recall": 37,
+      "work_reduction_vs_review_all": 0.8598484848484849,
+      "reviews_per_high_concern_hit": 1.5416666666666667
+    },
+    "dili_rate": {
+      "reviews_for_at_least_50pct_recall": 90,
+      "work_reduction_vs_review_all": 0.6590909090909092,
+      "reviews_per_high_concern_hit": 3.75
+    },
+    "ror": {
+      "reviews_for_at_least_50pct_recall": 90,
+      "work_reduction_vs_review_all": 0.6590909090909092,
+      "reviews_per_high_concern_hit": 3.75
+    },
+    "prr": {
+      "reviews_for_at_least_50pct_recall": 90,
+      "work_reduction_vs_review_all": 0.6590909090909092,
+      "reviews_per_high_concern_hit": 3.75
+    },
+    "ic025": {
+      "reviews_for_at_least_50pct_recall": 82,
+      "work_reduction_vs_review_all": 0.6893939393939394,
+      "reviews_per_high_concern_hit": 3.4166666666666665
+    }
+  },
+  "target_crossfit_intercept_is_secondary_not_deployable": true
+}

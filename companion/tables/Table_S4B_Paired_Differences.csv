@@ -1,0 +1,7 @@
+Candidate,Metric,Difference,CI95_low,CI95_high,Bootstrap_n,Unit,Conditioning
+Full-content CatBoost,auprc,-0.005762127201730027,-0.059817484040277064,0.051834134609018104,2000,"Drug, outcome-stratified",Fixed mean OOF predictions
+Full-content CatBoost,auroc,-0.028872282608695676,-0.07054319519927535,0.013203408061594058,2000,"Drug, outcome-stratified",Fixed mean OOF predictions
+Full-content CatBoost,hits_at_40,1,-3.0,4.0,2000,"Drug, outcome-stratified",Fixed mean OOF predictions
+Full-content logistic,auprc,-0.06680075486799414,-0.17977363093051232,0.02464845434766154,2000,"Drug, outcome-stratified",Fixed mean OOF predictions
+Full-content logistic,auroc,-0.12930253623188404,-0.21237262228260884,-0.04969995471014502,2000,"Drug, outcome-stratified",Fixed mean OOF predictions
+Full-content logistic,hits_at_40,-3,-9.0,0.0,2000,"Drug, outcome-stratified",Fixed mean OOF predictions

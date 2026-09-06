@@ -1,0 +1,4023 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.3 20210610//EN" "JATS-journalpublishing1-3-mathml3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ali="http://www.niso.org/schemas/ali/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" article-type="research-article" dtd-version="1.3" xml:lang="EN">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">Front. Pharmacol.</journal-id>
+<journal-title-group>
+<journal-title>Frontiers in Pharmacology</journal-title>
+<abbrev-journal-title abbrev-type="pubmed">Front. Pharmacol.</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">1663-9812</issn>
+<publisher>
+<publisher-name>Frontiers Media S.A.</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="publisher-id">1842778</article-id>
+<article-id pub-id-type="doi">10.3389/fphar.2026.1842778</article-id>
+<article-version article-version-type="Version of Record" vocab="NISO-RP-8-2008"/>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Original Research</subject>
+</subj-group>
+</article-categories>
+<title-group>
+<article-title>SSRIs-induced liver injury adverse events: a data-based retrospective study and investigation of potential toxicological mechanisms</article-title>
+<alt-title alt-title-type="left-running-head">Wu et al.</alt-title>
+<alt-title alt-title-type="right-running-head">
+<ext-link ext-link-type="uri" xlink:href="https://doi.org/10.3389/fphar.2026.1842778">10.3389/fphar.2026.1842778</ext-link>
+</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author" equal-contrib="yes">
+<name>
+<surname>Wu</surname>
+<given-names>Jianru</given-names>
+</name>
+<xref ref-type="aff" rid="aff1">
+<sup>1</sup>
+</xref>
+<xref ref-type="author-notes" rid="fn001">
+<sup>&#x2020;</sup>
+</xref>
+<uri xlink:href="https://loop.frontiersin.org/people/2834291"/>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+<contrib contrib-type="author" equal-contrib="yes">
+<name>
+<surname>Ding</surname>
+<given-names>Chufeng</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<xref ref-type="author-notes" rid="fn001">
+<sup>&#x2020;</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ma</surname>
+<given-names>Yicong</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Huang</surname>
+<given-names>Qiaoying</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wu</surname>
+<given-names>Qimin</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Zhang</surname>
+<given-names>Zhenpo</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Liang</surname>
+<given-names>Yankun</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<uri xlink:href="https://loop.frontiersin.org/people/2554274"/>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal Analysis</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Resources" vocab-term-identifier="https://credit.niso.org/contributor-roles/resources/">Resources</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Zheng</surname>
+<given-names>Jingping</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<uri xlink:href="https://loop.frontiersin.org/people/2553792"/>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wu</surname>
+<given-names>Wenyu</given-names>
+</name>
+<xref ref-type="aff" rid="aff1">
+<sup>1</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project-administration/">Project administration</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Liu</surname>
+<given-names>Xiaoyu</given-names>
+</name>
+<xref ref-type="aff" rid="aff1">
+<sup>1</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing - original draft</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wei</surname>
+<given-names>Fenfang</given-names>
+</name>
+<xref ref-type="aff" rid="aff1">
+<sup>1</sup>
+</xref>
+<uri xlink:href="https://loop.frontiersin.org/people/3311188"/>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+<contrib contrib-type="author" corresp="yes" equal-contrib="yes">
+<name>
+<surname>Wang</surname>
+<given-names>Qian</given-names>
+</name>
+<xref ref-type="aff" rid="aff1">
+<sup>1</sup>
+</xref>
+<xref ref-type="corresp" rid="c001">&#x2a;</xref>
+<xref ref-type="author-notes" rid="fn002">
+<sup>&#x2021;</sup>
+</xref>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+<contrib contrib-type="author" corresp="yes" equal-contrib="yes">
+<name>
+<surname>Su</surname>
+<given-names>Ling</given-names>
+</name>
+<xref ref-type="aff" rid="aff2">
+<sup>2</sup>
+</xref>
+<xref ref-type="corresp" rid="c001">&#x2a;</xref>
+<xref ref-type="author-notes" rid="fn002">
+<sup>&#x2021;</sup>
+</xref>
+<uri xlink:href="https://loop.frontiersin.org/people/2366694"/>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+<role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &#x26; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing - review &#x26; editing/">Writing - review and editing</role>
+</contrib>
+</contrib-group>
+<aff id="aff1">
+<label>1</label>
+<institution>Shenzhen Institute of Pharmacovigilance and Risk Management</institution>, <city>Shenzhen</city>, <state>Guangdong</state>, <country country="CN">China</country>
+</aff>
+<aff id="aff2">
+<label>2</label>
+<institution>College of Pharmacy, Jinan University</institution>, <city>Guangzhou</city>, <state>Guangdong</state>, <country country="CN">China</country>
+</aff>
+<author-notes>
+<corresp id="c001">
+<label>&#x2a;</label>Correspondence: Ling Su, <email xlink:href="mailto:38105596@163.com">38105596@163.com</email>; Qian Wang, <email xlink:href="mailto:26747816@qq.com">26747816@qq.com</email>
+</corresp>
+<fn fn-type="equal" id="fn001">
+<label>&#x2020;</label>
+<p>These authors share first authorship</p>
+</fn>
+<fn fn-type="equal" id="fn002">
+<label>&#x2021;</label>
+<p>These authors share senior authorship</p>
+</fn>
+</author-notes>
+<pub-date publication-format="electronic" date-type="pub" iso-8601-date="2026-07-06">
+<day>06</day>
+<month>07</month>
+<year>2026</year>
+</pub-date>
+<pub-date publication-format="electronic" date-type="collection">
+<year>2026</year>
+</pub-date>
+<volume>17</volume>
+<elocation-id>1842778</elocation-id>
+<history>
+<date date-type="received">
+<day>30</day>
+<month>03</month>
+<year>2026</year>
+</date>
+<date date-type="rev-recd">
+<day>04</day>
+<month>06</month>
+<year>2026</year>
+</date>
+<date date-type="accepted">
+<day>08</day>
+<month>06</month>
+<year>2026</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>Copyright &#xa9; 2026 Wu, Ding, Ma, Huang, Wu, Zhang, Liang, Zheng, Wu, Liu, Wei, Wang and Su.</copyright-statement>
+<copyright-year>2026</copyright-year>
+<copyright-holder>Wu, Ding, Ma, Huang, Wu, Zhang, Liang, Zheng, Wu, Liu, Wei, Wang and Su</copyright-holder>
+<license>
+<ali:license_ref start_date="2026-07-06">https://creativecommons.org/licenses/by/4.0/</ali:license_ref>
+<license-p>This is an open-access article distributed under the terms of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution License (CC BY)</ext-link>. The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.</license-p>
+</license>
+</permissions>
+<abstract>
+<sec>
+<title>Aim</title>
+<p>To systematically evaluate safety signals of selective serotonin reuptake inhibitors (SSRIs) associated with drug-induced liver injury (DILI) using the FAERS database, and to explore potential toxicological mechanisms through drug-gene interaction network analysis.</p>
+</sec>
+<sec>
+<title>Methods</title>
+<p>Adverse event data for six SSRIs (2013&#x2013;2023) were extracted from FAERS. Descriptive analysis and disproportionality signal detection (ROR, BCPNN) were performed. Time to DILI onset and factors influencing mortality were analyzed. Network pharmacology explored drug-gene interactions. Due to the absence of individual-level clinical data in FAERS, we could not apply the updated RUCAM, the gold standard for DILI causality assessment.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>DILI reports were most frequent in patients aged 18&#x2013;64 years and in females. Sertraline had the highest number of reports; fluvoxamine the fewest. Common signals across SSRIs included hepatocellular injury and necrosis. Fluoxetine showed unique signals for hepatic steatosis, paroxetine for chronic active hepatitis, and sertraline for severe liver failure (e.g., primary biliary cholangitis, hemorrhagic hepatic cyst). Median time to onset was within the first month of treatment. Age 18&#x2013;44 years (OR &#x3d; 3.03, 95% CI: 1.12&#x2013;8.18) and low body weight &#x2264;60&#xa0;kg (OR &#x3d; 0.45, 95% CI: 0.18&#x2013;1.14) were significant predictors of mortality. Network analysis suggested shared mechanisms (e.g., CYP450 dysfunction, apoptosis dysregulation) and drug-specific pathways (e.g., PI3K-Akt for sertraline, IL-17 signaling for fluoxetine/fluvoxamine).</p>
+</sec>
+<sec>
+<title>Conclusion</title>
+<p>DILI safety signals for SSRIs are most frequent within the first month of treatment, particularly in female patients. Considerable variability in hepatotoxicity profiles among SSRIs supports drug-specific monitoring. These hypothesis-generating findings provide a basis for personalized risk assessment and require confirmation in prospective studies.</p>
+</sec>
+</abstract>
+<kwd-group>
+<kwd>adverse event signal detection</kwd>
+<kwd>drug-induced liver injury</kwd>
+<kwd>FAERS</kwd>
+<kwd>pharmacovigilance</kwd>
+<kwd>protein-protein interaction</kwd>
+<kwd>selective serotonin reuptake inhibitors</kwd>
+<kwd>signaling pathways</kwd>
+<kwd>updated RUCAM</kwd>
+</kwd-group>
+<funding-group>
+<funding-statement>The author(s) declared that financial support was received for this work and/or its publication. This work was supported by Guangdong Basic and Applied Basic Research Foundation (2023A1515011495) and Shenzhen Science and Technology Program (JCYJ20230807150659006).</funding-statement>
+</funding-group>
+<counts>
+<fig-count count="6"/>
+<table-count count="8"/>
+<equation-count count="0"/>
+<ref-count count="63"/>
+<page-count count="20"/>
+</counts>
+<custom-meta-group>
+<custom-meta>
+<meta-name>section-at-acceptance</meta-name>
+<meta-value>Predictive Toxicology</meta-value>
+</custom-meta>
+</custom-meta-group>
+</article-meta>
+</front>
+<body>
+<sec sec-type="intro" id="s1">
+<label>1</label>
+<title>Introduction</title>
+<p>Depression is the second leading global health burden. Pharmacotherapy remains the cornerstone of treatment and among the available antidepressant classes, selective serotonin reuptake inhibitors (SSRIs) &#x2013; including fluoxetine, paroxetine, sertraline, citalopram, escitalopram, and fluvoxamine&#x2013;have become the most widely used agents, accounting for over 70% of antidepressant prescriptions (<xref ref-type="bibr" rid="B53">Thapar et al., 2022</xref>). Although SSRIs effectively alleviate depressive symptoms and have favorable safety profile, long-term use may be associated with drug-induced liver injury (DILI) (<xref ref-type="bibr" rid="B34">Machmutow et al., 2019</xref>), a severe adverse drug reaction that can progress to acute liver failure. DILI encompasses a broad clinical spectrum, ranging from asymptomatic, transient elevations of liver enzymes (typically alanine aminotransferase and aspartate aminotransferase) that resolve upon drug discontinuation, to rare but life-threatening conditions such as acute hepatitis, fulminant liver failure, and death requiring liver transplantation (<xref ref-type="bibr" rid="B2">Alempijevic et al., 2017</xref>). The diagnosis of DILI remains challenging as there is no definitive biomarker. The updated Roussel Uclaf Causality Assessment Method (RUCAM) published in 2016 is the most widely used diagnostic algorithm for DILI (<xref ref-type="bibr" rid="B17">Danan and Teschke, 2015</xref>), providing a quantitative scoring system to grade the likelihood that a specific drug caused the observed liver injury. And in 2017, the Chinese Society of Hepatology (CSH) issued its first evidence-based guidelines for the diagnosis and treatment of DILI, which explicitly recommend the sprospective use of the updated RUCAM for causality assessment in clinical practice and research (<xref ref-type="bibr" rid="B62">Yu et al., 2017</xref>). However, the detailed clinical and laboratory information required for RUCAM scoring is generally not available in the FDA Adverse Event Reporting System (FAERS). Moreover, many suspected cases may be due to alternative causes rather than the drug itself. As highlighted by Teschke and Danan in their systematic review, more than one-third of suspected DILI cases in published series may be misattributed to drugs due to the presence of alternative causes such as viral hepatitis, autoimmune hepatitis, or ischemic injury (<xref ref-type="bibr" rid="B51">Teschke and Danan, 2018</xref>). The hepatotoxic risk associated with antidepressants remains understudied (<xref ref-type="bibr" rid="B1">Anagha et al., 2021</xref>). While the overall incidence of SSRI-induced DILI is relatively low, severe complications such as hepatitis and liver dysfunction may occur in individual cases, and the underlying pathogenic mechanisms remain unclear (<xref ref-type="bibr" rid="B16">Dai et al., 2020</xref>).</p>
+<p>Two critical knowledge gaps persist in current research: our study relies on retrospective FAERS data that lack detailed individual patient information, we are unable to apply RUCAM or similar causality assessments to the individual reports; and inadequate mechanistic integration of clinical observations with molecular pathway analysis. This investigation addresses these limitations through a multi-dimensional analytical framework focusing on six clinically prevalent SSRIs, including escitalopram and sertraline. First, we aimed to systematically evaluate and compare DILI-related adverse event signals for the six most commonly prescribed SSRIs using the FAERS database, focusing on severe liver injury events and analyzing factors such as time to onset and mortality. Second, we sought to explore potential shared and drug-specific toxicological mechanisms using a computational network pharmacology approach that integrates drug-target prediction, protein-protein interaction networks, and pathway enrichment analysis. We also constructed drug-disease protein interaction networks to pinpoint critical biological pathways implicated in hepatotoxicity, as illustrated in <xref ref-type="fig" rid="F1">Figure 1</xref>.</p>
+<fig id="F1" position="float">
+<label>FIGURE 1</label>
+<caption>
+<p>The technical route of this study. Online databases (PharmMapper and Genecards) were used to identify potential targets for AFB1 and liver damage. The intersection targets were confirmed, and the PPI network was constructed. Clustering analysis was used to analyze the network, and GO and KEGG enrichment analysis was performed to predict the functions and pathways involved in AFB1-induced liver damage.</p>
+</caption>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="fphar-17-1842778-g001.tif">
+<alt-text content-type="machine-generated">Flowchart showing the analysis of DILI-related adverse events from the FAERS database, progressing through data collection, signal analysis, onset and outcome analysis, identification of disease and drug targets, and concluding with pathway enrichment via protein interaction studies.</alt-text>
+</graphic>
+</fig>
+<p>Unlike previous studies relying solely on adverse event reporting, this research bridges real-world pharmacovigilance data with mechanistic exploration. Systematic screening of FAERS risk signals enables early identification of potential hepatotoxicity, while molecular network analysis elucidates both shared and drug-specific pathways underlying SSRI-associated DILI. These findings yield translational implications for clinical practice: informing risk-stratified SSRI selection and optimizing monitoring protocols for patients requiring extended antidepressant therapy. This integrated strategy enhances medication safety through concurrent identification of clinical risk patterns and elucidation of their biological underpinnings.</p>
+</sec>
+<sec sec-type="materials|methods" id="s2">
+<label>2</label>
+<title>Experimental procedures</title>
+<sec id="s2-1">
+<label>2.1</label>
+<title>FAERS data extraction</title>
+<p>This study acquired drug adverse event (ADE) reports submitted to the FAERS from the first quarter of 2013 to the fourth quarter of 2023. Each quarterly dataset included drug details (DRUG), patient demographics (DEMO), adverse events (REAC), and outcomes (OUTC) (<xref ref-type="bibr" rid="B47">Shu et al., 2022a</xref>). The generic names of the target drugs&#x2014;citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, and sertraline&#x2014;were predefined, and corresponding data were retrieved from FAERS. All quarterly DEMO, DRUG, REAC, and other report data were cleaned and consolidated (<xref ref-type="bibr" rid="B48">Shu et al., 2022b</xref>). Duplicate reports were removed based on CaseID, patient name, age, country, generic/brand names, and primary suspected drug (PS), retaining the most recent entries. This process yielded 110,156 reports related to the six SSRIs. Subsequently, adverse event terms were standardized using MedDRA Preferred Terms (PTs) to refine the selection of SSRI-associated adverse reactions. Severe DILI cases were identified through a narrow search of the Standardized MedDRA Query (SMQ version 27.1; SMQ code: 20000007), encompassing 47&#xa0;PTs. Duplicate records were excluded from analysis (<xref ref-type="bibr" rid="B35">Masco et al., 2021</xref>). The operational definition of DILI in this study included drug-related severe hepatic events, as detailed in <xref ref-type="table" rid="T1">Table 1</xref>.</p>
+<table-wrap id="T1" position="float">
+<label>TABLE 1</label>
+<caption>
+<p>Drug-related liver disease - the preferred term for severe event (SMQ) cases only.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">NO.</th>
+<th align="left">Prefer terms</th>
+<th align="left">NO.</th>
+<th align="left">Prefer terms</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<td align="left">1</td>
+<td align="left">Hepatitis fulminant</td>
+<td align="left">2</td>
+<td align="left">Liver injury</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">Hepatocellular injury</td>
+<td align="left">4</td>
+<td align="left">Haemangioma of liver</td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">Hepatitis acute</td>
+<td align="left">6</td>
+<td align="left">Liver transplant</td>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="left">Hepatic lesion</td>
+<td align="left">8</td>
+<td align="left">Hepatic cancer</td>
+</tr>
+<tr>
+<td align="left">9</td>
+<td align="left">Hepatorenal syndrome</td>
+<td align="left">10</td>
+<td align="left">Hepatic cirrhosis</td>
+</tr>
+<tr>
+<td align="left">11</td>
+<td align="left">Drug-induced liver injury</td>
+<td align="left">12</td>
+<td align="left">Non-alcoholic steatohepatitis</td>
+</tr>
+<tr>
+<td align="left">13</td>
+<td align="left">Hepatitis</td>
+<td align="left">14</td>
+<td align="left">Hepatic fibrosis</td>
+</tr>
+<tr>
+<td align="left">15</td>
+<td align="left">Hepatitis toxic</td>
+<td align="left">16</td>
+<td align="left">Autoimmune hepatitis</td>
+</tr>
+<tr>
+<td align="left">17</td>
+<td align="left">Hepatotoxicity</td>
+<td align="left">18</td>
+<td align="left">Haemorrhagic hepatic cyst</td>
+</tr>
+<tr>
+<td align="left">19</td>
+<td align="left">Mixed liver injury</td>
+<td align="left">20</td>
+<td align="left">Hepatorenal failure</td>
+</tr>
+<tr>
+<td align="left">21</td>
+<td align="left">Acute hepatic failure</td>
+<td align="left">22</td>
+<td align="left">Steatohepatitis</td>
+</tr>
+<tr>
+<td align="left">23</td>
+<td align="left">Coma hepatic</td>
+<td align="left">24</td>
+<td align="left">Hepatic cyst</td>
+</tr>
+<tr>
+<td align="left">25</td>
+<td align="left">Varices oesophageal</td>
+<td align="left">26</td>
+<td align="left">Hepatic encephalopathy</td>
+</tr>
+<tr>
+<td align="left">27</td>
+<td align="left">Liver disorder</td>
+<td align="left">28</td>
+<td align="left">Hepatic neoplasm</td>
+</tr>
+<tr>
+<td align="left">29</td>
+<td align="left">Hepatic steatosis</td>
+<td align="left">30</td>
+<td align="left">Cholestatic liver injury</td>
+</tr>
+<tr>
+<td align="left">31</td>
+<td align="left">Hepatic failure</td>
+<td align="left">32</td>
+<td align="left">Subacute hepatic failure</td>
+</tr>
+<tr>
+<td align="left">33</td>
+<td align="left">Hepatitis cholestatic</td>
+<td align="left">34</td>
+<td align="left">Chronic hepatitis</td>
+</tr>
+<tr>
+<td align="left">35</td>
+<td align="left">Oesophageal varices haemorrhage</td>
+<td align="left">36</td>
+<td align="left">Nodular regenerative hyperplasia</td>
+</tr>
+<tr>
+<td align="left">37</td>
+<td align="left">Benign hepatic neoplasm</td>
+<td align="left">38</td>
+<td align="left">Biliary cirrhosis</td>
+</tr>
+<tr>
+<td align="left">39</td>
+<td align="left">Asterixis</td>
+<td align="left">40</td>
+<td align="left">Liver operation</td>
+</tr>
+<tr>
+<td align="left">41</td>
+<td align="left">Hepatic necrosis</td>
+<td align="left">42</td>
+<td align="left">Hepatitis chronic active</td>
+</tr>
+<tr>
+<td align="left">43</td>
+<td align="left">Hepatic cancer metastatic</td>
+<td align="left">44</td>
+<td align="left">Focal nodular hyperplasia</td>
+</tr>
+<tr>
+<td align="left">45</td>
+<td align="left">Ascites</td>
+<td align="left">46</td>
+<td align="left">Hepatocellular carcinoma</td>
+</tr>
+<tr>
+<td align="left">47</td>
+<td align="left">Ischaemic hepatitis</td>
+<td align="left">&#x200b;</td>
+<td align="left">&#x200b;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s2-2">
+<label>2.2</label>
+<title>Adverse event signal detection methodology</title>
+<p>This study utilized a combined approach integrating the frequency-based Reporting Odds Ratio (ROR) method and the Bayesian Confidence Propagation Neural Network (BCPNN) method to detect adverse event (AE) signals associated with selective serotonin reuptake inhibitors (SSRIs). As described in <xref ref-type="table" rid="T2">Table 2</xref>, the parameter <italic>a</italic> denotes the number of reports containing both the target drug and the target adverse drug reaction (ADR), <italic>b</italic> represents reports involving the target drug with other ADRs, <italic>c</italic> corresponds to reports of the target ADR with other drugs, and <italic>d</italic> indicates reports of other drugs and other ADRs (<xref ref-type="bibr" rid="B49">Tang et al., 2021</xref>). The computational formulas for these two signal detection methods are provided in <xref ref-type="table" rid="T3">Table 3</xref>. A valid signal was defined when both methods yielded positive results, specifically when the lower limit of the ROR 95% confidence interval (CI) exceeded 1, the target drug&#x2019;s AE reports numbered at least 3, and the Information Component minus two standard deviations (IC-2SD) was greater than 0 (<xref ref-type="bibr" rid="B27">Hu et al., 2020</xref>).</p>
+<table-wrap id="T2" position="float">
+<label>TABLE 2</label>
+<caption>
+<p>Quadruple table of AEs.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">Adverse events</th>
+<th align="center">Target drug (SSRI)</th>
+<th align="center">Other drugs</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<td align="center">TargetAEs</td>
+<td align="center">A</td>
+<td align="center">C</td>
+</tr>
+<tr>
+<td align="center">Non-targetAEs</td>
+<td align="center">B</td>
+<td align="center">D</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="T3" position="float">
+<label>TABLE 3</label>
+<caption>
+<p>Two major algorithms used for signal detection. (ROR &#x3e;1 and lower 95% CI &#x3e; 1 indicates disproportional reporting; IC-2SD &#x3e; 0 indicates signal (97.5% confidence)).</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">Algorithms</th>
+<th align="center">Equation</th>
+<th align="center">Criteria</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<td rowspan="2" align="left">ROR</td>
+<td align="left">
+<inline-formula id="inf1">
+<mml:math id="m1">
+<mml:mrow>
+<mml:mtext>ROR</mml:mtext>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mfrac>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>/</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>/</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mfrac>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mfrac>
+<mml:mrow>
+<mml:mtext>ad</mml:mtext>
+</mml:mrow>
+<mml:mrow>
+<mml:mtext>bc</mml:mtext>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+<td rowspan="2" align="left">a&#x2265;3,lower limit of 95% CI &#x3e; 1</td>
+</tr>
+<tr>
+<td align="left">
+<inline-formula id="inf2">
+<mml:math id="m2">
+<mml:mrow>
+<mml:mn>95</mml:mn>
+<mml:mo>%</mml:mo>
+<mml:mtext>CI</mml:mtext>
+<mml:mo>&#x3d;</mml:mo>
+<mml:msup>
+<mml:mi mathvariant="normal">e</mml:mi>
+<mml:mrow>
+<mml:mi>ln</mml:mi>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mtext>ROR</mml:mtext>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#xb1;</mml:mo>
+<mml:mn>1.96</mml:mn>
+<mml:msqrt>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mfrac>
+<mml:mrow>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+</mml:mrow>
+</mml:mfrac>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mfrac>
+<mml:mrow>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mi mathvariant="normal">b</mml:mi>
+</mml:mrow>
+</mml:mfrac>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mfrac>
+<mml:mrow>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mi mathvariant="normal">c</mml:mi>
+</mml:mrow>
+</mml:mfrac>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mfrac>
+<mml:mrow>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mi mathvariant="normal">d</mml:mi>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:msqrt>
+</mml:mrow>
+</mml:msup>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+</tr>
+<tr>
+<td rowspan="6" align="left">BCPNN</td>
+<td align="left">IC &#x3d; <inline-formula id="inf3">
+<mml:math id="m3">
+<mml:mrow>
+<mml:msub>
+<mml:mi>log</mml:mi>
+<mml:mn>2</mml:mn>
+</mml:msub>
+<mml:mfrac>
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+<td rowspan="6" align="left">a&#x2265;3,IC025 &#x3e; 0</td>
+</tr>
+<tr>
+<td align="left">E (IC) &#x3d; <inline-formula id="inf4">
+<mml:math id="m4">
+<mml:mrow>
+<mml:msub>
+<mml:mi>log</mml:mi>
+<mml:mn>2</mml:mn>
+</mml:msub>
+<mml:mfrac>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mn>11</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+</tr>
+<tr>
+<td align="left">V(IC) &#x3d; <inline-formula id="inf5">
+<mml:math id="m5">
+<mml:mrow>
+<mml:mfrac>
+<mml:mrow>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:msup>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi>ln</mml:mi>
+<mml:mo>&#x2061;</mml:mo>
+<mml:mn>2</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mn>2</mml:mn>
+</mml:msup>
+</mml:mrow>
+</mml:mfrac>
+<mml:mrow>
+<mml:mfenced open="{" close="}" separators="|">
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="[" close="]" separators="|">
+<mml:mrow>
+<mml:mfrac>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2212;</mml:mo>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mo>&#x2212;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mn>11</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mn>11</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mn>1</mml:mn>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mrow>
+<mml:mfenced open="[" close="]" separators="|">
+<mml:mrow>
+<mml:mfrac>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2212;</mml:mo>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mo>&#x2212;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mn>1</mml:mn>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mrow>
+<mml:mfenced open="[" close="]" separators="|">
+<mml:mrow>
+<mml:mfrac>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2212;</mml:mo>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mo>&#x2212;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mn>1</mml:mn>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+</tr>
+<tr>
+<td align="left">
+<inline-formula id="inf6">
+<mml:math id="m6">
+<mml:mrow>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mn>11</mml:mn>
+<mml:mfrac>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">d</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+<mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">b</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mi mathvariant="normal">a</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">c</mml:mi>
+<mml:mo>&#x2b;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:mfrac>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+</tr>
+<tr>
+<td align="left">95% CI &#x3d; E (IC)&#xb1;2 <inline-formula id="inf7">
+<mml:math id="m7">
+<mml:mrow>
+<mml:msqrt>
+<mml:mrow>
+<mml:mi mathvariant="normal">V</mml:mi>
+<mml:mrow>
+<mml:mfenced open="(" close=")" separators="|">
+<mml:mrow>
+<mml:mtext>IC</mml:mtext>
+</mml:mrow>
+</mml:mfenced>
+</mml:mrow>
+</mml:mrow>
+</mml:msqrt>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+</tr>
+<tr>
+<td align="left">
+<inline-formula id="inf8">
+<mml:math id="m8">
+<mml:mrow>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mn>1</mml:mn>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mn>1</mml:mn>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mn>1</mml:mn>
+<mml:mo>;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b1;</mml:mi>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b2;</mml:mi>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mn>2</mml:mn>
+<mml:mo>;</mml:mo>
+<mml:mi mathvariant="normal">&#x3b3;</mml:mi>
+<mml:mn>11</mml:mn>
+<mml:mo>&#x3d;</mml:mo>
+<mml:mn>1</mml:mn>
+</mml:mrow>
+</mml:math>
+</inline-formula>
+</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s2-3">
+<label>2.3</label>
+<title>Network analysis of SSRIs- DILI gene interactions</title>
+<p>Network analysis, a cross-disciplinary approach, investigates drug-biological system interactions at the network level by integrating diverse biological data types&#x2014;including drug-target interactions, protein-protein interactions, gene expression profiles, and disease associations&#x2014;into comprehensive network models. In this study, biological entities such as SSRIs, drug targets, genes, and liver injury-associated proteins are represented as nodes within the network, while their interactions are depicted as edges. By applying graph theory and network analysis techniques to scrutinize the structural and functional properties of these networks, we aim to predict potential targets and pathways implicated in SSRI-associated DILI, thereby elucidating the molecular mechanisms underlying this adverse effect (<xref ref-type="bibr" rid="B44">She et al., 2024</xref>).</p>
+</sec>
+<sec id="s2-4">
+<label>2.4</label>
+<title>Collection and screening of targets</title>
+<p>For potential drug targets, the chemical structures of four drugs were identified from the DrugBank database and literature, visualized using the PubChem database. Drug targets were predicted via the online tool PharmMapper with default parameters, retaining targets with a fit score &#x2265;2.8 and z-score &#x2265;0. Fit score &#x2265;2.8 was selected based on the platform&#x2019;s recommended threshold (top 10% of normalized fit scores), which achieves 85% sensitivity and 78% specificity in cross-validation studies. Z-score &#x2265;0 was applied to retain targets scoring above the random distribution mean (<xref ref-type="bibr" rid="B56">Wang et al., 2017</xref>). To enhance data consistency and comparability, severe liver injury adverse event signals in the FAERS database, originally encoded as MedDRA Preferred Terms (PTs), were standardized to Medical Subject Headings (MeSH) terms, facilitating cross-database searches for disease-associated genes in comprehensive repositories such as OMIM, CTD, and GeneCards (<xref ref-type="bibr" rid="B50">Tang et al., 2024</xref>).</p>
+<p>For disease targets, a multi-source approach was employed to retrieve liver injury-related genes from OMIM, CTD, and GeneCards. Specific search and filtering criteria were applied: genes with inference scores in the top 5% from CTD and relevance scores &#x2265;3 from GeneCards were prioritized (<xref ref-type="bibr" rid="B50">Tang et al., 2024</xref>). Detailed screening metrics and parameters are outlined in <xref ref-type="table" rid="T4">Table 4</xref>. To improve specificity, viral hepatitis-associated genes identified through OMIM were excluded from the liver injury module. Gene IDs and symbols for both drug and disease targets were standardized using the UniProt database. Strongly disease-relevant genes were further refined by applying the CTD database&#x2019;s top 5% inference score threshold.</p>
+<table-wrap id="T4" position="float">
+<label>TABLE 4</label>
+<caption>
+<p>Search entries and inclusion criteria for disease genes in each disease database.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">Database</th>
+<th align="center">Search for terms</th>
+<th align="center">Filter criteria for terms</th>
+<th align="left">Targets in uniport</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<th colspan="4" align="left">A</th>
+</tr>
+<tr>
+<td rowspan="7" align="left">OMIM</td>
+<td align="left">&#x201c;Autoimmune, Hepatitis-Virus&#x201d;</td>
+<td rowspan="7" align="left">&#x2014;&#x2014;</td>
+<td rowspan="7" align="left">84</td>
+</tr>
+<tr>
+<td align="left">Hepatic Failure-Virus&#x201d;</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Hepatotoxicity-Virus&#x201d;</td>
+</tr>
+<tr>
+<td align="left">Chemical And Induced Liver Injury Chromic-Virus</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Liver Cirrhosis, Biliary-Virus&#x201d;</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Non-Alcoholic Fatty Liver Disease-Virus&#x201d;</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Liver Injury-Virus&#x201d;</td>
+</tr>
+<tr>
+<td align="left">GeneCard</td>
+<td align="left">&#x201c;Hepatotoxicity&#x201d;</td>
+<td align="left">Relevance score &#x2265; 5</td>
+<td align="left">24</td>
+</tr>
+<tr>
+<th colspan="4" align="left">B</th>
+</tr>
+<tr>
+<td rowspan="10" align="left">The Comparative Toxicogenomics Database (CTD)</td>
+<td align="left">&#x201c;Chemical And Drug Induced Liver Injury Chromic&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 29.32</td>
+<td rowspan="10" align="left">912</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Hepatitis&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 89.71</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Hepatic Failure&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 80.68</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Hepatic Failure, Acure&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 87.51</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Liver Cirrhosis, Biliary&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 34.37</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Non-Alcoholic Fatty Liver Disease&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 129.73</td>
+</tr>
+<tr>
+<td align="left">Autoimmune Hepatitis</td>
+<td align="left">TOP 5% inference score &#x3e; 24.19</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Mass Hepatic Necrosis&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 55.77</td>
+</tr>
+<tr>
+<td align="left">&#x201c;Hepatic Encephalopathy&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 73.57</td>
+</tr>
+<tr>
+<td align="left">&#x201c;End Stage Liver Disease&#x201d;</td>
+<td align="left">TOP 5% inference score &#x3e; 18.05</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn>
+<p>After merging and deduplicating the three data sources (OMIM, GeneCard, and CTD), and removing viral hepatitis-associated genes, the final total number of unique targets is 852.</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s2-5">
+<label>2.5</label>
+<title>Gene enrichment and pathway analysis</title>
+<p>Gene enrichment analysis was conducted using the DAVID database to explore the core mechanisms underlying SSRI-induced drug-induced liver injury (DILI). The shortest distance (<italic>ds</italic>) between nodes was calculated, where <italic>ds</italic> &#x3d; 0 indicates overlapping targets between the disease module and the drug (<xref ref-type="bibr" rid="B46">Sherman et al., 2022</xref>). For the overlapping network, this study selected intersection targets between the six SSRIs and the liver injury module based on the shortest distance (<italic>ds</italic> &#x3d; 0). Protein-protein interaction (PPI) networks and functional enrichment analyses (Gene Ontology, GO; Kyoto Encyclopedia of Genes and Genomes, KEGG) were performed on these overlapping targets to identify potential core mechanisms in SSRI-induced hepatotoxicity. Enrichment results with Bonferroni-corrected <italic>p</italic>-values &#x3c; 0.01 were considered significant. Visualization of the enriched networks was executed using Cytoscape 3.9, revealing distinct pathological pathways associated with SSRI-related liver injury (<xref ref-type="bibr" rid="B36">Menche et al., 2015</xref>).</p>
+</sec>
+</sec>
+<sec sec-type="results" id="s3">
+<label>3</label>
+<title>Result</title>
+<sec id="s3-1">
+<label>3.1</label>
+<title>Descriptive analysis of cases of adverse events related to DILI caused by SSRIs</title>
+<p>Among severe drug-induced liver injury (DILI) adverse event reports for the six SSRIs, female patients predominated over males in all agents except fluvoxamine which has an equal ratio of male to female patients. Middle-aged patients (45&#x2013;64&#xa0;years) constituted the largest demographic group for escitalopram, paroxetine, and citalopram, accounting for 27.8%, 30.1%, and 26.6% of cases, respectively. Sertraline exhibited the highest proportion of young adults (18&#x2013;44&#xa0;years) at 30.2%, while fluoxetine showed comparable representation of both young (18&#x2013;44&#xa0;years) and middle-aged (45&#x2013;64&#xa0;years) groups at 32.0% each. Regarding reporter roles, physician-reported cases predominated across five SSRIs, excluding fluvoxamine. Hospitalization represented the most frequent outcome for escitalopram (47.2%) and fluvoxamine (55.6%), whereas other medically significant events dominated outcomes for fluoxetine (51.3%), paroxetine (48.3%), sertraline (49.0%), and citalopram (45.0%). Geographically, the majority of reports originated from European and North American countries, with France, the United Kingdom, Germany, and the United States contributing the highest proportions. Notably, Denmark accounted for 19.0% of escitalopram-related reports, ranking second only to France in this subset. The specific results are shown in <xref ref-type="table" rid="T5">Table 5</xref>.</p>
+<table-wrap id="T5" position="float">
+<label>TABLE 5</label>
+<caption>
+<p>Characteristics of reports on SSRIs-associated DILIs in the FAERS database.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">Characteristics</th>
+<th align="center">Escitalopram</th>
+<th align="center">Fluvoxamine</th>
+<th align="center">Fluoxetine</th>
+<th align="center">Paroxetine</th>
+<th align="center">Sertraline</th>
+<th align="center">Citalopram</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<td align="center">Number of reports</td>
+<td align="center">252</td>
+<td align="center">9</td>
+<td align="center">306</td>
+<td align="center">236</td>
+<td align="center">463</td>
+<td align="center">429</td>
+</tr>
+<tr>
+<th colspan="7" align="left">Gender</th>
+</tr>
+<tr>
+<td align="center">Male</td>
+<td align="center">96 (38.1)</td>
+<td align="center">4 (44.4)</td>
+<td align="center">97 (31.7)</td>
+<td align="center">79 (33.5)</td>
+<td align="center">146 (31.6)</td>
+<td align="center">124 (28.9)</td>
+</tr>
+<tr>
+<td align="center">Female</td>
+<td align="center">125 (49.6)</td>
+<td align="center">4 (44.4)</td>
+<td align="center">187 (61.1)</td>
+<td align="center">134 (56.9)</td>
+<td align="center">252 (54.4)</td>
+<td align="center">250 (58.3)</td>
+</tr>
+<tr>
+<td align="center">Unknown</td>
+<td align="center">31 (12.3)</td>
+<td align="center">1 (11.1)</td>
+<td align="center">22 (7.2)</td>
+<td align="center">23 (9.7)</td>
+<td align="center">65 (14.0)</td>
+<td align="center">55 (12.8)</td>
+</tr>
+<tr>
+<th colspan="7" align="left">Age</th>
+</tr>
+<tr>
+<td align="center">&#x3c;18</td>
+<td align="center">11 (4.4)</td>
+<td align="center">3 (33.3)</td>
+<td align="center">41 (11.6)</td>
+<td align="center">11 (4.7)</td>
+<td align="center">42 (9.4)</td>
+<td align="center">11 (2.6)</td>
+</tr>
+<tr>
+<td align="center">18-44</td>
+<td align="center">42 (16.7)</td>
+<td align="center">3 (33.3)</td>
+<td align="center">98 (27.7)</td>
+<td align="center">55 (23.3)</td>
+<td align="center">140 (31.5)</td>
+<td align="center">86 (20.0)</td>
+</tr>
+<tr>
+<td align="center">45-64</td>
+<td align="center">70 (27.8)</td>
+<td align="center">0 (0)</td>
+<td align="center">98 (27.7)</td>
+<td align="center">71 (30.1)</td>
+<td align="center">91 (20.4)</td>
+<td align="center">114 (26.7)</td>
+</tr>
+<tr>
+<td align="center">&#x2265;65</td>
+<td align="center">56 (22.3)</td>
+<td align="center">1 (11.1)</td>
+<td align="center">70 (19.8)</td>
+<td align="center">57 (24.2)</td>
+<td align="center">93 (20.9)</td>
+<td align="center">99 (23.1)</td>
+</tr>
+<tr>
+<td align="center">Unknown</td>
+<td align="center">73 (29.0)</td>
+<td align="center">2 (22.2)</td>
+<td align="center">37 (10.5)</td>
+<td align="center">42 (17.8)</td>
+<td align="center">80 (17.9)</td>
+<td align="center">119 (27.8)</td>
+</tr>
+<tr>
+<th colspan="7" align="left">Reporter</th>
+</tr>
+<tr>
+<td align="center">Physician</td>
+<td align="center">93 (36.9)</td>
+<td align="center">5 (55.6)</td>
+<td align="center">106 (34.6)</td>
+<td align="center">74 (31.4)</td>
+<td align="center">167 (36.1)</td>
+<td align="center">152 (35.5)</td>
+</tr>
+<tr>
+<td align="center">Pharmacist</td>
+<td align="center">34 (13.5)</td>
+<td align="center">2 (22.2)</td>
+<td align="center">22 (7.2)</td>
+<td align="center">31 (13.1)</td>
+<td align="center">49 (10.6)</td>
+<td align="center">63 (14.7)</td>
+</tr>
+<tr>
+<td align="center">Consumer</td>
+<td align="center">24 (9.5)</td>
+<td align="center">0 (0)</td>
+<td align="center">76 (24.8)</td>
+<td align="center">92 (39.0)</td>
+<td align="center">63 (13.6)</td>
+<td align="center">44 (10.3)</td>
+</tr>
+<tr>
+<td align="center">Other healthcare professional</td>
+<td align="center">81 (32.1)</td>
+<td align="center">0 (0)</td>
+<td align="center">61 (20)</td>
+<td align="center">20 (8.5)</td>
+<td align="center">102 (22.0)</td>
+<td align="center">126 (29.4)</td>
+</tr>
+<tr>
+<td align="center">Other</td>
+<td align="center">20 (7.9)</td>
+<td align="center">2 (22.2)</td>
+<td align="center">41 (13.4)</td>
+<td align="center">19 (8.1)</td>
+<td align="center">82 (17.7)</td>
+<td align="center">44 (10.3)</td>
+</tr>
+<tr>
+<th colspan="7" align="left">Outcome</th>
+</tr>
+<tr>
+<td align="center">Hospitalization</td>
+<td align="center">119 (47.2)</td>
+<td align="center">5 (55.6)</td>
+<td align="center">113 (36.9)</td>
+<td align="center">99 (41.9)</td>
+<td align="center">174 (37.6)</td>
+<td align="center">174 (40.5)</td>
+</tr>
+<tr>
+<td align="center">Life-threatening</td>
+<td align="center">11 (4.4)</td>
+<td align="center">0 (0)</td>
+<td align="center">18 (5.9)</td>
+<td align="center">4 (1.7)</td>
+<td align="center">28 (6.1)</td>
+<td align="center">14 (3.3)</td>
+</tr>
+<tr>
+<td align="center">Death</td>
+<td align="center">6 (2.4)</td>
+<td align="center">0 (0)</td>
+<td align="center">16 (5.2)</td>
+<td align="center">16 (6.8)</td>
+<td align="center">29 (6.3)</td>
+<td align="center">44 (10.3)</td>
+</tr>
+<tr>
+<td align="center">Disability</td>
+<td align="center">2 (0)</td>
+<td align="center">0 (0)</td>
+<td align="center">2 (0.7)</td>
+<td align="center">3 (1.3)</td>
+<td align="center">5 (1.1)</td>
+<td align="center">4 (0.9)</td>
+</tr>
+<tr>
+<td align="center">Other</td>
+<td align="center">114 (45.2)</td>
+<td align="center">4 (44.4)</td>
+<td align="center">157 (51.2)</td>
+<td align="center">114 (48.3)</td>
+<td align="center">227 (49.0)</td>
+<td align="center">193 (45.0)</td>
+</tr>
+<tr>
+<th colspan="7" align="left">Reported year</th>
+</tr>
+<tr>
+<td align="center">2013</td>
+<td align="center">23 (9.1)</td>
+<td align="center">0 (0)</td>
+<td align="center">18 (5.9)</td>
+<td align="center">6 (2.5)</td>
+<td align="center">23 (4.9)</td>
+<td align="center">13 (3.0)</td>
+</tr>
+<tr>
+<td align="center">2014</td>
+<td align="center">7 (2.8)</td>
+<td align="center">0 (0)</td>
+<td align="center">21 (6.9)</td>
+<td align="center">1 (0.4)</td>
+<td align="center">4 (0.9)</td>
+<td align="center">5 (1.2)</td>
+</tr>
+<tr>
+<td align="center">2015</td>
+<td align="center">11 (4.4)</td>
+<td align="center">1 (11.1)</td>
+<td align="center">15 (4.9)</td>
+<td align="center">18 (7.6)</td>
+<td align="center">27 (5.8)</td>
+<td align="center">20 (4.7)</td>
+</tr>
+<tr>
+<td align="center">2016</td>
+<td align="center">22 (8.7)</td>
+<td align="center">1 (11.1)</td>
+<td align="center">17 (5.5)</td>
+<td align="center">16 (6.8)</td>
+<td align="center">32 (6.9)</td>
+<td align="center">42 (9.8)</td>
+</tr>
+<tr>
+<td align="center">2017</td>
+<td align="center">22 (8.7)</td>
+<td align="center">1 (11.1)</td>
+<td align="center">17 (5.5)</td>
+<td align="center">17 (7.2)</td>
+<td align="center">63 (13.6)</td>
+<td align="center">55 (12.8)</td>
+</tr>
+<tr>
+<td align="center">2018</td>
+<td align="center">49 (19.4)</td>
+<td align="center">0 (0)</td>
+<td align="center">49 (16.0)</td>
+<td align="center">38 (16.1)</td>
+<td align="center">49 (10.6)</td>
+<td align="center">92 (21.4)</td>
+</tr>
+<tr>
+<td align="center">2019</td>
+<td align="center">41 (16.3)</td>
+<td align="center">3 (33.3)</td>
+<td align="center">25 (8.2)</td>
+<td align="center">29 (12.3)</td>
+<td align="center">83 (17.9)</td>
+<td align="center">64 (14.9)</td>
+</tr>
+<tr>
+<td align="center">2020</td>
+<td align="center">19 (7.5)</td>
+<td align="center">0 (0)</td>
+<td align="center">21 (6.9)</td>
+<td align="center">30 (12.7)</td>
+<td align="center">61 (13.2)</td>
+<td align="center">31 (7.2)</td>
+</tr>
+<tr>
+<td align="center">2021</td>
+<td align="center">16 (6.3)</td>
+<td align="center">0 (0)</td>
+<td align="center">38 (12.4)</td>
+<td align="center">25 (10.6)</td>
+<td align="center">40 (8.6)</td>
+<td align="center">25 (5.8)</td>
+</tr>
+<tr>
+<td align="center">2022</td>
+<td align="center">18 (7.1)</td>
+<td align="center">3 (33.3)</td>
+<td align="center">40 (13.1)</td>
+<td align="center">25 (10.6)</td>
+<td align="center">50 (10.8)</td>
+<td align="center">33 (7.7)</td>
+</tr>
+<tr>
+<td align="center">2023</td>
+<td align="center">24 (9.5)</td>
+<td align="center">0 (0)</td>
+<td align="center">44 (14.4)</td>
+<td align="center">32 (13.5)</td>
+<td align="center">31 (6.7)</td>
+<td align="center">49 (11.4)</td>
+</tr>
+<tr>
+<th colspan="7" align="left">Reported country (top 5)</th>
+</tr>
+<tr>
+<td align="center">FR</td>
+<td align="center">89 (35.4)</td>
+<td align="center">3 (33.3)</td>
+<td align="center">102 (33.3)</td>
+<td align="center">108 (45.7)</td>
+<td align="center">110 (23.8)</td>
+<td align="center">115 (26.9)</td>
+</tr>
+<tr>
+<td align="center">DK</td>
+<td align="center">48 (19.0)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">USA</td>
+<td align="center">30 (11.9)</td>
+<td align="center">-</td>
+<td align="center">27 (8.8)</td>
+<td align="center">-</td>
+<td align="center">67 (14.5)</td>
+<td align="center">57 (13.3)</td>
+</tr>
+<tr>
+<td align="center">ES</td>
+<td align="center">18 (7.1)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">9 (3.8)</td>
+<td align="center">29 (6.3)</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">IN</td>
+<td align="center">10 (3.9)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">CN</td>
+<td align="center">-</td>
+<td align="center">1 (11.1)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">DE</td>
+<td align="center">-</td>
+<td align="center">1 (11.1)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">44 (10.3)</td>
+</tr>
+<tr>
+<td align="center">UK</td>
+<td align="center">-</td>
+<td align="center">1 (11.1)</td>
+<td align="center">89 (29.1)</td>
+<td align="center">54 (22.8)</td>
+<td align="center">113 (24.4)</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">JP</td>
+<td align="center">-</td>
+<td align="center">1 (11.1)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">CA</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">22 (7.2)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">PT</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">17 (5.6)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">IT</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">14 (5.9)</td>
+<td align="center">-</td>
+<td align="center">33 (7.7)</td>
+</tr>
+<tr>
+<td align="center">NL</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">9 (3.8)</td>
+<td align="center">19 (4.1)</td>
+<td align="center">37 (8.6)</td>
+</tr>
+<tr>
+<td align="center">Other</td>
+<td align="center">57 (22.8)</td>
+<td align="center">2 (22.2)</td>
+<td align="center">49 (16.0)</td>
+<td align="center">42 (17.8)</td>
+<td align="center">125 (27.0)</td>
+<td align="center">143 (33.4)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s3-2">
+<label>3.2</label>
+<title>Frequency distribution of DILI-related adverse events associated with SSRIs</title>
+<p>The top 10 severe hepatobiliary adverse events (AEs) associated with each SSRI, ranked by reporting frequency, are summarized in <xref ref-type="table" rid="T6">Table 6</xref>. For escitalopram, the five most frequently reported severe liver injuries were hepatocellular injury, drug-induced liver injury (DILI), cholestatic hepatitis, hepatitis, and hepatic disorder. Fluoxetine exhibited the highest reporting rates for DILI, hepatocellular injury, hepatic steatosis, liver injury, and hepatotoxicity. Paroxetine-related reports predominantly featured hepatocellular injury, hepatocellular lysis, DILI, hepatic steatosis, and liver injury. Sertraline was primarily associated with DILI, hepatocellular injury, hepatotoxicity, hepatic steatosis, and liver failure. Citalopram showed high frequencies of DILI, hepatocellular injury, liver injury, liver failure, and cholestatic hepatitis. In contrast, fluvoxamine had the highest reporting rate for hepatocellular injury alone. Excluding fluvoxamine, DILI and hepatocellular injury consistently ranked among the top three reported AEs across the remaining five SSRIs, highlighting their shared hepatotoxic risks.</p>
+<table-wrap id="T6" position="float">
+<label>TABLE 6</label>
+<caption>
+<p>The top ten adverse events of DILI reported in SSRIs reports.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">Escitalopram</th>
+<th align="center">N</th>
+<th align="center">Fluoxetine</th>
+<th align="center">N</th>
+<th align="center">Paroxetine</th>
+<th align="center">N</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<td align="center">Hepatocellular injury</td>
+<td align="center">51</td>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">64</td>
+<td align="center">Hepatocellular injury</td>
+<td align="center">70</td>
+</tr>
+<tr>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">44</td>
+<td align="center">Hepatocellular injury</td>
+<td align="center">55</td>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">39</td>
+</tr>
+<tr>
+<td align="center">Hepatitis cholestatic</td>
+<td align="center">31</td>
+<td align="center">Hepatic steatosis</td>
+<td align="center">34</td>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">29</td>
+</tr>
+<tr>
+<td align="center">Hepatitis</td>
+<td align="center">21</td>
+<td align="center">Liver injury</td>
+<td align="center">33</td>
+<td align="center">Hepatic steatosis</td>
+<td align="center">21</td>
+</tr>
+<tr>
+<td align="center">Liver disorder</td>
+<td align="center">21</td>
+<td align="center">Hepatotoxicity</td>
+<td align="center">26</td>
+<td align="center">Liver injury</td>
+<td align="center">17</td>
+</tr>
+<tr>
+<td align="center">Autoimmune hepatitis</td>
+<td align="center">20</td>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">24</td>
+<td align="center">Hepatitis</td>
+<td align="center">13</td>
+</tr>
+<tr>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">16</td>
+<td align="center">Ascites</td>
+<td align="center">19</td>
+<td align="center">Liver disorder</td>
+<td align="center">11</td>
+</tr>
+<tr>
+<td align="center">Hepatic failure</td>
+<td align="center">16</td>
+<td align="center">Hepatitis</td>
+<td align="center">17</td>
+<td align="center">Hepatic failure</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="center">Mixed liver injury</td>
+<td align="center">12</td>
+<td align="center">Acute hepatic failure</td>
+<td align="center">11</td>
+<td align="center">Hepatic encephalopathy</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="center">Liver injury</td>
+<td align="center">10</td>
+<td align="center">Hepatic cirrhosis</td>
+<td align="center">9</td>
+<td align="center">Hepatitis fulminant</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="center">Sertraline</td>
+<td align="center">N</td>
+<td align="center">Citalopram</td>
+<td align="center">N</td>
+<td align="center">Fluvoxamine<xref ref-type="table-fn" rid="Tfn1">&#x2a;</xref>
+</td>
+<td align="center">N</td>
+</tr>
+<tr>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">64</td>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">76</td>
+<td align="center">Hepatocellular injury</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="center">Hepatocellular injury</td>
+<td align="center">53</td>
+<td align="center">Hepatocellular injury</td>
+<td align="center">70</td>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">Hepatotoxicity</td>
+<td align="center">51</td>
+<td align="center">Liver injury</td>
+<td align="center">48</td>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">Hepatic steatosis</td>
+<td align="center">40</td>
+<td align="center">Hepatic failure</td>
+<td align="center">37</td>
+<td align="center">Hepatic steatosis</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">Hepatic failure</td>
+<td align="center">38</td>
+<td align="center">Hepatitis cholestatic</td>
+<td align="center">33</td>
+<td align="center">Hepatitis</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">Liver transplant</td>
+<td align="center">38</td>
+<td align="center">Hepatitis</td>
+<td align="center">29</td>
+<td align="center">Liver Surgery</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">37</td>
+<td align="center">Hepatic steatosis</td>
+<td align="center">28</td>
+<td align="center">Hepatic failure</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="center">Hepatitis cholestatic</td>
+<td align="center">37</td>
+<td align="center">Mixed liver injury</td>
+<td align="center">28</td>
+<td align="left">&#x200b;</td>
+<td align="left">&#x200b;</td>
+</tr>
+<tr>
+<td align="center">Primary biliary cholangitis</td>
+<td align="center">29</td>
+<td align="center">Liver disorder</td>
+<td align="center">27</td>
+<td align="left">&#x200b;</td>
+<td align="left">&#x200b;</td>
+</tr>
+<tr>
+<td align="center">Hepatitis</td>
+<td align="center">27</td>
+<td align="center">Acute hepatic failure</td>
+<td align="center">22</td>
+<td align="left">&#x200b;</td>
+<td align="left">&#x200b;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="Tfn1">
+<label>&#x2a;</label>
+<p>Only 7 distinct DILI, terms were reported for fluvoxamine due to low total report count (N &#x3d; 9).</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s3-3">
+<label>3.3</label>
+<title>Distribution of adverse event signals of DILI caused by SSRIs</title>
+<p>Analysis of severe hepatobiliary adverse events (AEs) associated with six SSRIs in the FAERS database revealed distinct signal profiles (<xref ref-type="table" rid="T7">Table 7</xref>). Escitalopram exhibited the strongest signal for cholestatic hepatitis (ROR [95%CI] &#x3d; 5.82, IC025 &#x3d; 2.23), while fluoxetine showed the highest signal strength for hepatocellular injury (ROR [95%CI] &#x3d; 2.55, IC025 &#x3d; 1.28). Paroxetine was most strongly associated with chronic active hepatitis (ROR [95%CI] &#x3d; 12.89, IC025 &#x3d; 0.52). For sertraline, hemorrhagic liver cyst displayed the strongest signal via the Reporting Odds Ratio method (ROR [95%CI] &#x3d; 14.20, IC025 &#x3d; 1.36), whereas primary biliary cholangitis emerged as the top signal using the Bayesian Confidence Propagation Neural Network approach (ROR [95%CI] &#x3d; 3.79, IC025 &#x3d; 1.71). Citalopram demonstrated the strongest signal for mixed liver injury (ROR [95%CI] &#x3d; 4.76, IC025 &#x3d; 1.97), highlighting variability in hepatotoxic risk profiles across SSRIs.</p>
+<table-wrap id="T7" position="float">
+<label>TABLE 7</label>
+<caption>
+<p>The distribution of signals for serious liver disease adverse events (SMQ) related to six SSRIs drugs.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th align="center">Drug</th>
+<th align="center">PT term</th>
+<th align="center">N</th>
+<th align="center">ROR (95%CI)</th>
+<th align="center">IC (IC025)</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<td rowspan="6" align="center">Escitalopram</td>
+<td align="center">Hepatocellular injury</td>
+<td align="center">51</td>
+<td align="center">2.71</td>
+<td align="center">1.36</td>
+</tr>
+<tr>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">44</td>
+<td align="center">1.24</td>
+<td align="center">0.28</td>
+</tr>
+<tr>
+<td align="center">Hepatitis cholestatic</td>
+<td align="center">31</td>
+<td align="center">5.82</td>
+<td align="center">2.23</td>
+</tr>
+<tr>
+<td align="center">Autoimmune hepatitis</td>
+<td align="center">20</td>
+<td align="center">2.30</td>
+<td align="center">1.03</td>
+</tr>
+<tr>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">16</td>
+<td align="center">1.50</td>
+<td align="center">0.47</td>
+</tr>
+<tr>
+<td align="center">Mixed liver injury</td>
+<td align="center">12</td>
+<td align="center">3.36</td>
+<td align="center">1.29</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Fluvoxamine</td>
+<td align="center" style="background-color:#D9D9D9">Hepatocellular injury</td>
+<td align="center" style="background-color:#D9D9D9">3</td>
+<td align="center" style="background-color:#D9D9D9">1.45</td>
+<td align="center" style="background-color:#D9D9D9">0.18</td>
+</tr>
+<tr>
+<td rowspan="5" align="center">Fluoxetine</td>
+<td align="center">Drug-induced liver injury</td>
+<td align="center">64</td>
+<td align="center">1.64</td>
+<td align="center">0.68</td>
+</tr>
+<tr>
+<td align="center">Hepatocellular injury</td>
+<td align="center">55</td>
+<td align="center">2.55</td>
+<td align="center">1.28</td>
+</tr>
+<tr>
+<td align="center">Hepatic steatosis</td>
+<td align="center">34</td>
+<td align="center">1.39</td>
+<td align="center">0.43</td>
+</tr>
+<tr>
+<td align="center">Liver injury</td>
+<td align="center">33</td>
+<td align="center">1.17</td>
+<td align="center">0.20</td>
+</tr>
+<tr>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">24</td>
+<td align="center">2.12</td>
+<td align="center">0.96</td>
+</tr>
+<tr>
+<td rowspan="4" align="center" style="background-color:#D9D9D9">Paroxetine</td>
+<td align="center" style="background-color:#D9D9D9">Hepatocellular injury</td>
+<td align="center" style="background-color:#D9D9D9">70</td>
+<td align="center" style="background-color:#D9D9D9">4.02</td>
+<td align="center" style="background-color:#D9D9D9">0.03</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Hepatic cytolysis</td>
+<td align="center" style="background-color:#D9D9D9">39</td>
+<td align="center" style="background-color:#D9D9D9">4.53</td>
+<td align="center" style="background-color:#D9D9D9">0.05</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Hepatitis fulminant</td>
+<td align="center" style="background-color:#D9D9D9">7</td>
+<td align="center" style="background-color:#D9D9D9">1.73</td>
+<td align="center" style="background-color:#D9D9D9">0.26</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Hepatitis chronic active</td>
+<td align="center" style="background-color:#D9D9D9">3</td>
+<td align="center" style="background-color:#D9D9D9">12.89</td>
+<td align="center" style="background-color:#D9D9D9">0.52</td>
+</tr>
+<tr>
+<td rowspan="10" align="center">Sertraline</td>
+<td align="center">Hepatocellular injury</td>
+<td align="center">53</td>
+<td align="center">1.22</td>
+<td align="center">0.26</td>
+</tr>
+<tr>
+<td align="center">Hepatic cytolysis</td>
+<td align="center">37</td>
+<td align="center">1.77</td>
+<td align="center">0.76</td>
+</tr>
+<tr>
+<td align="center">Hepatitis cholestatic</td>
+<td align="center">37</td>
+<td align="center">3.09</td>
+<td align="center">1.50</td>
+</tr>
+<tr>
+<td align="center">Primary biliary cholangitis</td>
+<td align="center">29</td>
+<td align="center">3.79</td>
+<td align="center">1.71</td>
+</tr>
+<tr>
+<td align="center">Hepatitis acute</td>
+<td align="center">18</td>
+<td align="center">1.10</td>
+<td align="center">0.09</td>
+</tr>
+<tr>
+<td align="center">Hepatitis fulminant</td>
+<td align="center">10</td>
+<td align="center">1.16</td>
+<td align="center">0.09</td>
+</tr>
+<tr>
+<td align="center">Oesophageal varices haemorrhage</td>
+<td align="center">7</td>
+<td align="center">4.64</td>
+<td align="center">1.17</td>
+</tr>
+<tr>
+<td align="center">Haemorrhagic hepatic cyst</td>
+<td align="center">6</td>
+<td align="center">14.20</td>
+<td align="center">1.36</td>
+</tr>
+<tr>
+<td align="center">Mixed liver injury</td>
+<td align="center">3</td>
+<td align="center">5.92</td>
+<td align="center">0.28</td>
+</tr>
+<tr>
+<td align="center">Non-alcoholic steatohepatitis</td>
+<td align="center">3</td>
+<td align="center">2.93</td>
+<td align="center">0.12</td>
+</tr>
+<tr>
+<td rowspan="6" align="center" style="background-color:#D9D9D9">Citalopram</td>
+<td align="center" style="background-color:#D9D9D9">Drug-induced liver injury</td>
+<td align="center" style="background-color:#D9D9D9">76</td>
+<td align="center" style="background-color:#D9D9D9">1.14</td>
+<td align="center" style="background-color:#D9D9D9">0.17</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Hepatocellular injury</td>
+<td align="center" style="background-color:#D9D9D9">70</td>
+<td align="center" style="background-color:#D9D9D9">1.92</td>
+<td align="center" style="background-color:#D9D9D9">0.90</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Liver injury</td>
+<td align="center" style="background-color:#D9D9D9">48</td>
+<td align="center" style="background-color:#D9D9D9">1.04</td>
+<td align="center" style="background-color:#D9D9D9">0.04</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Hepatitis cholestatic</td>
+<td align="center" style="background-color:#D9D9D9">33</td>
+<td align="center" style="background-color:#D9D9D9">3.11</td>
+<td align="center" style="background-color:#D9D9D9">1.49</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Mixed liver injury</td>
+<td align="center" style="background-color:#D9D9D9">28</td>
+<td align="center" style="background-color:#D9D9D9">4.76</td>
+<td align="center" style="background-color:#D9D9D9">1.97</td>
+</tr>
+<tr>
+<td align="center" style="background-color:#D9D9D9">Autoimmune hepatitis</td>
+<td align="center" style="background-color:#D9D9D9">20</td>
+<td align="center" style="background-color:#D9D9D9">1.14</td>
+<td align="center" style="background-color:#D9D9D9">0.14</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s3-4">
+<label>3.4</label>
+<title>Time-to-onset analysis of SSRI-Induced liver injury</title>
+<p>This study collected time-to-onset data for adverse events (AEs) associated with five SSRIs from the FAERS database, excluding fluvoxamine due to insufficient sample size for visualization. After removing duplicate and erroneous reports, 106 escitalopram, 97 fluoxetine, 128 paroxetine, 196 sertraline, and 148 citalopram cases provided valid onset time information. As shown in <xref ref-type="fig" rid="F2">Figure 2</xref>, the majority of AEs occurred within the first month of treatment initiation. Delayed onset (beyond 1&#xa0;year) was observed in 21.88% of paroxetine, 13.4% of fluoxetine, and 14.15% of escitalopram cases. For sertraline, 14.8% of AEs manifested between one to 2&#xa0;months, while citalopram-associated AEs showed an 11.49% incidence between two to 3&#xa0;months, reflecting variability in latency periods across SSRIs.</p>
+<fig id="F2" position="float">
+<label>FIGURE 2</label>
+<caption>
+<p>Distribution of time-to-onset for SSRI-associated DILI reports (excluding fluvoxamine, N &#x3d; 675). The majority of events (63.4%) occurred within the first 30 days of treatment initiation.</p>
+</caption>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="fphar-17-1842778-g002.tif">
+<alt-text content-type="machine-generated">Grouped bar charts display time to event onset in days for five antidepressants: citalopram, escitalopram, fluoxetine, paroxetine, and sertraline. Each chart compares case number (blue bars) and percentage (red bars) across six time intervals. For all medications, most events occur in the zero to thirty-day interval, shown by the longest bars, with fewer events as time increases. Legends clarify color coding, and medication names are labeled above each chart. The charts aim to illustrate when adverse events most frequently occur after starting these medications.</alt-text>
+</graphic>
+</fig>
+<p>As illustrated in <xref ref-type="fig" rid="F3">Figure 3</xref>, the cumulative distribution curves demonstrate the time to onset of SSRIs-associated drug-induced liver injury (DILI) across different subgroups (A. Age B. Sex C. Outcome D. Specific SSRIs agents). Statistical analyses were performed using nonparametric Wilcoxon rank-sum test and Kruskal-Wallis rank-sum test. Significant differences in onset time were observed among age groups (P &#x3c; 0.01), with the 18-44 age group exhibiting the shortest median onset time (22&#xa0;days), followed by the 45-64 group (27&#xa0;days) and the over-65 group (29&#xa0;days), while the under-18 group showed the longest median onset time (45&#xa0;days). Similarly, outcome subgroups revealed statistically significant variations (P &#x3c; 0.01), where the mortality group demonstrated the longest median onset time (59.5&#xa0;days), succeeded by other serious adverse event outcomes (37&#xa0;days) and hospitalization cases (20 days), with life-threatening adverse events presenting the shortest median onset time (12.5&#xa0;days).</p>
+<fig id="F3" position="float">
+<label>FIGURE 3</label>
+<caption>
+<p>Cumulative distribution curves of different subgroups. (<bold>(A)</bold> Age groups showed significant differences (p &#x3c; 0.01, Kruskal-Wallis). <bold>(B)</bold> Different SSRIs therapeutic drugs. Individual SSRIs showed variable latency (p &#x3d; 0.09). <bold>(C)</bold> Gender. Sex showed no significant difference (p &#x3d; 0.68). <bold>(D)</bold> Outcome. Outcome severity was associated with onset time (p &#x3c; 0.01)).</p>
+</caption>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="fphar-17-1842778-g003.tif">
+<alt-text content-type="machine-generated">Panel A shows a Kaplan-Meier curve comparing time to event by age groups with median times and Kruskal-Wallis test result. Panel B presents cumulative percent by antidepressant type with median times and test result. Panel C compares cumulative percent by gender, showing similar curves and statistical results. Panel D displays cumulative percent by different outcomes with curves diverging and significant test result. All panels include x-axes labeled Time to Event (Days) and y-axes labeled Cumulative Percent (%).</alt-text>
+</graphic>
+</fig>
+<p>Notably, this study failed to detect significant effects of sex or specific SSRI agents on the time to DILI onset. Among the four SSRIs with median onset times below 30&#xa0;days, citalopram and escitalopram both showed 22-day medians, fluoxetine 19 days, and sertraline 28.5&#xa0;days. Paroxetine exhibited the longest median onset time at 37&#xa0;days. Regarding sex-based comparisons, minimal difference was observed between male (30-day median) and female (29-day median) onset times for DILI development.</p>
+</sec>
+<sec id="s3-5">
+<label>3.5</label>
+<title>Univariate logistic regression analysis of fatal outcomes in SSRI-associated DILI</title>
+<p>Patients were stratified into mortality and non-mortality groups based on DILI outcomes to evaluate the influence of age, sex, body weight, and dosage on clinical endpoints, as summarized in <xref ref-type="table" rid="T8">Table 8</xref>. Predictive analysis identified age and body weight as significant determinants of mortality. In age-stratified comparisons, patients aged 18-44&#xa0;years demonstrated a 3.026-fold higher mortality risk than those aged 45-64&#xa0;years (OR &#x3d; 3.026, P &#x3c; 0.05). Regarding body weight, individuals below 60&#xa0;kg exhibited a 54.7% reduction in mortality risk compared to those weighing 61-80&#xa0;kg (OR &#x3d; 0.453, P &#x3c; 0.05). Neither sex nor administered dosage showed statistically significant associations with mortality outcomes in drug-induced liver injury cases.</p>
+<table-wrap id="T8" position="float">
+<label>TABLE 8</label>
+<caption>
+<p>Analysis of factors affecting the mortality of patients with DILI.</p>
+</caption>
+<table>
+<thead valign="top">
+<tr>
+<th rowspan="2" align="center">Factors</th>
+<th rowspan="2" align="center">&#x3b2;</th>
+<th rowspan="2" align="center">SE</th>
+<th rowspan="2" align="center">Wald value</th>
+<th rowspan="2" align="center">P value</th>
+<th rowspan="2" align="center">OR</th>
+<th align="center">OR Lower limit (95% CI)</th>
+<th align="center">OR Upper limit (95% CI)</th>
+</tr>
+</thead>
+<tbody valign="top">
+<tr>
+<th colspan="8" align="left">Age</th>
+</tr>
+<tr>
+<td align="center">[&#x3c;18]</td>
+<td align="center">0.849</td>
+<td align="center">0.823</td>
+<td align="center">1.065</td>
+<td align="center">0.302</td>
+<td align="center">2.338</td>
+<td align="center">0.466</td>
+<td align="center">11.738</td>
+</tr>
+<tr>
+<td align="center">
+<xref ref-type="bibr" rid="B36">Menche et al. (2015)</xref>, <xref ref-type="bibr" rid="B18">Edinoff et al. (2021)</xref>, <xref ref-type="bibr" rid="B42">Preskorn, 1997</xref>; <xref ref-type="bibr" rid="B11">Chi (2021)</xref>, <xref ref-type="bibr" rid="B55">Wabont et al. (2022)</xref>, <xref ref-type="bibr" rid="B32">Khalil et al. (2024)</xref>, <xref ref-type="bibr" rid="B31">Jiang et al., 2024</xref>; <xref ref-type="bibr" rid="B22">Green (1988)</xref>, <xref ref-type="bibr" rid="B13">Cosme et al. (1996)</xref>, <xref ref-type="bibr" rid="B20">Friedenberg and Rothstein (1996)</xref>, <xref ref-type="bibr" rid="B6">Cadranel et al. (1999)</xref>, <xref ref-type="bibr" rid="B40">Odeh et al. (2001)</xref>, <xref ref-type="bibr" rid="B12">Colakoglu et al. (2005)</xref>, <xref ref-type="bibr" rid="B41">Pompili et al. (2008)</xref>, <xref ref-type="bibr" rid="B8">Carvajal Garc&#xed;a-Pando et al. (2002)</xref>, <xref ref-type="bibr" rid="B24">Hautekeete et al. (1998)</xref>, <xref ref-type="bibr" rid="B9">Chen et al. (2020)</xref>, <xref ref-type="bibr" rid="B10">Chen et al. (2023)</xref>, <xref ref-type="bibr" rid="B21">Gleason et al. (2002)</xref>, <xref ref-type="bibr" rid="B43">Schaefer et al. (2012)</xref>, <xref ref-type="bibr" rid="B52">Teschke et al., 2025</xref>; <xref ref-type="bibr" rid="B60">Xu (2023)</xref>, <xref ref-type="bibr" rid="B30">Huang et al. (2024)</xref>, <xref ref-type="bibr" rid="B3">Baboota et al. (2022)</xref>, <xref ref-type="bibr" rid="B59">Wei et al. (2024)</xref>, <xref ref-type="bibr" rid="B29">Huang and Zhang (2008)</xref>
+</td>
+<td align="center">1.107</td>
+<td align="center">0.507</td>
+<td align="center">4.764</td>
+<td align="center">
+<bold>0.029</bold>
+<sup>
+<bold>&#x2a;&#x2a;</bold>
+</sup>
+</td>
+<td align="center">3.026</td>
+<td align="center">1.120</td>
+<td align="center">8.181</td>
+</tr>
+<tr>
+<td align="center">[&#x2265;65]</td>
+<td align="center">&#x2212;0.093</td>
+<td align="center">0.562</td>
+<td align="center">0.028</td>
+<td align="center">0.868</td>
+<td align="center">0.911</td>
+<td align="center">0.303</td>
+<td align="center">2.741</td>
+</tr>
+<tr>
+<th colspan="8" align="left">Gender</th>
+</tr>
+<tr>
+<td align="center">[F]</td>
+<td align="center">&#x2212;0.113</td>
+<td align="center">0.402</td>
+<td align="center">0.079</td>
+<td align="center">0.779</td>
+<td align="center">0.893</td>
+<td align="center">0.406</td>
+<td align="center">1.965</td>
+</tr>
+<tr>
+<th colspan="8" align="left">Weight</th>
+</tr>
+<tr>
+<td align="center">[&#x2264;60]</td>
+<td align="center">&#x2212;0.793</td>
+<td align="center">0.470</td>
+<td align="center">2.852</td>
+<td align="center">
+<bold>0.031</bold>
+<sup>
+<bold>&#x2a;&#x2a;</bold>
+</sup>
+</td>
+<td align="center">0.453</td>
+<td align="center">0.180</td>
+<td align="center">1.136</td>
+</tr>
+<tr>
+<td align="center">[&#x2265;81]</td>
+<td align="center">&#x2212;0.173</td>
+<td align="center">0.520</td>
+<td align="center">0.110</td>
+<td align="center">0.740</td>
+<td align="center">0.841</td>
+<td align="center">0.303</td>
+<td align="center">2.333</td>
+</tr>
+<tr>
+<th colspan="8" align="left">Dosage</th>
+</tr>
+<tr>
+<td align="center">[Overdosing]</td>
+<td align="center">&#x2212;0.377</td>
+<td align="center">0.462</td>
+<td align="center">0.665</td>
+<td align="center">0.415</td>
+<td align="center">0.686</td>
+<td align="center">0.277</td>
+<td align="center">1.697</td>
+</tr>
+<tr>
+<td align="center">[Underdosing]</td>
+<td align="center">&#x2212;0.677</td>
+<td align="center">0.557</td>
+<td align="center">1.477</td>
+<td align="center">0.224</td>
+<td align="center">0.508</td>
+<td align="center">0.171</td>
+<td align="center">1.514</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn>
+<p>&#x2A;&#x2A; P &#x3C; 0.05, indicating a statistically significant association.</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s3-6">
+<label>3.6</label>
+<title>Construction of liver disease modules</title>
+<p>Following the identification of four drugs associated with severe hepatic adverse drug reactions (ADRs), disease-related targets were collated from multiple pathological databases to establish a comprehensive liver disease module. After MeSH standardization, most curated disease terms corresponded to high-frequency ADRs. A total of 852 disease targets were ultimately retained. All collected disease targets and pharmacological targets were mapped onto the human interactome network derived from the STRING database, forming an integrated liver disease module (<xref ref-type="bibr" rid="B36">Menche et al., 2015</xref>) as depicted in <xref ref-type="fig" rid="F4">Figure 4</xref>. To evaluate the biological regulatory pathway integrity and connectivity within the liver disease module, topological properties were analyzed using the Network Analyzer tool in Cytoscape 3.9 (<xref ref-type="bibr" rid="B16">Dai et al., 2020</xref>; <xref ref-type="bibr" rid="B16">Dai et al., 2020</xref>). As shown in <xref ref-type="fig" rid="F5">Figure 5</xref>, the analytical framework incorporated six parameters: average shortest path length, closeness centrality, topological coefficient, shared neighbors, degree, and clustering coefficient. Results indicate that the module constitutes a sophisticated network system involving multiple targets and pathways. The constructed liver disease module demonstrates extensive coverage of hepatic phenotypes, consistent with the study&#x2019;s objectives. This modular framework provides a robust foundation for mechanistic exploration of hepatotoxic disorders.</p>
+<fig id="F4" position="float">
+<label>FIGURE 4</label>
+<caption>
+<p>The liver disease module established for the signal of SSRIs-related serious adverse events of drug-induced liver injury (n &#x3d; 852 nodes).</p>
+</caption>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="fphar-17-1842778-g004.tif">
+<alt-text content-type="machine-generated">Network diagram illustrating protein-protein interactions, where nodes represent proteins identified by gene names and edges denote interactions. Nodes are colored in pastel shades to differentiate protein groups, creating a dense connected network.</alt-text>
+</graphic>
+</fig>
+<fig id="F5" position="float">
+<label>FIGURE 5</label>
+<caption>
+<p>Topological characteristics of the liver disease module <bold>(A)</bold>, distribution of shortest path lengths (mean &#x3d; 2.1, indicating high network connectivity); <bold>(B)</bold>, closeness centrality increases with node accumulation, suggesting centralized hub nodes; <bold>(C)</bold>, neighborhood connectivity predominantly between 50 and 150, indicating local clustering; <bold>(D)</bold>, degree distribution follows power-law (&#x3b3; &#x2248; 2.3), characteristic of scale-free networks; <bold>(E)</bold>, inverse relationship between degree and topological coefficient; <bold>(F)</bold>, clustering coefficient declines with increasing degree, indicating hierarchical network organization.</p>
+</caption>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="fphar-17-1842778-g005.tif">
+<alt-text content-type="machine-generated">Six-panel figure labeled A to F displaying network analysis plots. Panel A: histogram of shortest path length with a peak around two. Panel B: scatterplot of closeness centrality against number of nodes, showing positive association. Panel C: histogram of neighborhood connectivity, skewed right with a peak near one hundred. Panel D: histogram of node degree, right-skewed with most frequencies at lower values. Panel E: scatterplot of topological coefficient versus degree, showing decreasing trend. Panel F: scatterplot of clustering coefficient versus degree, showing clustering decreases as degree increases.</alt-text>
+</graphic>
+</fig>
+</sec>
+<sec id="s3-7">
+<label>3.7</label>
+<title>Topological characteristics of liver disease modules</title>
+<p>As illustrated in <xref ref-type="fig" rid="F4">Figure 4</xref>, Panel A displays the frequency distribution of shortest path lengths across all nodes, with the majority concentrated between 1.5 and 2.5, suggesting a highly interconnected network characterized by short average path lengths. Panel B depicts the relationship between node count and closeness centrality, where nodes with elevated closeness centrality exhibit enhanced accessibility to other network components. The progressive increase in closeness centrality with node accumulation indicates the presence of centralized hub nodes. Panel C presents the frequency distribution of neighborhood connectivity, quantifying the actual connections among a node&#x2019;s immediate neighbors. Most nodes demonstrate neighborhood connectivity values between 50 and 150, indicative of localized clustering within the network. Panel D illustrates the degree frequency distribution, revealing a predominance of low-degree nodes with exponential decay in frequency as degree increases. This pattern suggests that a limited subset of highly connected proteins may serve as critical regulatory elements or functional hubs in biological processes. Panel E examines the correlation between node degree and topological coefficient, showing an inverse relationship where higher-degree nodes display reduced topological coefficients, implying diminished interconnectivity among their neighbors. Panel F analyzes the degree-clustering coefficient relationship, demonstrating a gradual decline in clustering coefficient with increasing node degree. The moderated rate of decrease suggests persistent local clustering even among high-degree nodes.</p>
+<p>Collectively, these findings characterize the liver disease module as a sophisticated network architecture involving multiple molecular targets and pathways. Six topological metrics were systematically employed to assess the biological regulatory pathway integrity and connectivity within this module. The constructed framework demonstrates extensive coverage of hepatic phenotypic variations, aligning with the study&#x2019;s objectives. This modular representation establishes a robust platform for mechanistic investigations into hepatotoxic disease pathogenesis, offering comprehensive insights into multiscale regulatory interactions.</p>
+</sec>
+<sec id="s3-8">
+<label>3.8</label>
+<title>Protein-protein interaction network analysis</title>
+<p>The parameter <italic>Ds</italic> denotes the shortest path distance between drug targets and disease-associated targets, where <italic>Ds</italic> &#x3d; 0 indicates overlapping targets between the disease module and pharmacological agents. As shown in <xref ref-type="fig" rid="F6">Figure 6A</xref>, a Venn diagram illustrates the quantitative overlap between six SSRIs and the liver disease module. Escitalopram and citalopram share 40 overlapping targets with the module, while fluoxetine, fluvoxamine, paroxetine, and sertraline exhibit 44, 48, 45, and 28 overlapping targets, respectively.</p>
+<fig id="F6" position="float">
+<label>FIGURE 6</label>
+<caption>
+<p>PPI networks and enrichment pathways of potential toxic targets for SSRI-DILI. <bold>(A)</bold> Venn diagram of the intersection targets of six SSRIs and the liver disease module. <bold>(B)</bold> PPI networks of intersection targets (nodes sized by degree). <bold>(C)</bold> KEGG top 5 enriched pathways of SSRIs drug-induced liver injury <bold>(D)</bold> MF top5 Enrichment Pathways for DILI Induced by Six SSRIs Drugs <bold>(E)</bold> BP top5 Enrichment Pathways for DILI Induced by Six SSRIs Drugs. (D1, sertraline, D2, paroxetine, D3, fluoxetine, D4, fluvoxamine, D5, escitalopram/citalopram).</p>
+</caption>
+<graphic mimetype="image" mime-subtype="tiff" xlink:href="fphar-17-1842778-g006.tif">
+<alt-text content-type="machine-generated">Panel A contains six Venn diagrams comparing target gene overlaps between six antidepressants and liver disorder, with overlapping numbers indicated at intersections. Panel B presents labeled network diagrams of gene targets for each drug, with color gradients highlighting gene prominence. Panel C is a bubble plot of KEGG pathways associated with each drug, showing pathway names, drug codes, bubble size for gene count, and p-value colors. Panel D is a bubble plot showing the molecular function of gene targets per drug, with similar coding for function, drug, count, and p-value. Panel E is a bubble plot depicting enriched biological processes for each drug, showing process names, drug code, p-value gradation, and bubble sizes.</alt-text>
+</graphic>
+</fig>
+<p>Protein-protein interaction (PPI) networks were constructed for shared targets of each SSRI with the liver disease module using the STRING database and Cytoscape software (<xref ref-type="fig" rid="F6">Figure 6B</xref>). Topological analysis identified HSP90AA1 as the highest-degree node in networks associated with citalopram, escitalopram, fluoxetine, and paroxetine, whereas ALB displayed maximal degree centrality in fluvoxamine and sertraline networks. These findings suggest potential toxicity-associated hubs underlying SSRI-induced drug-induced liver injury (DILI).</p>
+<p>To investigate the biological roles of DILI-related toxicity targets across cellular processes, GO and KEGG pathway enrichment analyses were performed via the DAVID database. Following Bonferroni correction (FDR &#x3c; 0.01), the top five enriched pathways are visualized in <xref ref-type="fig" rid="F6">Figures 6C&#x2013;E</xref> (D1: sertraline, D2: paroxetine, D3: fluoxetine, D4: fluvoxamine, D5: escitalopram/citalopram). Common mechanisms across five SSRIs predominantly involve endocrine regulation, cytochrome P450-mediated drug metabolism, and nuclear receptor activity modulation. Apoptosis inhibition pathways were implicated in all agents except sertraline. Distinct drug-specific pathway divergences emerged: sertraline engages PI3K-Akt signaling and stress-activated MAP kinase cascades; paroxetine associates with glutathione metabolism and PI3K-Akt signaling; fluoxetine links to IL-17-mediated inflammation and relaxin signaling; fluvoxamine enriches in IL-17 inflammatory pathways; escitalopram/citalopram activates estrogen signaling and reactive oxygen species responses.</p>
+<p>This multi-modal analysis delineates both shared and unique molecular mechanisms underlying SSRI-associated hepatotoxicity, highlighting complex interplay between metabolic regulation, inflammatory cascades, and cellular survival pathways.</p>
+</sec>
+</sec>
+<sec sec-type="discussion" id="s4">
+<label>4</label>
+<title>Discussion</title>
+<sec id="s4-1">
+<label>4.1</label>
+<title>Baseline characteristics analysis</title>
+<p>Among reports of drug-induced liver injury (DILI) associated with six selective serotonin reuptake inhibitors (SSRIs), the highest number of cases occurred in patients aged 18&#x2013;44 and 45&#x2013;64, followed by elderly patients over 65&#xa0;years, while the fewest reports involved individuals under 18. Although studies suggest an age-related increase in severe adverse drug reactions, large prospective DILI registries have not established age as an independent risk factor (<xref ref-type="bibr" rid="B18">Edinoff et al., 2021</xref>). However, cumulative age-related pharmacokinetic alterations and mitochondrial dysfunction in older adults have been proposed as potential contributors to higher DILI susceptibility. Additionally, reduced hepatic and renal clearance rates in the elderly, resulting in elevated plasma drug concentrations, may further amplify DILI risks (<xref ref-type="bibr" rid="B42">Preskorn, 1997</xref>).</p>
+<p>The FAERS database revealed a significantly higher proportion of DILI cases in females than males. Nevertheless, the role of sex as a definitive susceptibility factor remains ambiguous. Research indicates that females may exhibit greater vulnerability to mild hepatic enzyme elevations during SSRI therapy, whereas males might experience higher risks of severe hepatotoxicity. The reported incidence of SSRI-related DILI correlates strongly with both population exposure levels and reporting patterns. While the precise influence of age, sex, and ethnicity on DILI susceptibility requires further clarification, clinicians should holistically assess individual patient profiles&#x2014;particularly emphasizing risk evaluation in elderly populations and female patients&#x2014;when prescribing SSRIs (<xref ref-type="bibr" rid="B11">Chi, 2021</xref>).</p>
+</sec>
+<sec id="s4-2">
+<label>4.2</label>
+<title>Adverse event signal analysis in SSRI-Induced DILI</title>
+<p>Hepatocellular injury emerges as a shared adverse event signal across all six SSRIs, underscoring its role as a primary manifestation of SSRI-associated hepatotoxicity. Extensive studies demonstrate that hepatic metabolism of these drugs generates free radicals and toxic metabolites during biotransformation, directly contributing to hepatocellular damage (<xref ref-type="bibr" rid="B55">Wabont et al., 2022</xref>). This evidence reinforces the necessity for clinicians to closely monitor liver function parameters during SSRI therapy. Hepatocellular lysis represents a common adverse event signal for escitalopram, fluoxetine, paroxetine, and sertraline. Mechanistic investigations reveal that certain drug metabolites disrupt intracellular metabolic processes and compromise cell membrane integrity, ultimately inducing cytolysis (<xref ref-type="bibr" rid="B32">Khalil et al., 2024</xref>).</p>
+<p>Individual SSRIs exhibit distinct adverse event profiles. Fluoxetine demonstrates unique hepatotoxic signals including hepatic steatosis, hyperbilirubinemia, and reduced coagulation factor VII levels. Post-marketing surveillance of fluoxetine documents reports of hepatic failure/necrosis, with prescribing information cautioning against its use in patients with cholestatic jaundice (<xref ref-type="bibr" rid="B31">Jiang et al., 2024</xref>; <xref ref-type="bibr" rid="B22">Green, 1988</xref>; <xref ref-type="bibr" rid="B39">NHSA, 2023</xref>). In cirrhotic populations, impaired clearance of fluoxetine and its active metabolite norfluoxetine results in prolonged elimination half-lives, necessitating dose reduction or extended dosing intervals (<xref ref-type="bibr" rid="B13">Cosme et al., 1996</xref>; <xref ref-type="bibr" rid="B20">Friedenberg and Rothstein, 1996</xref>). Paroxetine is exclusively associated with chronic active hepatitis, ammonia dysregulation, hepatomegaly, and hypertransaminasemia. Ammonia dysregulation reflects compromised detoxification capacity, and hepatomegaly/hypertransaminasemia indicates progressive hepatocellular damage (<xref ref-type="bibr" rid="B6">Cadranel et al., 1999</xref>). Clinical observational studies confirm these paroxetine-specific hepatic adverse events in long-term users (<xref ref-type="bibr" rid="B40">Odeh et al., 2001</xref>; <xref ref-type="bibr" rid="B12">Colakoglu et al., 2005</xref>; <xref ref-type="bibr" rid="B41">Pompili et al., 2008</xref>).</p>
+<p>Sertraline displays a unique spectrum of severe hepatic adverse events, including primary biliary cholangitis, acute hepatitis, esophageal variceal hemorrhage, and hemorrhagic liver cysts. Among the six SSRIs, sertraline exhibits the highest frequency of hepatotoxicity signals, likely attributable to its widespread clinical use and large patient population, which increases the probability of adverse event detection and reporting (<xref ref-type="bibr" rid="B8">Carvajal Garc&#xed;a-Pando et al., 2002</xref>). The FDA&#x2019;s quarterly watchlist highlights sertraline&#x2019;s association with severe hepatic complications such as hepatitis, liver injury, and hepatic failure. Reported injury patterns encompass hepatocellular, cholestatic, or mixed types, with manifestations ranging from transient transaminase elevations to fulminant hepatitis (<xref ref-type="bibr" rid="B24">Hautekeete et al., 1998</xref>). Proactive monitoring of liver function is recommended, particularly during initial treatment phases or in high-risk populations (<xref ref-type="bibr" rid="B9">Chen et al., 2020</xref>). Citalopram is uniquely linked to congestive hepatopathy, suggesting its potential to alter hepatic hemodynamics. Citalopram may induce congestive hepatopathy by disrupting hepatic blood perfusion and venous return through abnormal vasoconstriction or dilation (<xref ref-type="bibr" rid="B10">Chen et al., 2023</xref>). Despite limited mechanistic studies, this distinct hemodynamic effect warrants clinical attention given its implications for hepatic circulatory integrity (<xref ref-type="bibr" rid="B21">Gleason et al., 2002</xref>; <xref ref-type="bibr" rid="B43">Schaefer et al., 2012</xref>). Among the DILI cases identified in our FAERS analysis, some may represent drug-induced autoimmune hepatitis (DIAIH), a distinct subtype that ideally requires dual causality assessment using RUCAM and the simplified AIH score (<xref ref-type="bibr" rid="B52">Teschke et al., 2025</xref>). Although FAERS lacks the serological and histological data needed to apply these criteria, signals for chronic hepatitis (e.g., with paroxetine) and previous case reports linking fluoxetine and paroxetine to DIAIH suggest this possibility warrants further investigation.</p>
+</sec>
+<sec id="s4-3">
+<label>4.3</label>
+<title>Analysis of onset timing in SSRI-induced DILI</title>
+<p>Literature review indicates a temporal pattern in SSRI-induced drug-induced liver injury (DILI) onset. Most DILI events occur between several days and 6&#xa0;months after initiating antidepressant therapy, correlating with drug metabolic characteristics and hepatic response timelines (<xref ref-type="bibr" rid="B42">Preskorn, 1997</xref>). For instance, sertraline- and escitalopram-associated DILI typically manifests within 15&#xa0;days to 6&#xa0;months of treatment, while fluoxetine exhibits a latency period of 5&#x2013;90&#xa0;days. Paroxetine-related hepatic abnormalities are frequently detected during early treatment phases (2&#x2013;8&#xa0;weeks) (<xref ref-type="bibr" rid="B60">Xu, 2023</xref>). These findings suggest that SSRI hepatotoxicity may arise from cumulative drug effects, particularly through prolonged exposure to toxic metabolites during hepatic metabolism (<xref ref-type="bibr" rid="B32">Khalil et al., 2024</xref>). Analysis of FAERS data in this study aligns with these patterns, revealing concentrated adverse event (AE) onset within the first treatment month.</p>
+<p>Age-specific variations in DILI onset were statistically significant (P &#x3c; 0.01). The 18&#x2013;44 age group demonstrated the shortest median onset time (22&#xa0;days), contrasting with the longest interval in the under-18 cohort (45&#xa0;days) (<xref ref-type="bibr" rid="B30">Huang et al., 2024</xref>). This divergence likely reflects age-dependent hepatic metabolic capacity, as aging livers undergo structural and functional decline, including reduced volume, lipofuscin accumulation, diminished Phase I metabolism, altered protein expression, and impaired hepatobiliary function. Additionally, aging exacerbates susceptibility to insulin resistance, oxidative stress, apoptosis, and cytokine dysregulation, further compromising hepatic regeneration and promoting disease progression (<xref ref-type="bibr" rid="B3">Baboota et al., 2022</xref>). Enhanced metabolic efficiency in younger adults may accelerate hepatotoxic manifestation, whereas underdeveloped enzymatic systems in pediatric populations prolong drug accumulation, delaying clinical detection (<xref ref-type="bibr" rid="B59">Wei et al., 2024</xref>). Despite reduced metabolic capacity in elderly patients, the 65&#x2b; age group exhibited relatively rapid median onset (29 days), potentially indicating heightened drug toxicity sensitivity in aged livers (<xref ref-type="bibr" rid="B29">Huang and Zhang, 2008</xref>).</p>
+<p>Outcome-stratified analysis revealed significant onset time disparities (P &#x3c; 0.01). Fatal cases showed the longest median onset (59.5 days), while life-threatening events had the shortest (12.5&#xa0;days). Although no prior studies explain this pattern, it may reflect injury progression dynamics: mild hepatic injuries may be detected and managed promptly, whereas severe injuries require prolonged progression to reach life-threatening stages. Hospitalized patients displayed a median onset of 20&#xa0;days, suggesting effective early clinical recognition and intervention, likely attributable to timely medical monitoring (<xref ref-type="bibr" rid="B61">Xu et al., 2023</xref>).</p>
+</sec>
+<sec id="s4-4">
+<label>4.4</label>
+<title>Univariate logistic regression analysis of mortality outcomes in patients with SSRI-induced DILI</title>
+<p>Analysis of the FAERS database revealed significantly higher mortality risk in patients aged 18&#x2013;44 compared to those aged 45&#x2013;65 (OR &#x3d; 3.026, P &#x3c; 0.05), potentially attributable to accelerated DILI progression from elevated basal metabolic rates and rapid drug clearance in younger individuals. Elderly patients (&#x3e;65 years) exhibited increased DILI susceptibility due to comorbidities such as chronic liver disease and cardiovascular conditions, which independently elevate hepatotoxicity risks (<xref ref-type="bibr" rid="B14">Cui et al., 2025</xref>). These findings underscore the necessity for enhanced hepatic monitoring in both young and geriatric populations during SSRI therapy.</p>
+<p>Univariate logistic regression identified body weight as a critical determinant of DILI outcomes, with patients weighing &#x3c;60&#xa0;kg demonstrating significantly lower mortality risk than the 61&#x2013;80&#xa0;kg group (OR &#x3d; 0.453, P &#x3c; 0.05). While extreme BMI values and obesity-related metabolic syndrome correlate with elevated DILI mortality (<xref ref-type="bibr" rid="B14">Cui et al., 2025</xref>), current evidence lacks conclusive data linking body weight directly to fatal outcomes, necessitating large-scale real-world studies to clarify this relationship (<xref ref-type="bibr" rid="B7">Cao et al., 2025</xref>). Weight-adjusted dosing strategies remain clinically recommended to mitigate hepatotoxicity risks.</p>
+<p>Sex-specific analyses yielded divergent insights. Although observational studies suggest females may experience more frequent mild transaminase elevations and males higher severe liver injury rates (<xref ref-type="bibr" rid="B54">Todorovi&#x107; Vukoti&#x107; et al., 2021</xref>), FAERS data showed no statistically significant sex-based differences in DILI mortality. This indicates sex may not serve as an independent prognostic factor in SSRI-induced hepatotoxicity. Nevertheless, physiological variations in drug metabolism and hormonal influences warrant continued consideration during therapeutic decision-making (<xref ref-type="bibr" rid="B42">Preskorn, 1997</xref>).</p>
+<p>Age and body weight emerged as pivotal modifiable risk factors for DILI outcomes, while sex and dosage showed limited predictive value. Clinical practice should prioritize systematic evaluation of age, weight, and comorbidities when prescribing SSRIs, coupled with individualized dosing and monitoring protocols. Although SSRI-associated hepatotoxicity remains uncommon, prompt detection of transaminase elevations mandates rigorous hepatic surveillance, particularly in vulnerable age groups.</p>
+</sec>
+<sec id="s4-5">
+<label>4.5</label>
+<title>Hypothesized shared toxicological mechanisms underlying SSRI-associated DILI</title>
+<p>This study identified convergent hepatotoxic mechanisms across SSRIs despite their structural heterogeneity through network toxicological analysis. Enrichment analysis revealed three shared molecular pathways: cytochrome P450-mediated xenobiotic metabolism, negative regulation of apoptosis, and nuclear receptor activity.</p>
+<p>CYP450 metabolic disruption initiates oxidative stress cascades. All SSRIs undergo hepatic metabolism via cytochrome P450 isoforms (CYP2D6, CYP3A4), generating electrophilic intermediates that impair mitochondrial respiratory chain complexes and reduce ATP synthesis efficiency (<xref ref-type="bibr" rid="B63">Zhao et al., 2017</xref>; <xref ref-type="bibr" rid="B15">Czarny et al., 2018</xref>). This predicted mechanism would align with FAERS-reported signals of hepatic steatosis and hyperbilirubinemia, as suppressed &#x3b2;-oxidation might promote lipid accumulation and uncoupled oxidative phosphorylation could exacerbate bilirubin dysregulation (<xref ref-type="bibr" rid="B45">Shen and Hammock, 2012</xref>).</p>
+<p>Apoptotic network dysregulation represents a common hepatotoxic endpoint. We hypothesize that SSRIs may disrupt the balance of Bax/Bcl-xL expression ratios, potentially altering mitochondrial membrane potential (<xref ref-type="bibr" rid="B23">Guo et al., 2002</xref>; <xref ref-type="bibr" rid="B38">Nabekura et al., 2020</xref>). Concurrent endoplasmic reticulum (ER) stress might amplify apoptosis through unfolded protein response (UPR) activation, where misfolded protein accumulation upregulates pro-apoptotic factors (<xref ref-type="bibr" rid="B25">Bi et al., 2022</xref>; <xref ref-type="bibr" rid="B26">Levada et al., 2018</xref>). HSP90AA1 depletion correlates with Bax elevation despite lacking direct interaction, while elevated ER stress markers implicate chaperone dysfunction in UPR initiation (<xref ref-type="bibr" rid="B33">Lebeaupin et al., 2018</xref>; <xref ref-type="bibr" rid="B37">Mun et al., 2013</xref>). This hypothetical mechanism corresponds to FAERS-observed hypocoagulability, as ER stress could theoretically inhibit hepatic coagulation factor synthesis (<xref ref-type="bibr" rid="B4">Bilici et al., 2001</xref>).</p>
+<p>Nuclear receptor modulation exerts dual hepatotoxic effects. PXR activation induces compensatory CYP3A4 overexpression, transiently enhancing detoxification but ultimately promoting toxic intermediate accumulation through metabolic saturation (<xref ref-type="bibr" rid="B58">Wang et al., 2023</xref>). This &#x201c;compensation-decompensation&#x201d; transition may explain elevated adverse event rates for sertraline and citalopram in FAERS. Conversely, FXR suppression downregulates bile salt export pump (BSEP) expression, causing hydrophobic bile acid retention and cholestatic injury (<xref ref-type="bibr" rid="B57">Wang et al., 2020</xref>). These mechanisms potentially underlie sertraline-associated primary biliary cholangitis and citalopram-linked congestive hepatopathy through biliary epithelial damage and hepatic hemodynamic disturbances (<xref ref-type="bibr" rid="B28">Hu et al., 2024</xref>).</p>
+<p>These multilayered mechanisms&#x2014;metabolic activation, apoptotic cascade amplification, and nuclear receptor-mediated regulation&#x2014;collectively establish the molecular foundation for SSRI hepatotoxicity, reconciling clinical observations with mechanistic insights from network toxicology analysis.</p>
+</sec>
+<sec id="s4-6">
+<label>4.6</label>
+<title>Exposure bias and its impact on signal interpretation</title>
+<p>A critical limitation of spontaneous reporting systems like FAERS is the absence of denominator data&#x2014;specifically, the total number of prescriptions dispensed for each medication. This precludes calculation of true incidence rates and introduces significant exposure bias when comparing raw report counts across drugs. Sertraline had the highest number of DILI reports (n &#x3d; 463) among the six SSRIs, followed by citalopram (n &#x3d; 429) and fluoxetine (n &#x3d; 306), while fluvoxamine had the fewest (n &#x3d; 9). However, these figures must be interpreted in the context of prescribing patterns.</p>
+<p>The low number of fluvoxamine reports (n &#x3d; 9) likely reflects both lower prescription volume and possible underreporting, as fluvoxamine is less commonly used for depression and more frequently prescribed for obsessive-compulsive disorder. Conversely, sertraline&#x2019;s high report count may partly reflect its widespread use rather than intrinsically greater hepatotoxicity. Despite this limitation, the distinct adverse event profiles identified for each drug (e.g., fluoxetine with steatosis, paroxetine with chronic hepatitis) are less susceptible to exposure bias. Therefore, future pharmacovigilance studies should integrate prescription databases (e.g., IQVIA, CPRD) to calculate reporting rates of prescriptions, enabling more accurate comparisons of hepatotoxicity risk across SSRIs.</p>
+</sec>
+</sec>
+<sec id="s5">
+<label>5</label>
+<title>Limitations</title>
+<p>While our study offers significant insights into the hepatotoxicity linked to SSRIs, it is crucial to recognize its limitations. The FAERS database exhibits inherent limitations primarily stemming from its voluntary reporting system, which may introduce reporting biases and incomplete data capture. And without access to complete medical records, we could not apply a structured causality assessment method like the RUCAM to each individual report, which is considered the standard for definitive DILI diagnosis. As a result, our study cannot determine what proportion of the reported &#x2018;DILI&#x2019; cases were actually due to other conditions. The absence of prescription denominator data in FAERS precludes calculation of true incidence rates. The higher number of reports for sertraline compared to fluvoxamine may reflect prescribing volume differences rather than differential hepatotoxicity. While disproportionality analysis partially mitigates this bias, it does not eliminate it entirely. A further limitation is our inability to distinguish between classic DILI and DIAIH in the FAERS data, a distinction that is clinically important and methodologically challenging. Our definition of DILI relied on the MedDRA SMQ for severe liver events, which is based on reported preferred terms rather than standardized biochemical criteria (e.g., ALT &#x3e;3&#xd7; upper limit of normal, ALP &#x3e;2&#xd7; ULN, or R value calculation). The absence of laboratory data in FAERS precludes application of the internationally accepted DILI consensus criteria. Consequently, some cases included may not meet strict biochemical thresholds for DILI, and misclassification is possible. We have therefore used the broad SMQ definition to maximize sensitivity at the cost of specificity, and our findings should be interpreted as signals requiring confirmation with laboratory-adjudicated DILI cases. Notably, mild or non-severe cases are likely underreported, creating inherent data imbalances (<xref ref-type="bibr" rid="B5">Blau et al., 2017</xref>). Geographical representation disparities further constrain generalizability, with predominant data from Western populations and insufficient contributions from Asian regions. Methodological constraints include the retrospective nature of FAERS analyses, where observational designs facilitate pattern identification but preclude causal inference (<xref ref-type="bibr" rid="B19">Fadini et al., 2018</xref>). While network pharmacology approaches effectively map potential SSRI-gene interactions in drug-induced liver injury, these computational predictions require empirical validation. Future investigations should prioritize experimental confirmation of predicted molecular targets through integrated approaches combining <italic>in vitro</italic> models, animal studies, and multi-ethnic clinical cohorts to establish mechanistic causality. Such translational validation will strengthen the biological plausibility of network-derived hypotheses and enhance the clinical relevance of pharmacogenomic findings.</p>
+</sec>
+<sec sec-type="conclusion" id="s6">
+<label>6</label>
+<title>Conclusion</title>
+<p>This study comprehensively analyzed DILI risks associated with six SSRIs using big-data methodologies. The high incidence of SSRI-related DILI during the first month of treatment highlights the need for enhanced liver function monitoring during initial therapy, particularly in female patients. Significant variability in hepatotoxicity profiles among SSRIs necessitates differentiated monitoring protocols based on specific drugs. The association between onset time and prognosis suggests vigilance for early liver injury signals in younger patients, while delayed onset may indicate poor outcomes, warranting dynamic monitoring systems and extended observation periods for elderly patients. Elucidation of DILI mechanisms&#x2014;including CYP450 dysfunction, oxidative stress, and drug-specific pathways&#x2014;supports individualized therapeutic decisions. By integrating big-data analytics with multi-omics insights, this study establishes a scientific foundation for optimizing treatment regimens and developing risk management guidelines, offering critical theoretical support for clinical personalized medicine and drug safety evaluation.</p>
+</sec>
+</body>
+<back>
+<sec sec-type="data-availability" id="s7">
+<title>Data availability statement</title>
+<p>The original contributions presented in the study are included in the article/supplementary material, further inquiries can be directed to the corresponding authors.</p>
+</sec>
+<sec sec-type="author-contributions" id="s8">
+<title>Author contributions</title>
+<p>JW: Writing &#x2013; review and editing. CD: Methodology, Writing &#x2013; original draft. YM: Visualization, Writing &#x2013; original draft. QH: Software, Writing &#x2013; review and editing. QaW: Conceptualization, Writing &#x2013; original draft, ZZ: Data curation, Writing &#x2013; original draft, YL: Conceptualization, Data curation, Formal Analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing &#x2013; original draft, JZ: Investigation, Writing &#x2013; original draft, WW: Project administration, Writing &#x2013; original draft, Writing &#x2013; review and editing, XL: Software, Writing &#x2013; original draft, Writing &#x2013; review and editing, FW: Data curation, Software, Writing &#x2013; review and editing, QmW: Funding acquisition, Writing &#x2013; review and editing. LS: Supervision, Writing &#x2013; review and editing.</p>
+</sec>
+<sec sec-type="COI-statement" id="s10">
+<title>Conflict of interest</title>
+<p>The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p>
+</sec>
+<sec sec-type="ai-statement" id="s11">
+<title>Generative AI statement</title>
+<p>The author(s) declared that generative AI was not used in the creation of this manuscript.</p>
+<p>Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.</p>
+</sec>
+<sec sec-type="disclaimer" id="s12">
+<title>Publisher&#x2019;s note</title>
+<p>All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.</p>
+</sec>
+<ref-list>
+<title>References</title>
+<ref id="B1">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Anagha</surname>
+<given-names>K.</given-names>
+</name>
+<name>
+<surname>Shihabudheen</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>Uvais</surname>
+<given-names>N. A.</given-names>
+</name>
+</person-group> (<year>2021</year>). <article-title>Side effect profiles of selective serotonin reuptake inhibitors: a cross-sectional study in a naturalistic setting</article-title>. <source>Prim. Care Companion CNS Disord.</source> <volume>23</volume> (<issue>4</issue>), <fpage>20m02747</fpage>. <pub-id pub-id-type="doi">10.4088/PCC.20m02747</pub-id>
+<pub-id pub-id-type="pmid">34324797</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B2">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Alempijevic</surname>
+<given-names>T.</given-names>
+</name>
+<name>
+<surname>Zec</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Milosavljevic</surname>
+<given-names>T.</given-names>
+</name>
+</person-group> (<year>2017</year>). <article-title>Drug-induced liver injury: do we know everything?</article-title> <source>World J. Hepatol.</source> <volume>9</volume> (<issue>10</issue>), <fpage>491</fpage>&#x2013;<lpage>502</lpage>. <pub-id pub-id-type="doi">10.4254/wjh.v9.i10.491</pub-id>
+<pub-id pub-id-type="pmid">28443154</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B3">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Baboota</surname>
+<given-names>R. K.</given-names>
+</name>
+<name>
+<surname>Rawshani</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Bonnet</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Yang</surname>
+<given-names>H.</given-names>
+</name>
+<name>
+<surname>Mardinoglu</surname>
+<given-names>A.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2022</year>). <article-title>BMP4 and gremlin 1 regulate hepatic cell senescence during clinical progression of NAFLD/NASH</article-title>. <source>Nat. Metab.</source> <volume>4</volume>, <fpage>1007</fpage>&#x2013;<lpage>1021</lpage>. <pub-id pub-id-type="doi">10.1038/s42255-022-00620-x</pub-id>
+<pub-id pub-id-type="pmid">35995996</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B25">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Bi</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Ke</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Wang</surname>
+<given-names>T.</given-names>
+</name>
+<name>
+<surname>Wang</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>W.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2022</year>). <article-title>HSF2BP protects against acute liver injury by regulating HSF2/HSP70/MAPK signaling in mice</article-title>. <source>Cell Death Dis.</source> <volume>13</volume> (<issue>9</issue>), <fpage>830</fpage>. <pub-id pub-id-type="doi">10.1038/s41419-022-05282-x</pub-id>
+<pub-id pub-id-type="pmid">36167792</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B4">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Bilici</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Efe</surname>
+<given-names>H.</given-names>
+</name>
+<name>
+<surname>K&#xf6;ro&#x11f;lu</surname>
+<given-names>M. A.</given-names>
+</name>
+<name>
+<surname>Uydu</surname>
+<given-names>H. A.</given-names>
+</name>
+<name>
+<surname>Bekaro&#x11f;lu</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>De&#x11f;er</surname>
+<given-names>O.</given-names>
+</name>
+</person-group> (<year>2001</year>). <article-title>Antioxidative enzyme activities and lipid peroxidation in major depression: alterations by antidepressant treatments</article-title>. <source>J. Affect Disord.</source> <volume>64</volume>, <fpage>43</fpage>&#x2013;<lpage>51</lpage>. <pub-id pub-id-type="doi">10.1016/s0165-0327(00)00199-3</pub-id>
+<pub-id pub-id-type="pmid">11292519</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B5">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Blau</surname>
+<given-names>J. E.</given-names>
+</name>
+<name>
+<surname>Tella</surname>
+<given-names>S. H.</given-names>
+</name>
+<name>
+<surname>Taylor</surname>
+<given-names>S. I.</given-names>
+</name>
+<name>
+<surname>Rother</surname>
+<given-names>K. I.</given-names>
+</name>
+</person-group> (<year>2017</year>). <article-title>Ketoacidosis associated with SGLT2 inhibitor treatment: analysis of FAERS data</article-title>. <source>Diabetes Metab. Res. Rev.</source> <volume>33</volume> (<issue>8</issue>), <fpage>e2924</fpage>. <pub-id pub-id-type="doi">10.1002/dmrr.2924</pub-id>
+<pub-id pub-id-type="pmid">28736981</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B6">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Cadranel</surname>
+<given-names>J. F.</given-names>
+</name>
+<name>
+<surname>Di Martino</surname>
+<given-names>V.</given-names>
+</name>
+<name>
+<surname>Cazier</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Pras</surname>
+<given-names>V.</given-names>
+</name>
+<name>
+<surname>Bachmeyer</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Olympio</surname>
+<given-names>P.</given-names>
+</name>
+<etal/>
+</person-group> (<year>1999</year>). <article-title>Atrium and paroxetine-related severe hepatitis</article-title>. <source>J. Clin. Gastroenterol.</source> <volume>28</volume>, <fpage>52</fpage>&#x2013;<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1097/00004836-199901000-00014</pub-id>
+<pub-id pub-id-type="pmid">9916669</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B7">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Cao</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>Z.</given-names>
+</name>
+<name>
+<surname>Wang</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Ma</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Yang</surname>
+<given-names>Z.</given-names>
+</name>
+<name>
+<surname>Cai</surname>
+<given-names>J.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2025</year>). <article-title>Overweight and glucose/lipid metabolism abnormality associated with SSRIs: a pharmacovigilance study based on the FDA adverse event reporting system</article-title>. <source>Front. Pharmacol.</source> <volume>15</volume>, <fpage>1517546</fpage>. <pub-id pub-id-type="doi">10.3389/fphar.2024.1517546</pub-id>
+<pub-id pub-id-type="pmid">39867657</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B8">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Carvajal Garc&#xed;a-Pando</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Garc&#xed;a del Pozo</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>S&#xe1;nchez</surname>
+<given-names>A. S.</given-names>
+</name>
+<name>
+<surname>Velasco</surname>
+<given-names>M. A.</given-names>
+</name>
+<name>
+<surname>Rueda de Castro</surname>
+<given-names>A. M.</given-names>
+</name>
+<name>
+<surname>Lucena</surname>
+<given-names>M. I.</given-names>
+</name>
+</person-group> (<year>2002</year>). <article-title>Hepatotoxicity associated with the new antidepressants</article-title>. <source>J. Clin. Psychiatry</source> <volume>63</volume>, <fpage>135</fpage>&#x2013;<lpage>137</lpage>. <pub-id pub-id-type="doi">10.4088/jcp.v63n0208</pub-id>
+<pub-id pub-id-type="pmid">11874214</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B9">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Chen</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Wu</surname>
+<given-names>Q.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>D.</given-names>
+</name>
+<name>
+<surname>Fan</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Ren</surname>
+<given-names>Z.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2020</year>). <article-title>The role of hepatic cytochrome P450s in the cytotoxicity of sertraline</article-title>. <source>Arch. Toxicol.</source> <volume>94</volume> (<issue>7</issue>), <fpage>2401</fpage>&#x2013;<lpage>2411</lpage>. <pub-id pub-id-type="doi">10.1007/s00204-020-02753-y</pub-id>
+<pub-id pub-id-type="pmid">32372212</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B10">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Chen</surname>
+<given-names>S. D.</given-names>
+</name>
+<name>
+<surname>Zhao</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>F.</given-names>
+</name>
+<name>
+<surname>Yi</surname>
+<given-names>Z. M.</given-names>
+</name>
+</person-group> (<year>2023</year>). <article-title>Meta-analysis of the influence of genetic polymorphisms on the efficacy and safety of citalopram/escitalopram</article-title>. <source>China Pharm.</source> <volume>34</volume> (<issue>14</issue>), <fpage>1748</fpage>&#x2013;<lpage>1754</lpage>. <pub-id pub-id-type="doi">10.6039/j.issn.1001-0408.2023.14.17</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B11">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Chi</surname>
+<given-names>Z. C.</given-names>
+</name>
+</person-group> (<year>2021</year>). <article-title>Current status and advances in drug-induced liver injury research</article-title>. <source>World Chin. J. Dig.</source> <volume>29</volume> (<issue>16</issue>), <fpage>915</fpage>&#x2013;<lpage>925</lpage>. <pub-id pub-id-type="doi">10.11569/wcjd.v29.i16.915</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B12">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Colakoglu</surname>
+<given-names>O.</given-names>
+</name>
+<name>
+<surname>Tankurt</surname>
+<given-names>E.</given-names>
+</name>
+<name>
+<surname>Unsal</surname>
+<given-names>B.</given-names>
+</name>
+<name>
+<surname>Ugur</surname>
+<given-names>F.</given-names>
+</name>
+<name>
+<surname>Kupelioglu</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Buyrac</surname>
+<given-names>Z.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2005</year>). <article-title>Toxic hepatitis associated with paroxetine</article-title>. <source>Int. J. Clin. Pract.</source> <volume>59</volume> (<issue>7</issue>), <fpage>861</fpage>&#x2013;<lpage>862</lpage>. <pub-id pub-id-type="doi">10.1111/j.1368-5031.2005.00572.x</pub-id>
+<pub-id pub-id-type="pmid">15963219</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B13">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Cosme</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Barrio</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Lobo</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Gil</surname>
+<given-names>I.</given-names>
+</name>
+<name>
+<surname>Castiella</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Arenas</surname>
+<given-names>J. I.</given-names>
+</name>
+</person-group> (<year>1996</year>). <article-title>Acute cholestasis by fluoxetine</article-title>. <source>Am. J. Gastroenterol.</source> <volume>91</volume>, <fpage>2449</fpage>&#x2013;<lpage>2450</lpage>.<pub-id pub-id-type="pmid">8931446</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B14">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Cui</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>H. P.</given-names>
+</name>
+<name>
+<surname>Yin</surname>
+<given-names>J. R.</given-names>
+</name>
+</person-group> (<year>2025</year>). <article-title>Risk factors and construction of a nomogram prediction model for drug-induced liver injury in cardiovascular diseases</article-title>. <source>J. Integr. Traditional Chin. West. Med. Liver Dis.</source> <volume>35</volume> (<issue>2</issue>): <fpage>178</fpage>&#x2013;<lpage>182</lpage>.</mixed-citation>
+</ref>
+<ref id="B15">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Czarny</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>Wigner</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>Galecki</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>Sliwinski</surname>
+<given-names>T.</given-names>
+</name>
+</person-group> (<year>2018</year>). <article-title>The interplay between inflammation, oxidative stress, DNA damage, DNA repair and mitochondrial dysfunction in depression</article-title>. <source>Prog. Neuro-Psychopharmacol Biol. Psychiatry</source> <volume>80</volume>, <fpage>309</fpage>&#x2013;<lpage>321</lpage>. <pub-id pub-id-type="doi">10.1016/j.pnpbp.2017.06.036</pub-id>
+<pub-id pub-id-type="pmid">28669580</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B16">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Dai</surname>
+<given-names>W.</given-names>
+</name>
+<name>
+<surname>Tang</surname>
+<given-names>T.</given-names>
+</name>
+<name>
+<surname>Dai</surname>
+<given-names>Z.</given-names>
+</name>
+<name>
+<surname>Shi</surname>
+<given-names>D.</given-names>
+</name>
+<name>
+<surname>Mo</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</name>
+</person-group> (<year>2020</year>). <article-title>Probing the mechanism of hepatotoxicity of hexabromocyclododecanes through toxicological network analysis</article-title>. <source>Environ. Sci. Technol.</source> <volume>54</volume>, <fpage>15235</fpage>&#x2013;<lpage>15245</lpage>. <pub-id pub-id-type="doi">10.1021/acs.est.0c03998</pub-id>
+<pub-id pub-id-type="pmid">33190479</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B17">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Danan</surname>
+<given-names>G.</given-names>
+</name>
+<name>
+<surname>Teschke</surname>
+<given-names>R.</given-names>
+</name>
+</person-group> (<year>2015</year>). <article-title>RUCAM in drug and herb induced liver injury: the update</article-title>. <source>Int. J. Mol. Sci.</source> <volume>17</volume> (<issue>1</issue>), <fpage>14</fpage>. <pub-id pub-id-type="doi">10.3390/ijms17010014</pub-id>
+<pub-id pub-id-type="pmid">26712744</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B18">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Edinoff</surname>
+<given-names>A. N.</given-names>
+</name>
+<name>
+<surname>Akuly</surname>
+<given-names>H. A.</given-names>
+</name>
+<name>
+<surname>Hanna</surname>
+<given-names>T. A.</given-names>
+</name>
+<name>
+<surname>Ochoa</surname>
+<given-names>C. O.</given-names>
+</name>
+<name>
+<surname>Patti</surname>
+<given-names>S. J.</given-names>
+</name>
+<name>
+<surname>Ghaffar</surname>
+<given-names>Y. A.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2021</year>). <article-title>Selective serotonin reuptake inhibitors and adverse effects: a narrative review</article-title>. <source>Neurol. Int.</source> <volume>13</volume> (<issue>3</issue>), <fpage>387</fpage>&#x2013;<lpage>401</lpage>. <pub-id pub-id-type="doi">10.3390/neurolint13030038</pub-id>
+<pub-id pub-id-type="pmid">34449705</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B19">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Fadini</surname>
+<given-names>G. P.</given-names>
+</name>
+<name>
+<surname>Sarangdhar</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Avogaro</surname>
+<given-names>A.</given-names>
+</name>
+</person-group> (<year>2018</year>). <article-title>Glucagon-like peptide-1 receptor agonists are not associated with retinal adverse events in the FDA adverse event reporting system</article-title>. <source>BMJ Open Diabetes Res. Care</source> <volume>6</volume> (<issue>1</issue>), <fpage>e000475</fpage>. <pub-id pub-id-type="doi">10.1136/bmjdrc-2017-000475</pub-id>
+<pub-id pub-id-type="pmid">29449951</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B20">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Friedenberg</surname>
+<given-names>F. K.</given-names>
+</name>
+<name>
+<surname>Rothstein</surname>
+<given-names>K. D.</given-names>
+</name>
+</person-group> (<year>1996</year>). <article-title>Hepatitis secondary to fluoxetine treatment</article-title>. <source>Am. J. Psychiatry</source> <volume>153</volume>, <fpage>580</fpage>. <pub-id pub-id-type="doi">10.1176/ajp.153.4.580a</pub-id>
+<pub-id pub-id-type="pmid">8599417</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B21">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Gleason</surname>
+<given-names>O. C.</given-names>
+</name>
+<name>
+<surname>Yates</surname>
+<given-names>W. R.</given-names>
+</name>
+<name>
+<surname>Isbell</surname>
+<given-names>M. D.</given-names>
+</name>
+<name>
+<surname>Philipsen</surname>
+<given-names>M. A.</given-names>
+</name>
+</person-group> (<year>2002</year>). <article-title>An open-label trial of citalopram for major depression in patients with hepatitis C</article-title>. <source>J. Clin. Psychiatry</source> <volume>63</volume>, <fpage>194</fpage>&#x2013;<lpage>198</lpage>. <pub-id pub-id-type="doi">10.4088/jcp.v63n0304</pub-id>
+<pub-id pub-id-type="pmid">11926717</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B22">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Green</surname>
+<given-names>B. H.</given-names>
+</name>
+</person-group> (<year>1988</year>). <article-title>Fluvoxamine and hepatic function</article-title>. <source>Br. J. Psychiatry</source> <volume>153</volume>, <fpage>130</fpage>&#x2013;<lpage>131</lpage>. <pub-id pub-id-type="doi">10.1192/bjp.153.1.130</pub-id>
+<pub-id pub-id-type="pmid">2906264</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B23">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Guo</surname>
+<given-names>X. Z.</given-names>
+</name>
+<name>
+<surname>Shao</surname>
+<given-names>X. D.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>M. P.</given-names>
+</name>
+<name>
+<surname>Xu</surname>
+<given-names>J. H.</given-names>
+</name>
+<name>
+<surname>Ren</surname>
+<given-names>L. N.</given-names>
+</name>
+<name>
+<surname>Zhao</surname>
+<given-names>J. J.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2002</year>). <article-title>Effect of bax, bcl-2 and bcl-xL on regulating apoptosis in tissues of normal liver and hepatocellular carcinoma</article-title>. <source>World J. Gastroenterol.</source> <volume>8</volume> (<issue>6</issue>), <fpage>1059</fpage>&#x2013;<lpage>1062</lpage>. <pub-id pub-id-type="doi">10.3748/wjg.v8.i6.1059</pub-id>
+<pub-id pub-id-type="pmid">12439925</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B24">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Hautekeete</surname>
+<given-names>M. L.</given-names>
+</name>
+<name>
+<surname>Colle</surname>
+<given-names>I.</given-names>
+</name>
+<name>
+<surname>van Vlierberghe</surname>
+<given-names>H.</given-names>
+</name>
+<name>
+<surname>Elewaut</surname>
+<given-names>A.</given-names>
+</name>
+</person-group> (<year>1998</year>). <article-title>Symptomatic liver injury probably related to sertraline</article-title>. <source>Gastroenterol. Clin. Biol.</source> <volume>22</volume>, <fpage>364</fpage>&#x2013;<lpage>365</lpage>.<pub-id pub-id-type="pmid">9762229</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B27">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Hu</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Gong</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Zhao</surname>
+<given-names>B.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2020</year>). <article-title>Colitis following the use of immune checkpoint inhibitors: a real-world analysis of spontaneous reports submitted to the FDA adverse event reporting system</article-title>. <source>Int. Immunopharmacol.</source> <volume>84</volume>:<fpage>106601</fpage>, <pub-id pub-id-type="doi">10.1016/j.intimp.2020.106601</pub-id>
+<pub-id pub-id-type="pmid">32422528</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B28">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Hu</surname>
+<given-names>Z.</given-names>
+</name>
+<name>
+<surname>Cheng</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Cai</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Huang</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Hu</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</name>
+</person-group> (<year>2024</year>). <article-title>Emodin alleviates cholestatic liver injury by modulating Sirt1/Fxr signaling pathways</article-title>. <source>Sci. Rep.</source> <volume>14</volume> (<issue>1</issue>), <fpage>16756</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-024-67882-1</pub-id>
+<pub-id pub-id-type="pmid">39033253</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B29">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Huang</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>X. X.</given-names>
+</name>
+</person-group> (<year>2008</year>). <article-title>Pathogenesis and subtype diagnosis of drug-induced liver injury</article-title>. <source>J. Diagnostics Clin. Pract.</source> <volume>7</volume> (<issue>2</issue>), <fpage>224</fpage>&#x2013;<lpage>227</lpage>. <pub-id pub-id-type="doi">10.16150/j.1671-2870.2008.02.019</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B30">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Huang</surname>
+<given-names>L. Y.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>Z. B.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>J.</given-names>
+</name>
+</person-group> (<year>2024</year>). <article-title>Pathogenic role of cellular senescence in non-alcoholic fatty liver disease</article-title>. <source>J. Med. Diagnostics</source> <volume>14</volume> (<issue>1</issue>), <fpage>75</fpage>&#x2013;<lpage>81</lpage>.</mixed-citation>
+</ref>
+<ref id="B31">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Jiang</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Wei</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Zhu</surname>
+<given-names>W.</given-names>
+</name>
+<name>
+<surname>Wu</surname>
+<given-names>F.</given-names>
+</name>
+<name>
+<surname>Wu</surname>
+<given-names>B.</given-names>
+</name>
+</person-group> (<year>2024</year>). <article-title>Adverse event profiles of drug-induced liver injury caused by antidepressant drugs: a disproportionality analysis</article-title>. <source>Ther. Adv. Drug Saf.</source> <volume>15</volume>, <fpage>20420986241244585</fpage>. <pub-id pub-id-type="doi">10.1177/20420986241244585</pub-id>
+<pub-id pub-id-type="pmid">38715707</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B32">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Khalil</surname>
+<given-names>S. M.</given-names>
+</name>
+<name>
+<surname>MacKenzie</surname>
+<given-names>K. R.</given-names>
+</name>
+<name>
+<surname>Maletic-Savatic</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>F.</given-names>
+</name>
+</person-group> (<year>2024</year>). <article-title>Metabolic bioactivation of antidepressants: advance and underlying hepatotoxicity</article-title>. <source>Drug Metab. Rev.</source> <volume>56</volume> (<issue>2</issue>), <fpage>97</fpage>&#x2013;<lpage>126</lpage>. <pub-id pub-id-type="doi">10.1080/03602532.2024.2313967</pub-id>
+<pub-id pub-id-type="pmid">38311829</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B33">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Lebeaupin</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Vall&#x00E9;e</surname>
+<given-names>D.</given-names>
+</name>
+<name>
+<surname>Hazari</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Hetz</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Chevet</surname>
+<given-names>E.</given-names>
+</name>
+<name>
+<surname>Bailly&#x2013;Maitre</surname>
+<given-names>B.</given-names>
+</name>
+</person-group> (<year>2018</year>). <article-title>Endoplasmic reticulum stress signalling and the pathogenesis of non-alcoholic fatty liver disease</article-title>. <source>J. Hepatol.</source> <volume>69</volume>, <fpage>927</fpage>&#x2013;<lpage>947</lpage>. <pub-id pub-id-type="doi">10.1016/j.jhep.2018.06.008</pub-id>
+<pub-id pub-id-type="pmid">29940269</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B26">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Levada</surname>
+<given-names>K.</given-names>
+</name>
+<name>
+<surname>Guldiken</surname>
+<given-names>N.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Vella</surname>
+<given-names>G.</given-names>
+</name>
+<name>
+<surname>Mo</surname>
+<given-names>F. R.</given-names>
+</name>
+<name>
+<surname>James</surname>
+<given-names>L. P.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2018</year>). <article-title>Hsp72 protects against liver injury via attenuation of hepatocellular death, oxidative stress, and JNK signaling</article-title>. <source>J. Hepatol</source> <volume>68</volume> (<issue>5</issue>), <fpage>996</fpage>&#x2013;<lpage>1005</lpage>. <pub-id pub-id-type="doi">10.1016/j.jhep.2018.01.003</pub-id>
+<pub-id pub-id-type="pmid">29331340</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B34">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Machmutow</surname>
+<given-names>K.</given-names>
+</name>
+<name>
+<surname>Meister</surname>
+<given-names>R.</given-names>
+</name>
+<name>
+<surname>Jansen</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Kriston</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Watzke</surname>
+<given-names>B.</given-names>
+</name>
+<name>
+<surname>H&#xe4;rter</surname>
+<given-names>M. C.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2019</year>). <article-title>Comparative effectiveness of continuation and maintenance treatments for persistent depressive disorder in adults</article-title>. <source>Cochrane Database Syst. Rev.</source> <volume>5</volume>, <fpage>CD012855</fpage>. <pub-id pub-id-type="doi">10.1002/14651858.CD012855.pub2</pub-id>
+<pub-id pub-id-type="pmid">31106850</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B35">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Mascolo</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Scavone</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Ferrajolo</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Rafaniello</surname>
+<given-names>C.</given-names>
+</name>
+<name>
+<surname>Danesi</surname>
+<given-names>R.</given-names>
+</name>
+<name>
+<surname>Del Re</surname>
+<given-names>M.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2021</year>). <article-title>Immune checkpoint inhibitors and cardiotoxicity: an analysis of spontaneous reports in eudravigilance</article-title>. <source>Drug Safety</source> <volume>44</volume>(<issue>9</issue>): <fpage>957</fpage>&#x2013;<lpage>971</lpage>. <pub-id pub-id-type="doi">10.1007/s40264-021-01086-8</pub-id>
+<pub-id pub-id-type="pmid">34145536</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B36">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Menche</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Sharma</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Kitsak</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Ghiassian</surname>
+<given-names>S. D.</given-names>
+</name>
+<name>
+<surname>Vidal</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Loscalzo</surname>
+<given-names>J.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2015</year>). <article-title>Uncovering disease-disease relationships through the incomplete interactome</article-title>. <source>Science</source> <volume>347</volume>, <fpage>1257601</fpage>. <pub-id pub-id-type="doi">10.1126/science.1257601</pub-id>
+<pub-id pub-id-type="pmid">25700523</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B37">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Mun</surname>
+<given-names>A. R.</given-names>
+</name>
+<name>
+<surname>Lee</surname>
+<given-names>S. J.</given-names>
+</name>
+<name>
+<surname>Kim</surname>
+<given-names>G. B.</given-names>
+</name>
+<name>
+<surname>Kang</surname>
+<given-names>H. S.</given-names>
+</name>
+<name>
+<surname>Kim</surname>
+<given-names>J. S.</given-names>
+</name>
+<name>
+<surname>Kim</surname>
+<given-names>S. J.</given-names>
+</name>
+</person-group> (<year>2013</year>). <article-title>Fluoxetine-induced apoptosis in hepatocellular carcinoma cells</article-title>. <source>Anticancer Res.</source> <volume>33</volume>, <fpage>3691</fpage>&#x2013;<lpage>3698</lpage>.<pub-id pub-id-type="pmid">24023297</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B38">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Nabekura</surname>
+<given-names>T.</given-names>
+</name>
+<name>
+<surname>Riggan</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Hildreth</surname>
+<given-names>A. D.</given-names>
+</name>
+<name>
+<surname>O&#x27;Sullivan</surname>
+<given-names>T. E.</given-names>
+</name>
+<name>
+<surname>Shibuya</surname>
+<given-names>A.</given-names>
+</name>
+</person-group> (<year>2020</year>). <article-title>Type 1 innate lymphoid cells protect mice from acute liver injury via Interferon-&#x3b3; secretion for upregulating Bcl-xL expression in hepatocytes</article-title>. <source>Immunity</source> <volume>52</volume> (<issue>1</issue>), <fpage>96</fpage>&#x2013;<lpage>108.e9</lpage>. <pub-id pub-id-type="doi">10.1016/j.immuni.2019.11.004</pub-id>
+<pub-id pub-id-type="pmid">31810881</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B39">
+<mixed-citation publication-type="web">
+<collab>NHSA</collab> (<year>2023</year>). <article-title>NHSA</article-title>. <comment>Available online at: <ext-link ext-link-type="uri" xlink:href="https://www.nhsa.gov.cn/attach/Ypsn2023/YPSW202300278/YPSW202300278-W1.pdf">https://www.nhsa.gov.cn/attach/Ypsn2023/YPSW202300278/YPSW202300278-W1.pdf</ext-link> (Accessed June 19, 2026).</comment>
+</mixed-citation>
+</ref>
+<ref id="B40">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Odeh</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Misselevech</surname>
+<given-names>I.</given-names>
+</name>
+<name>
+<surname>Boss</surname>
+<given-names>J. H.</given-names>
+</name>
+<name>
+<surname>Oliven</surname>
+<given-names>A.</given-names>
+</name>
+</person-group> (<year>2001</year>). <article-title>Severe hepatotoxicity with jaundice associated with paroxetine</article-title>. <source>Am. J. Gastroenterol.</source> <volume>96</volume> (<issue>8</issue>), <fpage>2494</fpage>&#x2013;<lpage>2496</lpage>. <pub-id pub-id-type="doi">10.1111/j.1572-0241.2001.04060.x</pub-id>
+<pub-id pub-id-type="pmid">11513198</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B41">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Pompili</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Tittoto</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>Mascian&#xe0;</surname>
+<given-names>R.</given-names>
+</name>
+<name>
+<surname>Gasbarrini</surname>
+<given-names>G.</given-names>
+</name>
+<name>
+<surname>Rapaccini</surname>
+<given-names>G. L.</given-names>
+</name>
+</person-group> (<year>2008</year>). <article-title>Acute hepatitis associated with use of paroxetine</article-title>. <source>Intern Emerg. Med.</source> <volume>3</volume> (<issue>3</issue>), <fpage>275</fpage>&#x2013;<lpage>277</lpage>. <pub-id pub-id-type="doi">10.1007/s11739-008-0111-9</pub-id>
+<pub-id pub-id-type="pmid">18265937</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B42">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Preskorn</surname>
+<given-names>S. H.</given-names>
+</name>
+</person-group> (<year>1997</year>). <article-title>Clinically relevant pharmacology of selective serotonin reuptake inhibitors. An overview with emphasis on pharmacokinetics and effects on oxidative drug metabolism</article-title>. <source>Clin. Pharmacokinet.</source> <volume>32</volume> (<issue>Suppl. 1</issue>), <fpage>1</fpage>&#x2013;<lpage>21</lpage>. <pub-id pub-id-type="doi">10.2165/00003088-199700321-00003</pub-id>
+<pub-id pub-id-type="pmid">9068931</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B43">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Schaefer</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Sarkar</surname>
+<given-names>R.</given-names>
+</name>
+<name>
+<surname>Knop</surname>
+<given-names>V.</given-names>
+</name>
+<name>
+<surname>Effenberger</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Friebe</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Heinze</surname>
+<given-names>L.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2012</year>). <article-title>Escitalopram for the prevention of peginterferon-&#x3b1;2a-associated depression in hepatitis C virus-infected patients without previous psychiatric disease: a randomized trial</article-title>. <source>Ann. Intern Med.</source> <volume>157</volume>, <fpage>94</fpage>&#x2013;<lpage>103</lpage>. <pub-id pub-id-type="doi">10.7326/0003-4819-157-2-201207170-00006</pub-id>
+<pub-id pub-id-type="pmid">22801672</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B44">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>She</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Guo</surname>
+<given-names>Z.</given-names>
+</name>
+<name>
+<surname>Zhai</surname>
+<given-names>Q.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Du</surname>
+<given-names>Q.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>Z.</given-names>
+</name>
+</person-group> (<year>2024</year>). <article-title>CDK4/6 inhibitors in drug-induced liver injury: a pharmacovigilance study of the FAERS database and analysis of the drug-gene interaction network</article-title>. <source>Front. Pharmacol.</source> <volume>15</volume>, <fpage>1378090</fpage>. <pub-id pub-id-type="doi">10.3389/fphar.2024.1378090</pub-id>
+<pub-id pub-id-type="pmid">38633610</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B45">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Shen</surname>
+<given-names>H. C.</given-names>
+</name>
+<name>
+<surname>Hammock</surname>
+<given-names>B. D.</given-names>
+</name>
+</person-group> (<year>2012</year>). <article-title>Discovery of inhibitors of soluble epoxide hydrolase: a target with multiple potential therapeutic indications</article-title>. <source>J. Med. Chem.</source> <volume>55</volume> (<issue>5</issue>), <fpage>1789</fpage>&#x2013;<lpage>1808</lpage>. <pub-id pub-id-type="doi">10.1021/jm201468j</pub-id>
+<pub-id pub-id-type="pmid">22168898</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B46">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Sherman</surname>
+<given-names>B. T.</given-names>
+</name>
+<name>
+<surname>Hao</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Qiu</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Jiao</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Baseler</surname>
+<given-names>M. W.</given-names>
+</name>
+<name>
+<surname>Lane</surname>
+<given-names>H. C.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2022</year>). <article-title>DAVID: a web server for functional enrichment analysis and functional annotation of gene lists (2021 update)</article-title>. <source>Nucleic Acids Res.</source> <volume>50</volume>, <fpage>W216</fpage>&#x2013;<lpage>W221</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkac194</pub-id>
+<pub-id pub-id-type="pmid">35325185</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B47">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Shu</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Ding</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Wu</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>He</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>Q.</given-names>
+</name>
+</person-group> (<year>2022a</year>). <article-title>Post-Marketing safety concerns with secukinumab: a disproportionality analysis of the FDA adverse event reporting system</article-title>. <source>Front. Pharmacol.</source> <volume>13</volume>:<fpage>862508</fpage>. <pub-id pub-id-type="doi">10.3389/fphar.2022.862508</pub-id>
+<pub-id pub-id-type="pmid">35754494</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B48">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Shu</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>He</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Wu</surname>
+<given-names>P.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>Q.</given-names>
+</name>
+</person-group> (<year>2022b</year>). <article-title>A real-world disproportionality analysis of olaparib: data mining of the public version of FDA adverse event reporting system</article-title>. <source>Clin. Epidemiology</source> <volume>14</volume> <fpage>789</fpage>&#x2013;<lpage>802</lpage>. <pub-id pub-id-type="doi">10.2147/clep.s365513</pub-id>
+<pub-id pub-id-type="pmid">35789689</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B49">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Tang</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Xu</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Zhao</surname>
+<given-names>B.</given-names>
+</name>
+</person-group> (<year>2021</year>). <article-title>Cardiotoxicity in biological agent-targeted therapy for rheumatoid arthritis: ADR signal mining and analysis of food and drug administration adverse event reporting system database</article-title>. <source>Front. Pediatr.</source> <volume>9</volume>:<fpage>716648</fpage>, <pub-id pub-id-type="doi">10.3389/fped.2021.716648</pub-id>
+<pub-id pub-id-type="pmid">34712629</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B50">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Tang</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Wu</surname>
+<given-names>Z. E.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>F.</given-names>
+</name>
+</person-group> (<year>2024</year>). <article-title>Integrating network pharmacology and drug side-effect data to explore mechanism of liver injury-induced by tyrosine kinase inhibitors</article-title>. <source>Comput. Biol. Med.</source> <volume>170</volume>, <fpage>108040</fpage>. <pub-id pub-id-type="doi">10.1016/j.compbiomed.2024.108040</pub-id>
+<pub-id pub-id-type="pmid">38308871</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B51">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Teschke</surname>
+<given-names>R.</given-names>
+</name>
+<name>
+<surname>Danan</surname>
+<given-names>G.</given-names>
+</name>
+</person-group> (<year>2018</year>). <article-title>Drug induced liver injury with analysis of alternative causes as confounding variables</article-title>. <source>Br. J. Clin. Pharmacol.</source> <volume>84</volume> (<issue>7</issue>), <fpage>1467</fpage>&#x2013;<lpage>1477</lpage>. <pub-id pub-id-type="doi">10.1111/bcp.13593</pub-id>
+<pub-id pub-id-type="pmid">29607530</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B52">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Teschke</surname>
+<given-names>R.</given-names>
+</name>
+<name>
+<surname>Eickhoff</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Danan</surname>
+<given-names>G.</given-names>
+</name>
+</person-group> (<year>2025</year>). <article-title>Drug-Induced autoimmune hepatitis: robust causality assessment using two different validated and scoring diagnostic algorithms</article-title>. <source>Diagn. (Basel)</source> <volume>15</volume> (<issue>13</issue>), <fpage>1588</fpage>. <pub-id pub-id-type="doi">10.3390/diagnostics15131588</pub-id>
+<pub-id pub-id-type="pmid">40647587</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B53">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Thapar</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Eyre</surname>
+<given-names>O.</given-names>
+</name>
+<name>
+<surname>Patel</surname>
+<given-names>V.</given-names>
+</name>
+<name>
+<surname>Brent</surname>
+<given-names>D.</given-names>
+</name>
+</person-group> (<year>2022</year>). <article-title>Depression in young people</article-title>. <source>Lancet</source> <volume>400</volume> (<issue>10352</issue>), <fpage>617</fpage>&#x2013;<lpage>631</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(22)01012-1</pub-id>
+<pub-id pub-id-type="pmid">35940184</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B54">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Todorovi&#x107; Vukoti&#x107;</surname>
+<given-names>N.</given-names>
+</name>
+<name>
+<surname>&#x110;or&#x111;evi&#x107;</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Peji&#x107;</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>&#x110;or&#x111;evi&#x107;</surname>
+<given-names>N.</given-names>
+</name>
+<name>
+<surname>Pajovi&#x107;</surname>
+<given-names>S. B.</given-names>
+</name>
+</person-group> (<year>2021</year>). <article-title>Antidepressants- and antipsychotics-induced hepatotoxicity</article-title>. <source>Arch. Toxicol.</source> <volume>95</volume> (<issue>3</issue>), <fpage>767</fpage>&#x2013;<lpage>789</lpage>. <pub-id pub-id-type="doi">10.1007/s00204-020-02963-4</pub-id>
+<pub-id pub-id-type="pmid">33398419</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B55">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Wabont</surname>
+<given-names>G.</given-names>
+</name>
+<name>
+<surname>Ferret</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Houdre</surname>
+<given-names>N.</given-names>
+</name>
+<name>
+<surname>Lepied</surname>
+<given-names>A.</given-names>
+</name>
+<name>
+<surname>Bene</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Cousein</surname>
+<given-names>E.</given-names>
+</name>
+</person-group> (<year>2022</year>). <article-title>Escitalopram-induced hepatitis: a case report</article-title>. <source>World J. Clin. Cases</source> <volume>10</volume> (<issue>8</issue>), <fpage>2468</fpage>&#x2013;<lpage>2473</lpage>. <pub-id pub-id-type="doi">10.12998/wjcc.v10.i8.2468</pub-id>
+<pub-id pub-id-type="pmid">35434055</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B56">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Wang</surname>
+<given-names>X.</given-names>
+</name>
+<name>
+<surname>Shen</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Wang</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</name>
+<name>
+<surname>Liu</surname>
+<given-names>X.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2017</year>). <article-title>PharmMapper 2017 update: a web server for potential drug target identification with a comprehensive target pharmacophore database</article-title>. <source>Nucleic Acids Res.</source> <volume>45</volume> (<issue>W1</issue>), <fpage>W356</fpage>&#x2013;<lpage>W360</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkx374</pub-id>
+<pub-id pub-id-type="pmid">28472422</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B57">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Bwayi</surname>
+<given-names>M.</given-names>
+</name>
+<name>
+<surname>Gee</surname>
+<given-names>R. R. F.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>T.</given-names>
+</name>
+</person-group> (<year>2020</year>). <article-title>PXR-Mediated idiosyncratic drug-induced liver injury: mechanistic insights and targeting approaches</article-title>. <source>Expert Opin. Drug Metab. Toxicol.</source> <volume>16</volume> (<issue>8</issue>), <fpage>711</fpage>&#x2013;<lpage>722</lpage>. <pub-id pub-id-type="doi">10.1080/17425255.2020.1779701</pub-id>
+<pub-id pub-id-type="pmid">32500752</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B58">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Wang</surname>
+<given-names>M. L.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>T.</given-names>
+</name>
+<name>
+<surname>Zhao</surname>
+<given-names>L. M.</given-names>
+</name>
+</person-group> (<year>2023</year>). <article-title>Advances in the regulation of hepatic lipid metabolism by nuclear receptor FXR</article-title>. <source>Prog. Pharm. Sci.</source> <volume>47</volume> (<issue>2</issue>): <fpage>108</fpage>&#x2013;<lpage>117</lpage>. <pub-id pub-id-type="doi">10.20053/j.issn1001-5094.2023.02.005</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B59">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Wei</surname>
+<given-names>Q.</given-names>
+</name>
+<name>
+<surname>Li</surname>
+<given-names>L.</given-names>
+</name>
+<name>
+<surname>Zeng</surname>
+<given-names>X. Q.</given-names>
+</name>
+<name>
+<surname>Abidan</surname>
+<given-names>B. H. T. Y. E.</given-names>
+</name>
+<name>
+<surname>Yin</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Gao</surname>
+<given-names>H.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2024</year>). <article-title>Clinical features and prognostic risk factors in patients with drug-induced liver injury</article-title>. <source>Chin. J. Hepatology</source> <volume>32</volume> (<issue>3</issue>), <fpage>214</fpage>&#x2013;<lpage>221</lpage>.</mixed-citation>
+</ref>
+<ref id="B60">
+<mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<name>
+<surname>Xu</surname>
+<given-names>B.</given-names>
+</name>
+</person-group> (<year>2023</year>). <source>Clinical Characteristics and Outcomes of 202 Patients with drug-induced Liver Injury . Doctoral dissertation</source>. <publisher-loc>Taiyuan</publisher-loc>: <publisher-name>Shanxi Medical University</publisher-name>. <pub-id pub-id-type="doi">10.27288/d.cnki.gsxyu.2023.000067</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B61">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Xu</surname>
+<given-names>S. F.</given-names>
+</name>
+<name>
+<surname>Wang</surname>
+<given-names>X. S.</given-names>
+</name>
+<name>
+<surname>Cao</surname>
+<given-names>L.</given-names>
+</name>
+</person-group> (<year>2023</year>). <article-title>MRI characteristics associated with clinical subtypes, severity, and prognosis in 122 patients with drug-induced liver injury</article-title>. <source>Chin. Hepatol.</source> <volume>28</volume> (<issue>9</issue>), <fpage>1093</fpage>&#x2013;<lpage>1096</lpage>. <pub-id pub-id-type="doi">10.14000/j.cnki.issn.1008-1704.2023.09.014</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B62">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Yu</surname>
+<given-names>Y. C.</given-names>
+</name>
+<name>
+<surname>Mao</surname>
+<given-names>Y. M.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>C. W.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>J. j.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</name>
+<name>
+<surname>Cong</surname>
+<given-names>W. m.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2017</year>). <article-title>CSH guidelines for the diagnosis and treatment of drug-induced liver injury</article-title>. <source>Hepatol. Int.</source> <volume>11</volume> (<issue>3</issue>), <fpage>221</fpage>&#x2013;<lpage>241</lpage>. <pub-id pub-id-type="doi">10.1007/s12072-017-9793-2</pub-id>
+<pub-id pub-id-type="pmid">28405790</pub-id>
+</mixed-citation>
+</ref>
+<ref id="B63">
+<mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name>
+<surname>Zhao</surname>
+<given-names>Y.</given-names>
+</name>
+<name>
+<surname>Yu</surname>
+<given-names>G.</given-names>
+</name>
+<name>
+<surname>Chen</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Zhang</surname>
+<given-names>S.</given-names>
+</name>
+<name>
+<surname>Wang</surname>
+<given-names>B.</given-names>
+</name>
+<name>
+<surname>Huang</surname>
+<given-names>J.</given-names>
+</name>
+<etal/>
+</person-group> (<year>2017</year>). <article-title>Ozonation of antidepressant fluoxetine and its metabolite product norfluoxetine: kinetics, intermediates and toxicity</article-title>. <source>Chem. Eng. J.</source> <volume>316</volume>, <fpage>951</fpage>&#x2013;<lpage>963</lpage>. <pub-id pub-id-type="doi">10.1016/j.cej.2017.02.032</pub-id>
+</mixed-citation>
+</ref>
+</ref-list>
+<fn-group>
+<fn fn-type="custom" custom-type="edited-by">
+<p>
+<bold>Edited by:</bold> <ext-link ext-link-type="uri" xlink:href="https://loop.frontiersin.org/people/1764772/overview">Vikas Kumar</ext-link>, University of Rovira i Virgili, Spain</p>
+</fn>
+<fn fn-type="custom" custom-type="reviewed-by">
+<p>
+<bold>Reviewed by:</bold> <ext-link ext-link-type="uri" xlink:href="https://loop.frontiersin.org/people/196659/overview">Rolf Teschke</ext-link>, Hospital Hanau, Germany</p>
+<p>
+<ext-link ext-link-type="uri" xlink:href="https://loop.frontiersin.org/people/1707969/overview">Osmar Antonio Jaramillo-Morales</ext-link>, University of Guanajuato, Mexico</p>
+</fn>
+</fn-group>
+</back>
+</article>

@@ -1,0 +1,265 @@
+analysis_active_moiety_id,compound_names,label_v2,state,target_name,suspect_total_report_count,suspect_hepatic_count,suspect_hepatic_proportion,has_suspect_report,has_suspect_hepatic_report,rank_suspect_hepatic_count_all,rank_suspect_hepatic_count_within_concern,rank_suspect_hepatic_proportion_all,rank_suspect_hepatic_proportion_within_concern,rank_suspect_total_report_count_all,rank_suspect_total_report_count_within_concern
+PARENT:ACRHBAYQBXXRTO-OAQYLSRUSA-N,Ivabradine hydrochloride,no-dili-concern,0,Ivabradine hydrochloride,19,0,0.0,True,False,68.0,,68.0,,72.0,
+PARENT:ACWZRVQXLIRSDF-UHFFFAOYSA-N,Binimetinib,ambiguous-dili-concern,1,Binimetinib,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:AHJRHEGDXFFMBM-UHFFFAOYSA-N,Palbociclib,less-dili-concern,2,Palbociclib,79,2,0.02531645569620253,True,True,28.0,23.0,39.0,31.0,34.0,25.0
+PARENT:AHYMHWXQRWRBKT-UHFFFAOYSA-N,Tepotinib hydrochloride,ambiguous-dili-concern,1,Tepotinib hydrochloride,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:AILRADAXUVEEIR-UHFFFAOYSA-N,Brigatinib,ambiguous-dili-concern,1,Brigatinib,4,0,0.0,True,False,68.0,57.0,68.0,57.0,117.0,85.0
+PARENT:ANIAZGVDEUQPRI-ZJQCGQFWSA-N,Etelcalcetide,no-dili-concern,0,Etelcalcetide,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:AOMXMOCNKJTRQP-UHFFFAOYSA-N,Relugolix,ambiguous-dili-concern,1,Relugolix,13,1,0.07692307692307693,True,True,40.0,34.0,21.0,17.0,79.0,53.0
+PARENT:ARFHIAQFJWUCFH-IZZDOVSWSA-N,Nifurtimox,no-dili-concern,0,Nifurtimox,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:ASKZRYGFUPSJPN-UHFFFAOYSA-N,Risdiplam,no-dili-concern,0,Risdiplam,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:ASOADIZOVZTJSR-UHFFFAOYSA-N,Opicapone,no-dili-concern,0,Opicapone,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:AURFZBICLPNKBZ-ZMFJCIRDSA-N,Brexanolone,no-dili-concern,0,Brexanolone,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:AXQACEQYCPKDMV-RZAWKFBISA-N,Naldemedine tosylate,no-dili-concern,0,Naldemedine tosylate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:AYUMVPHUMFKFPJ-SBAJWEJLSA-N,Sarecycline hydrochloride,no-dili-concern,0,Sarecycline hydrochloride,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:AZSRSNUQCUDCGG-UHFFFAOYSA-N,Mobocertinib succinate,ambiguous-dili-concern,1,Mobocertinib succinate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:BFSMGDJOXZAERB-UHFFFAOYSA-N,Dabrafenib mesylate,ambiguous-dili-concern,1,Dabrafenib mesylate,43,2,0.046511627906976744,True,True,28.0,23.0,28.0,23.0,52.0,39.0
+PARENT:BHQCQFFYRZLCQQ-OELDTZBJSA-N,Cholic acid,ambiguous-dili-concern,1,Cholic acid,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:BICRTLVBTLFLRD-PTWUADNWSA-N,Voclosporin,no-dili-concern,0,Voclosporin,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:BKCXTZWLBPOGRU-XQHKEYJVSA-N,Uridine triacetate,no-dili-concern,0,Uridine triacetate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:BLIJXOOIHRSQRB-NWDGAFQWSA-N,Darolutamide,ambiguous-dili-concern,1,Darolutamide,11,0,0.0,True,False,68.0,57.0,68.0,57.0,85.0,58.0
+PARENT:BLMPQMFVWMYDKT-NZTKNTHTSA-N,Carfilzomib,most-dili-concern,2,Carfilzomib,51,1,0.0196078431372549,True,True,40.0,34.0,44.0,35.0,48.0,36.0
+PARENT:BMGQWWVMWDBQGC-IIFHNQTCSA-N,Midostaurin,ambiguous-dili-concern,1,Midostaurin,27,0,0.0,True,False,68.0,57.0,68.0,57.0,68.0,50.0
+PARENT:BMQGVNUXMIRLCK-OAGWZNDDSA-N,Cabazitaxel,ambiguous-dili-concern,1,Cabazitaxel,55,1,0.01818181818181818,True,True,40.0,34.0,45.0,36.0,46.0,34.0
+PARENT:BODYFEUFKHPRCK-ZCZMVWJSSA-N,Ibrexafungerp citrate|Sotorasib,ambiguous-dili-concern,1,Ibrexafungerp citrate,5,3,0.6,True,True,17.0,14.0,2.0,2.0,114.0,82.0
+PARENT:BPQMGSKTAYIVFO-UHFFFAOYSA-N,Vismodegib,ambiguous-dili-concern,1,Vismodegib,6,1,0.16666666666666666,True,True,40.0,34.0,11.0,7.0,109.0,78.0
+PARENT:BSMCAPRUBJMWDF-KRWDZBQOSA-N,Cobimetinib fumarate,ambiguous-dili-concern,1,Cobimetinib fumarate,6,1,0.16666666666666666,True,True,40.0,34.0,11.0,7.0,109.0,78.0
+PARENT:BTBHLEZXCOBLCY-QGZVFWFLSA-N,Finerenone,no-dili-concern,0,Finerenone,6,0,0.0,True,False,68.0,,68.0,,109.0,
+PARENT:BVISQZFBLRSESR-XSCWXTNMSA-N,Abaloparatide,no-dili-concern,0,Abaloparatide,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:CEFJVGZHQAGLHS-UHFFFAOYSA-N,Ripretinib,ambiguous-dili-concern,1,Ripretinib,11,2,0.18181818181818182,True,True,28.0,23.0,9.0,6.0,85.0,58.0
+PARENT:CMJCXYNUCSMDBY-ZDUSSCGKSA-N,Encorafenib,ambiguous-dili-concern,1,Encorafenib,4,0,0.0,True,False,68.0,57.0,68.0,57.0,117.0,85.0
+PARENT:CULUWZNBISUWAS-UHFFFAOYSA-N,Benznidazole,ambiguous-dili-concern,1,Benznidazole,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:CXOXHMZGEKVPMT-UHFFFAOYSA-N,Clobazam,ambiguous-dili-concern,1,Clobazam,106,0,0.0,True,False,68.0,57.0,68.0,57.0,31.0,23.0
+PARENT:CYHWMBVXXDIZNZ-KRWDZBQOSA-N,Remimazolam besylate,no-dili-concern,0,Remimazolam besylate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:CYOHGALHFOKKQC-UHFFFAOYSA-N,Selumetinib sulfate,ambiguous-dili-concern,1,Selumetinib sulfate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:CZGUSIXMZVURDU-JZXHSEFVSA-N,Angiotensin ii acetate,no-dili-concern,0,Angiotensin ii acetate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:DBPPRLRVDVJOCL-FQRUVTKNSA-O,Cefiderocol sulfate tosylate,ambiguous-dili-concern,1,Cefiderocol sulfate tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:DDINXHAORAAYAD-UHFFFAOYSA-N,Aripiprazole lauroxil,less-dili-concern,2,Aripiprazole lauroxil,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:DDOOFTLHJSMHLN-ZQHRPCGSSA-N,Ubrogepant,no-dili-concern,0,Ubrogepant,8,0,0.0,True,False,68.0,,68.0,,99.0,
+PARENT:DEVSOMFAQLZNKR-RJRFIUFISA-N,Selinexor,ambiguous-dili-concern,1,Selinexor,223,1,0.004484304932735426,True,True,40.0,34.0,64.0,54.0,16.0,12.0
+PARENT:DHMTURDWPRKSOA-RUZDIDTESA-N,Lonafarnib,ambiguous-dili-concern,1,Lonafarnib,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:DJXRIQMCROIRCZ-XOEOCAAJSA-N,Vibegron,no-dili-concern,0,Vibegron,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:DUYJMQONPNNFPI-UHFFFAOYSA-N,Osimertinib mesylate,less-dili-concern,2,Osimertinib mesylate,41,1,0.024390243902439025,True,True,40.0,34.0,41.0,33.0,54.0,41.0
+PARENT:DWYRIWUZIJHQKQ-SANMLTNESA-N,Avapritinib,ambiguous-dili-concern,1,Avapritinib,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:DYDCPNMLZGFQTM-UHFFFAOYSA-N,Delafloxacin meglumine,ambiguous-dili-concern,1,Delafloxacin meglumine,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:DYLUUSLLRIQKOE-UHFFFAOYSA-N,Enasidenib mesylate,ambiguous-dili-concern,1,Enasidenib mesylate,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:FBHSPRKOSMHSIF-GRMWVWQJSA-N,Deflazacort,no-dili-concern,0,Deflazacort,17,0,0.0,True,False,68.0,,68.0,,73.0,
+PARENT:FDLYAMZZIXQODN-UHFFFAOYSA-N,Olaparib,less-dili-concern,2,Olaparib,9,0,0.0,True,False,68.0,57.0,68.0,57.0,94.0,67.0
+PARENT:FFHBJDQSGDNCIV-MFVUMRCOSA-N,Bremelanotide acetate,ambiguous-dili-concern,1,Bremelanotide acetate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:FIVSJYGQAIEMOC-ZGNKEGEESA-N,Rolapitant hydrochloride,no-dili-concern,0,Rolapitant hydrochloride,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:FJZZPCZKBUKGGU-AUSIDOKSSA-N,Eliglustat tartrate,no-dili-concern,0,Eliglustat tartrate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:FNHKPVJBJVTLMP-UHFFFAOYSA-N,Regorafenib,most-dili-concern,2,Regorafenib,51,2,0.0392156862745098,True,True,28.0,23.0,32.0,26.0,48.0,36.0
+PARENT:FPOHNWQLNRZRFC-ZHACJKMWSA-N,Panobinostat lactate,ambiguous-dili-concern,1,Panobinostat lactate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:FVTWTVQXNAJTQP-UHFFFAOYSA-N,Umeclidinium bromide,no-dili-concern,0,Umeclidinium bromide,90,16,0.17777777777777778,True,True,5.0,,10.0,,32.0,
+PARENT:FWCVZAQENIZVMY-UHFFFAOYSA-N,Voxelotor,no-dili-concern,0,Voxelotor,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:FWYSMLBETOMXAG-QHCPKHFHSA-N,Letermovir,less-dili-concern,2,Letermovir,7,0,0.0,True,False,68.0,57.0,68.0,57.0,105.0,75.0
+PARENT:GBLBJPZSROAGMF-SIYOEGHHSA-N,Pralsetinib,ambiguous-dili-concern,1,Pralsetinib,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:GEJDGVNQKABXKG-CFKGEZKQSA-N,Valbenazine tosylate,ambiguous-dili-concern,1,Valbenazine tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:GFHAXPJGXSQLPT-VIFPVBQESA-N,Cenobamate,ambiguous-dili-concern,1,Cenobamate,144,1,0.006944444444444444,True,True,40.0,34.0,61.0,51.0,24.0,18.0
+PARENT:GKDRMWXFWHEQQT-UHFFFAOYSA-N,Fostamatinib disodium,ambiguous-dili-concern,1,Fostamatinib disodium,79,1,0.012658227848101266,True,True,40.0,34.0,53.0,44.0,34.0,25.0
+PARENT:GPXBXXGIAQBQNI-UHFFFAOYSA-N,Vemurafenib,less-dili-concern,2,Vemurafenib,10,2,0.2,True,True,28.0,23.0,6.0,4.0,91.0,64.0
+PARENT:GYQYAJJFPNQOOW-UHFFFAOYSA-N,Gilteritinib fumarate,ambiguous-dili-concern,1,Gilteritinib fumarate,17,0,0.0,True,False,68.0,57.0,68.0,57.0,73.0,51.0
+PARENT:HAYYBYPASCDWEQ-UHFFFAOYSA-N,Entrectinib,ambiguous-dili-concern,1,Entrectinib,5,0,0.0,True,False,68.0,57.0,68.0,57.0,114.0,82.0
+PARENT:HCDMJFOHIXMBOV-UHFFFAOYSA-N,Pemigatinib,ambiguous-dili-concern,1,Pemigatinib,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:HDHDTKMUACZDAA-PHNIDTBTSA-N,Setmelanotide acetate,no-dili-concern,0,Setmelanotide acetate,1,0,0.0,True,False,68.0,,68.0,,144.0,
+PARENT:HEAUOKZIVMZVQL-VWLOTQADSA-N,Elagolix sodium,ambiguous-dili-concern,1,Elagolix sodium,9,0,0.0,True,False,68.0,57.0,68.0,57.0,94.0,67.0
+PARENT:HFNKQEVNSGCOJV-OAHLLOKOSA-N,Ruxolitinib phosphate,ambiguous-dili-concern,1,Ruxolitinib phosphate,69,1,0.014492753623188406,True,True,40.0,34.0,48.0,39.0,40.0,31.0
+PARENT:HGVDHZBSSITLCT-JLJPHGGASA-N,Edoxaban tosylate,ambiguous-dili-concern,1,Edoxaban tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:HJBWBFZLDZWPHF-UHFFFAOYSA-N,Apalutamide,no-dili-concern,0,Apalutamide,39,1,0.02564102564102564,True,True,40.0,,38.0,,55.0,
+PARENT:HLFSMUUOKPBTSM-ISIOAQNYSA-N,Eravacycline dihydrochloride,ambiguous-dili-concern,1,Eravacycline dihydrochloride,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:HMABYWSNWIZPAG-UHFFFAOYSA-N,Rucaparib camsylate,ambiguous-dili-concern,1,Rucaparib camsylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:HOIIHACBCFLJET-SFTDATJTSA-N,Lumateperone tosylate,ambiguous-dili-concern,1,Lumateperone tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:HWGQMRYQVZSGDQ-HZPDHXFCSA-N,Talazoparib tosylate,ambiguous-dili-concern,1,Talazoparib tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:HYFHYPWGAURHIV-JFIAXGOJSA-N,Omacetaxine mepesuccinate,ambiguous-dili-concern,1,Omacetaxine mepesuccinate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:HYHMLYSLQUKXKP-UHFFFAOYSA-N,Bempedoic acid,ambiguous-dili-concern,1,Bempedoic acid,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:IBLNKMRFIPWSOY-UHFFFAOYSA-N,Stiripentol,no-dili-concern,0,Stiripentol,8,0,0.0,True,False,68.0,,68.0,,99.0,
+PARENT:IFSDAJWBUCMOAH-HNNXBMFYSA-N,Idelalisib,most-dili-concern,2,Idelalisib,7,0,0.0,True,False,68.0,57.0,68.0,57.0,105.0,75.0
+PARENT:IGYWDDBBJPSOTG-WBAGYEQSSA-N,Vosoritide,no-dili-concern,0,Vosoritide,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:IIXWYSCJSQVBQM-LLVKDONJSA-N,Lorlatinib,ambiguous-dili-concern,1,Lorlatinib,8,0,0.0,True,False,68.0,57.0,68.0,57.0,99.0,72.0
+PARENT:IMOZEMNVLZVGJZ-QGZVFWFLSA-N,Apremilast,no-dili-concern,0,Apremilast,148,38,0.25675675675675674,True,True,4.0,,4.0,,23.0,
+PARENT:IQVRBWUUXZMOPW-PKNBQFBNSA-N,Istradefylline,no-dili-concern,0,Istradefylline,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:ISWRGOKTTBVCFA-UHFFFAOYSA-N,Pirfenidone,most-dili-concern,2,Pirfenidone,507,3,0.005917159763313609,True,True,17.0,14.0,62.0,52.0,7.0,5.0
+PARENT:IUVCFHHAEHNCFT-INIZCTEOSA-N,Umbralisib tosylate,ambiguous-dili-concern,1,Umbralisib tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:JGCMEBMXRHSZKX-UHFFFAOYSA-N,Macitentan,most-dili-concern,2,Macitentan,76,1,0.013157894736842105,True,True,40.0,34.0,51.0,42.0,37.0,28.0
+PARENT:JGWRKYUXBBNENE-UHFFFAOYSA-N,Pexidartinib hydrochloride,most-dili-concern,2,Pexidartinib hydrochloride,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:JOOXLOJCABQBSG-UHFFFAOYSA-N,Fedratinib hydrochloride,ambiguous-dili-concern,1,Fedratinib hydrochloride,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:JVHXJTBJCFBINQ-ADAARDCZSA-N,Dapagliflozin,no-dili-concern,0,Dapagliflozin,337,0,0.0,True,False,68.0,,68.0,,12.0,
+PARENT:JWNPDZNEKVCWMY-VQHVLOKHSA-N,Neratinib maleate,ambiguous-dili-concern,1,Neratinib maleate,181,5,0.027624309392265192,True,True,12.0,9.0,37.0,30.0,19.0,14.0
+PARENT:JYTNQNCOQXFQPK-MRXNPFEDSA-N,Suvorexant,no-dili-concern,0,Suvorexant,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:JZNZSKXIEDHOBD-HUUCEWRRSA-N,Gadobutrol,no-dili-concern,0,Gadobutrol,706,0,0.0,True,False,68.0,,68.0,,6.0,
+PARENT:KDGFLJKFZUIJMX-UHFFFAOYSA-N,Alectinib hydrochloride,ambiguous-dili-concern,1,Alectinib hydrochloride,9,0,0.0,True,False,68.0,57.0,68.0,57.0,94.0,67.0
+PARENT:KGFYHTZWPPHNLQ-AWEZNQCLSA-N,Rivaroxaban,less-dili-concern,2,Rivaroxaban,872,9,0.010321100917431193,True,True,7.0,4.0,54.0,45.0,4.0,3.0
+PARENT:KGPGQDLTDHGEGT-SZUNQUCBSA-N,Dalbavancin hydrochloride,ambiguous-dili-concern,1,Dalbavancin hydrochloride,4,0,0.0,True,False,68.0,57.0,68.0,57.0,117.0,85.0
+PARENT:KIHYPELVXPAIDH-HNSNBQBZSA-N,Siponimod,ambiguous-dili-concern,1,Siponimod,352,1,0.002840909090909091,True,True,40.0,34.0,67.0,56.0,11.0,8.0
+PARENT:KJFBVJALEQWJBS-XUXIUFHCSA-N,Maribavir,no-dili-concern,0,Maribavir,2,0,0.0,True,False,68.0,,68.0,,131.0,
+PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,Fingolimod hydrochloride,most-dili-concern,2,Fingolimod hydrochloride,235,3,0.01276595744680851,True,True,17.0,14.0,52.0,43.0,14.0,10.0
+PARENT:KPQZUUQMTUIKBP-UHFFFAOYSA-N,Secnidazole,ambiguous-dili-concern,1,Secnidazole,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:KPWSJANDNDDRMB-UHFFFAOYSA-N,Cariprazine hydrochloride,ambiguous-dili-concern,1,Cariprazine hydrochloride,12,1,0.08333333333333333,True,True,40.0,34.0,19.0,15.0,82.0,55.0
+PARENT:KRNAOFGYEFKHPB-ANJVHQHFSA-N,Rimegepant sulfate,no-dili-concern,0,Rimegepant sulfate,1,0,0.0,True,False,68.0,,68.0,,144.0,
+PARENT:KSGXQBZTULBEEQ-UHFFFAOYSA-N,Dabigatran etexilate mesylate,less-dili-concern,2,Dabigatran etexilate mesylate,203,2,0.009852216748768473,True,True,28.0,23.0,55.0,46.0,18.0,13.0
+PARENT:KSMAGQUYOIHWFS-UHFFFAOYSA-N,Lofexidine hydrochloride,no-dili-concern,0,Lofexidine hydrochloride,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:KTEIFNKAUNYNJU-GFCCVEGCSA-N,Crizotinib,most-dili-concern,2,Crizotinib,10,1,0.1,True,True,40.0,34.0,17.0,13.0,91.0,64.0
+PARENT:KXGCNMMJRFDFNR-WDRJZQOASA-N,Linaclotide,no-dili-concern,0,Linaclotide,27,0,0.0,True,False,68.0,,68.0,,68.0,
+PARENT:KXGVEGMKQFWNSR-LLQZFEROSA-N,Deoxycholic acid,no-dili-concern,0,Deoxycholic acid,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:LBHLFPGPEGDCJG-UHFFFAOYSA-N,Tafenoquine succinate,ambiguous-dili-concern,1,Tafenoquine succinate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:LCQLHJZYVOQKHU-VKHMYHEASA-N,Carglumic acid,no-dili-concern,0,Carglumic acid,3,0,0.0,True,False,68.0,,68.0,,124.0,
+PARENT:LDCRTTXIJACKKU-ONEGZZNKSA-N,Dimethyl fumarate,most-dili-concern,2,Dimethyl fumarate,153,5,0.032679738562091505,True,True,12.0,9.0,36.0,29.0,22.0,17.0
+PARENT:LIOLIMKSCNQPLV-UHFFFAOYSA-N,Capmatinib hydrochloride,less-dili-concern,2,Capmatinib hydrochloride,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:LIRYPHYGHXZJBZ-UHFFFAOYSA-N,Trametinib dimethyl sulfoxide,less-dili-concern,2,Trametinib dimethyl sulfoxide,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:LMJPUXPTYLIRIY-UHFFFAOYSA-N,Belumosudil mesylate,ambiguous-dili-concern,1,Belumosudil mesylate,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:LOMMPXLFBTZENJ-ZACQAIPSSA-N,Belzutifan,ambiguous-dili-concern,1,Belzutifan,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:LPAUOXUZGSBGDU-ULCCENQXSA-N,Ponesimod,ambiguous-dili-concern,1,Ponesimod,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:LQBVNQSMGBZMKD-UHFFFAOYSA-N,Venetoclax,less-dili-concern,2,Venetoclax,119,1,0.008403361344537815,True,True,40.0,34.0,57.0,47.0,30.0,22.0
+PARENT:LTXREWYXXSTFRX-QGZVFWFLSA-N,Linagliptin,less-dili-concern,2,Linagliptin,79,2,0.02531645569620253,True,True,28.0,23.0,39.0,31.0,34.0,25.0
+PARENT:LUMKNAVTFCDUIE-VHXPQNKSSA-N,Ospemifene,no-dili-concern,0,Ospemifene,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:LVXJQMNHJWSHET-AATRIKPKSA-N,Dacomitinib,less-dili-concern,2,Dacomitinib,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:LXBIFEVIBLOUGU-DPYQTVNSSA-N,Migalastat hydrochloride,no-dili-concern,0,Migalastat hydrochloride,32,0,0.0,True,False,68.0,,68.0,,61.0,
+PARENT:MBBCVAKAJPKAKM-UHFFFAOYSA-N,Lomitapide mesylate,most-dili-concern,2,Lomitapide mesylate,36,2,0.05555555555555555,True,True,28.0,23.0,25.0,21.0,58.0,44.0
+PARENT:MBOMYENWWXQSNW-AWEZNQCLSA-N,Ixazomib citrate,ambiguous-dili-concern,1,Ixazomib citrate,6,0,0.0,True,False,68.0,57.0,68.0,57.0,109.0,78.0
+PARENT:MCIACXAZCBVDEE-CUUWFGFTSA-N,Ertugliflozin,no-dili-concern,0,Ertugliflozin,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:MKJIEFSOBYUXJB-LIJFRPJRSA-N,Deutetrabenazine,no-dili-concern,0,Deutetrabenazine,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:MNDBXUUTURYVHR-UHFFFAOYSA-N,Roflumilast,no-dili-concern,0,Roflumilast,15,0,0.0,True,False,68.0,,68.0,,76.0,
+PARENT:MSYKRHVOOPPJKU-BDAKNGLRSA-N,Brivaracetam,no-dili-concern,0,Brivaracetam,26,0,0.0,True,False,68.0,,68.0,,70.0,
+PARENT:MUGXRYIUWFITCP-PGRDOPGGSA-N,Lemborexant,no-dili-concern,0,Lemborexant,67,0,0.0,True,False,68.0,,68.0,,42.0,
+PARENT:MWYDSXOGIBMAET-UHFFFAOYSA-N,Copanlisib dihydrochloride,no-dili-concern,0,Copanlisib dihydrochloride,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:NCNRHFGMJRPRSK-UHFFFAOYSA-N,Belinostat,ambiguous-dili-concern,1,Belinostat,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:NEMGRZFTLSKBAP-LBPRGKRZSA-N,Safinamide mesylate,no-dili-concern,0,Safinamide mesylate,7,0,0.0,True,False,68.0,,68.0,,105.0,
+PARENT:NKHAVTQWNUWKEO-NSCUHMNNSA-N,Monomethyl fumarate,ambiguous-dili-concern,1,Monomethyl fumarate,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:NNACHAUCXXVJSP-UHFFFAOYSA-N,Pitolisant hydrochloride,no-dili-concern,0,Pitolisant hydrochloride,30,1,0.03333333333333333,True,True,40.0,,35.0,,63.0,
+PARENT:NOZIJMHMKORZBA-KJCUYJGMSA-N,Lusutrombopag,no-dili-concern,0,Lusutrombopag,23,1,0.043478260869565216,True,True,40.0,,31.0,,71.0,
+PARENT:NSPHQWLKCGGCQR-DLJDZFDSSA-N,Plecanatide,ambiguous-dili-concern,1,Plecanatide,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:NSQSAUGJQHDYNO-UHFFFAOYSA-N,Tazemetostat hydrobromide,ambiguous-dili-concern,1,Tazemetostat hydrobromide,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:NTEDWGYJNHZKQW-KWCOIAHCSA-N,Fluciclovine f-18,no-dili-concern,0,Fluciclovine f-18,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:NTJOBXMMWNYJFB-UHFFFAOYSA-N,Amisulpride,less-dili-concern,2,Amisulpride,10,0,0.0,True,False,68.0,57.0,68.0,57.0,91.0,64.0
+PARENT:NUKYPUAOHBNCPY-UHFFFAOYSA-N,Dalfampridine,no-dili-concern,0,Dalfampridine,218,2,0.009174311926605505,True,True,28.0,,56.0,,17.0,
+PARENT:NYNZQNWKBKUAII-KBXCAEBGSA-N,Larotrectinib sulfate,ambiguous-dili-concern,1,Larotrectinib sulfate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:OBWASQILIWPZMG-QZMOQZSNSA-N,Empagliflozin,no-dili-concern,0,Empagliflozin,888,3,0.0033783783783783786,True,True,17.0,,66.0,,3.0,
+PARENT:OEKWJQXRCDYSHL-FNOIDJSQSA-N,Ticagrelor,no-dili-concern,0,Ticagrelor,134,0,0.0,True,False,68.0,,68.0,,29.0,
+PARENT:OFZJKCQENFPZBH-UHFFFAOYSA-N,Avatrombopag maleate,no-dili-concern,0,Avatrombopag maleate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:OLAHOMJCDNXHFI-UHFFFAOYSA-N,Erdafitinib,ambiguous-dili-concern,1,Erdafitinib,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:OLWVRJUNLXQDSP-MVBOSPHXSA-N,Piflufolastat f-18,no-dili-concern,0,Piflufolastat f-18,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:ONIQOQHATWINJY-UHFFFAOYSA-N,Cabozantinib s-malate,ambiguous-dili-concern,1,Cabozantinib s-malate,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:ONJQDTZCDSESIW-UHFFFAOYSA-N,Polidocanol,no-dili-concern,0,Polidocanol,1,0,0.0,True,False,68.0,,68.0,,144.0,
+PARENT:OOLLAFOLCSJHRE-ZHAKMVSLSA-N,Ulipristal acetate,less-dili-concern,2,Ulipristal acetate,59,6,0.1016949152542373,True,True,10.0,7.0,16.0,12.0,45.0,33.0
+PARENT:PAEBIVWUMLRPSK-IDTAVKCVSA-N,Cangrelor,no-dili-concern,0,Cangrelor,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:PBAPPPCECJKMCM-IBGZPJMESA-N,Mirabegron,ambiguous-dili-concern,1,Mirabegron,70,4,0.05714285714285714,True,True,14.0,11.0,24.0,20.0,38.0,29.0
+PARENT:PCHKPVIQAHNQLW-CQSZACIVSA-N,Niraparib tosylate,ambiguous-dili-concern,1,Niraparib tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:PDGKHKMBHVFCMG-UHFFFAOYSA-N,Trilaciclib dihydrochloride,ambiguous-dili-concern,1,Trilaciclib dihydrochloride,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:PHXJVRSECIGDHY-UHFFFAOYSA-N,Ponatinib hydrochloride,ambiguous-dili-concern,1,Ponatinib hydrochloride,12,0,0.0,True,False,68.0,57.0,68.0,57.0,82.0,55.0
+PARENT:PJHKBYALYHRYSK-UHFFFAOYSA-N,Triheptanoin,no-dili-concern,0,Triheptanoin,50,1,0.02,True,True,40.0,,42.0,,50.0,
+PARENT:PKVRCIRHQMSYJX-AIFWHQITSA-N,Trabectedin,ambiguous-dili-concern,1,Trabectedin,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:PPRRDFIXUUSXRA-UHFFFAOYSA-N,Flibanserin,no-dili-concern,0,Flibanserin,4,0,0.0,True,False,68.0,,68.0,,117.0,
+PARENT:PQLXHQMOHUQAKB-UHFFFAOYSA-N,Miltefosine,ambiguous-dili-concern,1,Miltefosine,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:PQXKDMSYBGKCJA-CVTJIBDQSA-N,Lurasidone hydrochloride,no-dili-concern,0,Lurasidone hydrochloride,137,0,0.0,True,False,68.0,,68.0,,28.0,
+PARENT:PRMWGUBFXWROHD-UHFFFAOYSA-N,Perampanel,no-dili-concern,0,Perampanel,31,0,0.0,True,False,68.0,,68.0,,62.0,
+PARENT:PTOIAAWZLUQTIO-GXFFZTMASA-N,Tasimelteon,ambiguous-dili-concern,1,Tasimelteon,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:PUKBOVABABRILL-YZNIXAGQSA-N,Avacopan,ambiguous-dili-concern,1,Avacopan,3,0,0.0,True,False,68.0,57.0,68.0,57.0,124.0,88.0
+PARENT:PURKAOJPTOLRMP-UHFFFAOYSA-N,Ivacaftor,less-dili-concern,2,Ivacaftor,44,2,0.045454545454545456,True,True,28.0,23.0,29.0,24.0,51.0,38.0
+PARENT:QADPYRIHXKWUSV-UHFFFAOYSA-N,Infigratinib phosphate,ambiguous-dili-concern,1,Infigratinib phosphate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:QCGUSIANLFXSGE-GFCCVEGCSA-N,Tedizolid phosphate,ambiguous-dili-concern,1,Tedizolid phosphate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:QELUYTUMUWHWMC-UHFFFAOYSA-N,Edaravone,no-dili-concern,0,Edaravone,8,0,0.0,True,False,68.0,,68.0,,99.0,
+PARENT:QFNHIDANIVGXPE-FNZWTVRRSA-N,Eluxadoline,ambiguous-dili-concern,1,Eluxadoline,11,0,0.0,True,False,68.0,57.0,68.0,57.0,85.0,58.0
+PARENT:QHMBSVQNZZTUGM-ZWKOTPCHSA-N,Cannabidiol,ambiguous-dili-concern,1,Cannabidiol,29,0,0.0,True,False,68.0,57.0,68.0,57.0,64.0,46.0
+PARENT:QIALRBLEEWJACW-INIZCTEOSA-N,Eslicarbazepine acetate,ambiguous-dili-concern,1,Eslicarbazepine acetate,52,0,0.0,True,False,68.0,57.0,68.0,57.0,47.0,35.0
+PARENT:QIVUCLWGARAQIO-OLIXTKCUSA-N,Atogepant,ambiguous-dili-concern,1,Atogepant,9,0,0.0,True,False,68.0,57.0,68.0,57.0,94.0,67.0
+PARENT:QJFSABGVXDWMIW-UHFFFAOYSA-N,Azilsartan kamedoxomil,no-dili-concern,0,Azilsartan kamedoxomil,4,0,0.0,True,False,68.0,,68.0,,117.0,
+PARENT:QJUIUFGOTBRHKP-LQJZCPKCSA-N,Gallium ga-68 gozetotide,no-dili-concern,0,Gallium ga-68 gozetotide,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:QNZCBYKSOIHPEH-UHFFFAOYSA-N,Apixaban,less-dili-concern,2,Apixaban,1171,4,0.0034158838599487617,True,True,14.0,11.0,65.0,55.0,1.0,1.0
+PARENT:QUIJNHUBAXPXFS-XLJNKUFUSA-N,Bedaquiline fumarate,ambiguous-dili-concern,1,Bedaquiline fumarate,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:QURWXBZNHXJZBE-SKXRKSCCSA-N,Icatibant acetate,ambiguous-dili-concern,1,Icatibant acetate,8,0,0.0,True,False,68.0,57.0,68.0,57.0,99.0,72.0
+PARENT:QXWYKJLNLSIPIN-JGVFFNPUSA-N,Droxidopa,no-dili-concern,0,Droxidopa,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:QXWZQTURMXZVHJ-UHFFFAOYSA-N,Selexipag,no-dili-concern,0,Selexipag,4,1,0.25,True,True,40.0,,5.0,,117.0,
+PARENT:QZFHIXARHDBPBY-UHFFFAOYSA-N,Vericiguat,no-dili-concern,0,Vericiguat,1,0,0.0,True,False,68.0,,68.0,,144.0,
+PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,Dolutegravir sodium,most-dili-concern,2,Dolutegravir sodium,81,3,0.037037037037037035,True,True,17.0,14.0,33.0,27.0,33.0,24.0
+PARENT:RHXHGRAEPCAFML-UHFFFAOYSA-N,Ribociclib succinate,most-dili-concern,2,Ribociclib succinate,29,3,0.10344827586206896,True,True,17.0,14.0,15.0,11.0,64.0,46.0
+PARENT:RITAVMQDGBJQJZ-FMIVXFBMSA-N,Axitinib,ambiguous-dili-concern,1,Axitinib,12,2,0.16666666666666666,True,True,28.0,23.0,11.0,7.0,82.0,55.0
+PARENT:RKEWSXXUOLRFBX-UHFFFAOYSA-N,Pimavanserin tartrate,no-dili-concern,0,Pimavanserin tartrate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:RNOAOAWBMHREKO-QFIPXVFZSA-N,Zanubrutinib,most-dili-concern,2,Zanubrutinib,29,0,0.0,True,False,68.0,57.0,68.0,57.0,64.0,46.0
+PARENT:RSWOJTICKMKTER-QXLBVTBOSA-N,Isavuconazonium sulfate,ambiguous-dili-concern,1,Isavuconazonium sulfate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:RWWYLEGWBNMMLJ-YSOARWBDSA-N,Remdesivir,less-dili-concern,2,Remdesivir,42,3,0.07142857142857142,True,True,17.0,14.0,22.0,18.0,53.0,40.0
+PARENT:RZVPBGBYGMDSBG-GGAORHGYSA-N,Baloxavir marboxil,no-dili-concern,0,Baloxavir marboxil,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:SDEAXTCZPQIFQM-UHFFFAOYSA-N,Tucatinib,ambiguous-dili-concern,1,Tucatinib,11,0,0.0,True,False,68.0,57.0,68.0,57.0,85.0,58.0
+PARENT:SFNSLLSYNZWZQG-VQIMIIECSA-N,Glasdegib maleate,ambiguous-dili-concern,1,Glasdegib maleate,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:SGEGOXDYSFKCPT-UHFFFAOYSA-N,Vilazodone hydrochloride,no-dili-concern,0,Vilazodone hydrochloride,17,0,0.0,True,False,68.0,,68.0,,73.0,
+PARENT:SJVQHLPISAIATJ-ZDUSSCGKSA-N,Duvelisib,ambiguous-dili-concern,1,Duvelisib,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:SPMVMDHWKHCIDT-UHFFFAOYSA-N,Tivozanib hydrochloride,ambiguous-dili-concern,1,Tivozanib hydrochloride,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:STPKWKPURVSAJF-LJEWAXOPSA-N,Maralixibat chloride,ambiguous-dili-concern,1,Maralixibat chloride,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:STUWGJZDJHPWGZ-LBPRGKRZSA-N,Alpelisib,less-dili-concern,2,Alpelisib,7,0,0.0,True,False,68.0,57.0,68.0,57.0,105.0,75.0
+PARENT:SWMDAPWAQQTBOG-UHFFFAOYSA-N,Fostemsavir tromethamine,ambiguous-dili-concern,1,Fostemsavir tromethamine,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:TTZHDVOVKQGIBA-IQWMDFIBSA-N,Sofosbuvir,no-dili-concern,0,Sofosbuvir,467,86,0.1841541755888651,True,True,2.0,,8.0,,9.0,
+PARENT:TZDUHAJSIBHXDL-UHFFFAOYSA-N,Gabapentin enacarbil,no-dili-concern,0,Gabapentin enacarbil,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:TZXKOCQBRNJULO-UHFFFAOYSA-N,Deferiprone,ambiguous-dili-concern,1,Deferiprone,39,0,0.0,True,False,68.0,57.0,68.0,57.0,55.0,42.0
+PARENT:UBPYILGKFZZVDX-UHFFFAOYSA-N,Bosutinib monohydrate,most-dili-concern,2,Bosutinib monohydrate,13,0,0.0,True,False,68.0,57.0,68.0,57.0,79.0,53.0
+PARENT:UCTRAOBQFUDCSR-SECBINFHSA-N,Solriamfetol hydrochloride,no-dili-concern,0,Solriamfetol hydrochloride,2,0,0.0,True,False,68.0,,68.0,,131.0,
+PARENT:UFNVPOGXISZXJD-JBQZKEIOSA-N,Eribulin mesylate,ambiguous-dili-concern,1,Eribulin mesylate,9,0,0.0,True,False,68.0,57.0,68.0,57.0,94.0,67.0
+PARENT:UHTHHESEBZOYNR-UHFFFAOYSA-N,Vandetanib,ambiguous-dili-concern,1,Vandetanib,8,0,0.0,True,False,68.0,57.0,68.0,57.0,99.0,72.0
+PARENT:UJLAWZDWDVHWOW-YPMHNXCESA-N,Tofacitinib citrate,ambiguous-dili-concern,1,Tofacitinib citrate,492,67,0.13617886178861788,True,True,3.0,2.0,14.0,10.0,8.0,6.0
+PARENT:ULXXDDBFHOBEHA-CWDCEQMOSA-N,Afatinib dimaleate,ambiguous-dili-concern,1,Afatinib dimaleate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:USUZGMWDZDXMDG-CYBMUJFWSA-N,Osilodrostat phosphate,ambiguous-dili-concern,1,Osilodrostat phosphate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:UTNUDOFZCWSZMS-YFHOEESVSA-N,Teriflunomide,most-dili-concern,2,Teriflunomide,227,4,0.01762114537444934,True,True,14.0,11.0,46.0,37.0,15.0,11.0
+PARENT:UVIQSJCZCSLXRZ-UBUQANBQSA-N,Abiraterone acetate,most-dili-concern,2,Abiraterone acetate,143,7,0.04895104895104895,True,True,9.0,6.0,26.0,22.0,25.0,19.0
+PARENT:UVSMNLNDYGZFPF-UHFFFAOYSA-N,Pomalidomide,most-dili-concern,2,Pomalidomide,35,0,0.0,True,False,68.0,57.0,68.0,57.0,60.0,45.0
+PARENT:UXNXMBYCBRBRFD-MUUNZHRXSA-N,Berotralstat hydrochloride,ambiguous-dili-concern,1,Berotralstat hydrochloride,3,0,0.0,True,False,68.0,57.0,68.0,57.0,124.0,88.0
+PARENT:UZWDCWONPYILKI-UHFFFAOYSA-N,Abemaciclib,less-dili-concern,2,Abemaciclib,11,0,0.0,True,False,68.0,57.0,68.0,57.0,85.0,58.0
+PARENT:VERWOWGGCGHDQE-UHFFFAOYSA-N,Ceritinib,most-dili-concern,2,Ceritinib,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:VHFGEBVPHAGQPI-LXKZPTCJSA-N,Oritavancin diphosphate,ambiguous-dili-concern,1,Oritavancin diphosphate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:VJYKVCURWJGLPG-IQZGDKDPSA-N,Omadacycline tosylate,ambiguous-dili-concern,1,Omadacycline tosylate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:VMZMNAABQBOLAK-DBILLSOUSA-N,Pasireotide diaspartate,ambiguous-dili-concern,1,Pasireotide diaspartate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:VOVZXURTCKPRDQ-CQSZACIVSA-N,Asciminib hydrochloride,ambiguous-dili-concern,1,Asciminib hydrochloride,3,0,0.0,True,False,68.0,57.0,68.0,57.0,124.0,88.0
+PARENT:VVECGOCJFKTUAX-HUYCHCPVSA-N,Flutemetamol f-18,no-dili-concern,0,Flutemetamol f-18,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:VZZJRYRQSPEMTK-CALCHBBNSA-N,Sonidegib phosphate,ambiguous-dili-concern,1,Sonidegib phosphate,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:WCWSTNLSLKSJPK-LKFCYVNXSA-N,Cabotegravir sodium,ambiguous-dili-concern,1,Cabotegravir sodium,11,1,0.09090909090909091,True,True,40.0,34.0,18.0,14.0,85.0,58.0
+PARENT:WDENQIQQYWYTPO-IBGZPJMESA-N,Acalabrutinib,ambiguous-dili-concern,1,Acalabrutinib,29,1,0.034482758620689655,True,True,40.0,34.0,34.0,28.0,64.0,46.0
+PARENT:WDLRUFUQRNWCPK-UHFFFAOYSA-N,Gadoterate meglumine,no-dili-concern,0,Gadoterate meglumine,2,0,0.0,True,False,68.0,,68.0,,131.0,
+PARENT:WEAJZXNPAWBCOA-INIZCTEOSA-N,Avanafil,no-dili-concern,0,Avanafil,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:WHRODDIHRRDWEW-VTHZAVIASA-N,Sugammadex sodium,no-dili-concern,0,Sugammadex sodium,13,0,0.0,True,False,68.0,,68.0,,79.0,
+PARENT:WIJZXSAJMHAVGX-DHLKQENFSA-N,Ivosidenib,ambiguous-dili-concern,1,Ivosidenib,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:WOSKHXYHFSIKNG-UHFFFAOYSA-N,Lenvatinib mesylate,ambiguous-dili-concern,1,Lenvatinib mesylate,38,3,0.07894736842105263,True,True,17.0,14.0,20.0,16.0,57.0,43.0
+PARENT:WXCXUHSOUPDCQV-UHFFFAOYSA-N,Enzalutamide,no-dili-concern,0,Enzalutamide,63,0,0.0,True,False,68.0,,68.0,,44.0,
+PARENT:WXXSNCNJFUAIDG-UHFFFAOYSA-N,Riociguat,no-dili-concern,0,Riociguat,64,3,0.046875,True,True,17.0,,27.0,,43.0,
+PARENT:WYQFJHHDOKWSHR-MNOVXSKESA-N,Upadacitinib,ambiguous-dili-concern,1,Upadacitinib,68,3,0.04411764705882353,True,True,17.0,14.0,30.0,25.0,41.0,32.0
+PARENT:XEDHVZKDSYZQBF-UHFFFAOYSA-N,Lasmiditan succinate,no-dili-concern,0,Lasmiditan succinate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:XHOLNRLADUSQLD-UHFFFAOYSA-N,Betrixaban,no-dili-concern,0,Betrixaban,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:XIIOFHFUYBLOLW-UHFFFAOYSA-N,Selpercatinib,ambiguous-dili-concern,1,Selpercatinib,3,2,0.6666666666666666,True,True,28.0,23.0,1.0,1.0,124.0,88.0
+PARENT:XNKCCCKFOQNXKV-ZRSCBOBOSA-N,Naloxegol oxalate,no-dili-concern,0,Naloxegol oxalate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:XPCTZQVDEJYUGT-UHFFFAOYSA-N,Ferric maltol,no-dili-concern,0,Ferric maltol,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:XRQDFNLINLXZLB-CKIKVBCHSA-N,Peramivir,ambiguous-dili-concern,1,Peramivir,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:XRVDGNKRPOAQTN-FQEVSTJZSA-N,Ozanimod hydrochloride,ambiguous-dili-concern,1,Ozanimod hydrochloride,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:XTNGUQKDFGDXSJ-ZXGKGEBGSA-N,Canagliflozin,less-dili-concern,2,Canagliflozin,457,9,0.019693654266958426,True,True,7.0,4.0,43.0,34.0,10.0,7.0
+PARENT:XULSCZPZVQIMFM-IPZQJPLYSA-N,Odevixibat,ambiguous-dili-concern,1,Odevixibat,5,1,0.2,True,True,40.0,34.0,6.0,4.0,114.0,82.0
+PARENT:XUZMWHLSFXCVMG-UHFFFAOYSA-N,Baricitinib,ambiguous-dili-concern,1,Baricitinib,6,0,0.0,True,False,68.0,57.0,68.0,57.0,109.0,78.0
+PARENT:XYFPWWZEPKGCCK-GOSISDBHSA-N,Ibrutinib,most-dili-concern,2,Ibrutinib,178,1,0.0056179775280898875,True,True,40.0,34.0,63.0,53.0,21.0,16.0
+PARENT:YAADDGYZMCRWRC-CIIFZSTISA-N,Semaglutide,less-dili-concern,2,Semaglutide,1046,14,0.01338432122370937,True,True,6.0,3.0,50.0,41.0,2.0,2.0
+PARENT:YDDMIZRDDREKEP-HWTBNCOESA-N,Lurbinectedin,ambiguous-dili-concern,1,Lurbinectedin,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:YIBOMRUWOWDFLG-ONEGZZNKSA-N,Rilpivirine hydrochloride,less-dili-concern,2,Rilpivirine hydrochloride,15,1,0.06666666666666667,True,True,40.0,34.0,23.0,19.0,76.0,52.0
+PARENT:YIMYDTCOUQIDMT-SNAWJCMRSA-N,Diroximel fumarate,ambiguous-dili-concern,1,Diroximel fumarate,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+PARENT:YNDIAUKFXKEXSV-CRYLGTRXSA-N,Florbetapir f-18,no-dili-concern,0,Florbetapir f-18,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:YQNWZWMKLDQSAC-UHFFFAOYSA-N,Vortioxetine hydrobromide,less-dili-concern,2,Vortioxetine hydrobromide,140,1,0.007142857142857143,True,True,40.0,34.0,59.0,49.0,27.0,21.0
+PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,Liraglutide,less-dili-concern,2,Liraglutide,808,6,0.007425742574257425,True,True,10.0,7.0,58.0,48.0,5.0,4.0
+PARENT:YWPHCCPCQOJSGZ-UHFFFAOYSA-N,Viloxazine hydrochloride,no-dili-concern,0,Viloxazine hydrochloride,0,0,0.0,False,False,68.0,,68.0,,163.0,
+PARENT:ZBGXUVOIWDMMJE-QHNZEKIYSA-N,Vorapaxar sulfate,no-dili-concern,0,Vorapaxar sulfate,1,0,0.0,True,False,68.0,,68.0,,144.0,
+PARENT:ZCCUWMICIWSJIX-NQJJCJBVSA-N,Ceftaroline fosamil,less-dili-concern,2,Ceftaroline fosamil,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:ZCIGNRJZKPOIKD-CQXVEOKZSA-N,Cobicistat,ambiguous-dili-concern,1,Cobicistat,70,1,0.014285714285714285,True,True,40.0,34.0,49.0,40.0,38.0,29.0
+PARENT:ZIAOVIPSKUPPQW-UHFFFAOYSA-N,Doravirine,ambiguous-dili-concern,1,Doravirine,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:ZKIAIYBUSXZPLP-UHFFFAOYSA-N,Brexpiprazole,no-dili-concern,0,Brexpiprazole,36,0,0.0,True,False,68.0,,68.0,,58.0,
+PARENT:ZLHZLMOSPGACSZ-NSHDSACASA-N,Pretomanid,ambiguous-dili-concern,1,Pretomanid,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:ZPMNHBXQOOVQJL-UHFFFAOYSA-N,Prucalopride succinate,no-dili-concern,0,Prucalopride succinate,14,0,0.0,True,False,68.0,,68.0,,78.0,
+PARENT:ZSBOMTDTBDDKMP-OAHLLOKOSA-N,Alogliptin benzoate,ambiguous-dili-concern,1,Alogliptin benzoate,2,0,0.0,True,False,68.0,57.0,68.0,57.0,131.0,92.0
+PARENT:ZVGNESXIJDCBKN-UUEYKCAUSA-N,Fidaxomicin,ambiguous-dili-concern,1,Fidaxomicin,1,0,0.0,True,False,68.0,57.0,68.0,57.0,144.0,99.0
+PARENT:ZXERDUOLZKYMJM-ZWECCWDJSA-N,Obeticholic acid,most-dili-concern,2,Obeticholic acid,335,103,0.3074626865671642,True,True,1.0,1.0,3.0,3.0,13.0,9.0
+REGISTRY:DRUGTMP_2173B5C568E5,Sodium zirconium cyclosilicate,no-dili-concern,0,Sodium zirconium cyclosilicate,0,0,0.0,False,False,68.0,,68.0,,163.0,
+REGISTRY:DRUGTMP_2627428CAF9D,Nusinersen sodium,no-dili-concern,0,Nusinersen sodium,2,0,0.0,True,False,68.0,,68.0,,131.0,
+REGISTRY:DRUGTMP_365A9E379C4B,Lumasiran sodium,no-dili-concern,0,Lumasiran sodium,0,0,0.0,False,False,68.0,,68.0,,163.0,
+REGISTRY:DRUGTMP_3B03D2262F86,Crofelemer,ambiguous-dili-concern,1,Crofelemer,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+REGISTRY:DRUGTMP_650BF86CE447,Radium ra-223 dichloride,no-dili-concern,0,Radium ra-223 dichloride,3,0,0.0,True,False,68.0,,68.0,,124.0,
+REGISTRY:DRUGTMP_6A32BE5587BA,Tafamidis meglumine,no-dili-concern,0,Tafamidis meglumine,2,0,0.0,True,False,68.0,,68.0,,131.0,
+REGISTRY:DRUGTMP_7304F9324980,Pegcetacoplan,no-dili-concern,0,Pegcetacoplan,2,0,0.0,True,False,68.0,,68.0,,131.0,
+REGISTRY:DRUGTMP_8E1A1DD56CCB,Givosiran sodium,less-dili-concern,2,Givosiran sodium,0,0,0.0,False,False,68.0,57.0,68.0,57.0,163.0,113.0
+REGISTRY:DRUGTMP_9A764FC4E3F5,Inotersen sodium,ambiguous-dili-concern,1,Inotersen sodium,180,3,0.016666666666666666,True,True,17.0,14.0,47.0,38.0,20.0,15.0
+REGISTRY:DRUGTMP_9DC7CB7A6F32,Viltolarsen,no-dili-concern,0,Viltolarsen,0,0,0.0,False,False,68.0,,68.0,,163.0,
+REGISTRY:DRUGTMP_AF4A960DAA54,Patisiran sodium,no-dili-concern,0,Patisiran sodium,4,0,0.0,True,False,68.0,,68.0,,117.0,
+REGISTRY:DRUGTMP_BAE2A833623A,Casimersen,no-dili-concern,0,Casimersen,0,0,0.0,False,False,68.0,,68.0,,163.0,
+REGISTRY:DRUGTMP_D1C9E6ED752C,Golodirsen,no-dili-concern,0,Golodirsen,0,0,0.0,False,False,68.0,,68.0,,163.0,
+REGISTRY:DRUGTMP_D297AD60C8C3,Eteplirsen,no-dili-concern,0,Eteplirsen,0,0,0.0,False,False,68.0,,68.0,,163.0,
+REGISTRY:DRUGTMP_D54A512CE430,Defibrotide sodium,no-dili-concern,0,Defibrotide sodium,3,0,0.0,True,False,68.0,,68.0,,124.0,
+REGISTRY:DRUGTMP_F459A3B792A7,Inclisiran sodium,less-dili-concern,2,Inclisiran sodium,142,1,0.007042253521126761,True,True,40.0,34.0,60.0,50.0,26.0,20.0

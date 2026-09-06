@@ -1,0 +1,37 @@
+﻿requested_drug,compound_names,analysis_active_moiety_id,observed_state,raw_probability_state_2,local_absolute_rank,feature,block,feature_value,shap_state_2_logit,contribution_direction
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,1,explicit_dili_cases,phenotype,239.0,0.19517217856316207,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,2,explicit_dili_fraction,phenotype,0.2972636815920398,0.12860309061146313,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,3,reporter_known_fraction_all,context,0.9911926605504587,-0.08585838564234165,away_from_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,4,sex_known_fraction_all,context,0.9510281556469472,0.07178671362611529,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,5,acute_focused_dili_cases,phenotype,643.0,0.06419890348782362,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,6,hepatic_term_entropy,phenotype,2.583383227033645,0.05692283371510058,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,7,hepatic_term_effective_diversity,phenotype,13.241862688203307,0.05260227029598743,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,8,hepatic_distinct_pt,phenotype,35.0,0.04958730614296088,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,9,hepatic_term_case_mentions,phenotype,886.0,0.04321066840829626,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,10,death_fraction_all,context,0.01310977538753559,0.04266174984069421,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,11,acute_focused_dili_fraction,phenotype,0.7997512437810945,0.042506573874562206,toward_state_2
+Fingolimod hydrochloride,Fingolimod hydrochloride,PARENT:KKGQTZUTZRNORY-UHFFFAOYSA-N,2,0.9345743087042679,12,outcome_known_fraction_dili,context,0.8656716417910437,0.042145473471441694,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,1,explicit_dili_cases,phenotype,95.0,0.19759179720309605,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,2,explicit_dili_fraction,phenotype,0.5491329479768786,0.17345629829421427,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,3,sex_known_fraction_all,context,0.7229636447307868,-0.10442688554560711,away_from_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,4,acute_focused_dili_fraction,phenotype,0.8786127167630058,0.06336283301690625,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,5,hepatic_term_entropy,phenotype,2.690536040487884,0.05946701604642897,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,6,acute_focused_dili_cases,phenotype,152.0,0.058174273963796354,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,7,hepatic_term_hhi,phenotype,0.09612290330401818,0.055451091916627504,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,8,ic025,pv,1.0934430164727218,0.0546374411277291,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,9,hepatic_term_effective_diversity,phenotype,14.739574812064035,0.05407134905991533,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,10,hepatic_distinct_pt,phenotype,27.0,0.045515585913058786,toward_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,11,reporter_known_fraction_all,context,0.9868844914864241,-0.04538383144764896,away_from_state_2
+Dolutegravir sodium,Dolutegravir sodium,PARENT:RHWKPHLQXYSBKR-BMIGLBTASA-N,2,0.9196718633544829,12,hepatic_term_case_mentions,phenotype,213.0,0.041363420297741954,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,1,explicit_dili_cases,phenotype,47.0,0.21223355385337728,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,2,explicit_dili_fraction,phenotype,0.17669172932330826,0.09061371868434369,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,3,reporter_known_fraction_all,context,0.993085336258768,-0.0878939924306941,away_from_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,4,acute_focused_dili_fraction,phenotype,0.5902255639097744,-0.08075253892440434,away_from_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,5,sex_known_fraction_all,context,0.9547222499252019,0.07205954868184776,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,6,acute_focused_dili_cases,phenotype,157.0,0.06682437439833246,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,7,hepatic_term_hhi,phenotype,0.09181122448979591,0.05879955955529327,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,8,hepatic_term_entropy,phenotype,2.7763113707918756,0.05750587681049526,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,9,hepatic_term_effective_diversity,phenotype,16.059673379429928,0.05471954107642567,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,10,death_fraction_all,context,0.024101592367275024,0.04925621478093529,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,11,hepatic_distinct_pt,phenotype,32.0,0.047874150392454615,toward_state_2
+Liraglutide,Liraglutide,PARENT:YSDQQAXHVYUZIW-QCIJIYAXSA-N,2,0.916465673533265,12,hcp_fraction_all,context,0.2996575911705063,0.04590636706344764,toward_state_2

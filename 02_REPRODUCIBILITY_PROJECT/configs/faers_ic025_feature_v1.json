@@ -1,0 +1,192 @@
+{
+  "protocol_id": "faers_ic025_feature_v1",
+  "protocol_version": "1.0.0",
+  "status": "result_blind_prespecified_47pt_ic025_feature_release_candidate",
+  "scientific_role": "Construct the single frozen pre-2016 FAERS BCPNN IC025 feature for the exact 479-parent analysis universe, before any revision outcome, SrLC endpoint, structure score, or safe89 access.",
+  "result_blinding": {
+    "outcome_blind": true,
+    "forbidden_inputs": [
+      "DILIrank revision outcomes or later labels",
+      "SrLC detail text, event flags, or event counts",
+      "safe89 identities, labels, risks, or outcomes",
+      "frozen or derived structure-risk values",
+      "any observed outcome-feature association"
+    ],
+    "threshold_search_forbidden": true,
+    "quarter_selection_forbidden": true,
+    "feature_build_authorized_semantics": "True only after successful completion, and only for use as the prespecified FAERS input to the already-frozen primary maturity model; it does not authorize outcome access, model tuning, thresholding, endpoint revision, or any alternate analysis."
+  },
+  "dependencies": {
+    "maturity_protocol_lock": {
+      "path": "work/dilirank_maturity_protocol_freeze/runs/dilirank_maturity_protocol_v1_20260811/protocol_lock.json",
+      "bytes": 31740,
+      "sha256": "af10a9cb4d96710cd867f8f98ef43cc292634b1b86bd06e5e0903d0c5482fc5c",
+      "self_hash_field": "lock_payload_sha256",
+      "required_payload_sha256": "0c0b4f74d861d60a1b89828d365a453d5c542b7326dd0b304856f39d45145c24",
+      "required_status": "PROTOCOL_FROZEN_RESULT_BLIND",
+      "required_protocol_id": "dilirank_maturity_protocol_v1"
+    },
+    "publisher_jats": {
+      "path": "tmp/frontiers_2026_dili_smq47.xml",
+      "bytes": 178612,
+      "sha256": "10e7f5e3ec21491b55fd070f92ec8bf14be78e11a0dd3d29e141e2a49c56319e",
+      "doi": "10.3389/fphar.2026.1842778",
+      "required_license_ref": "https://creativecommons.org/licenses/by/4.0/",
+      "table_wrap_id": "T1",
+      "required_header_cells": [
+        "NO.",
+        "Prefer terms",
+        "NO.",
+        "Prefer terms"
+      ],
+      "expected_body_rows": 24,
+      "expected_cells_per_row": 4,
+      "expected_term_count": 47,
+      "expected_termset_sha256": "591271565924f5ea5454ffb00c6478d7506db5bb52fae754ca0b0d81974c496d"
+    },
+    "formal_normalization": {
+      "canonical_run_root": "work/faers_history_evidence/runs/faers_history_evidence_v1",
+      "output_manifest": "output_manifest.json",
+      "run_complete": "RUN_COMPLETE.json",
+      "sqlite_output_key": "sqlite",
+      "sqlite_filename": "faers_history_normalized.sqlite",
+      "required_status": "RAW_NORMALIZATION_COMPLETE",
+      "required_protocol_id": "faers_history_evidence_protocol_v1",
+      "required_processing_version": "1.1.0",
+      "required_reaction_endpoint_status": "RAW_PT_ONLY_ENDPOINT_BLOCKED",
+      "require_outcome_blind": true,
+      "require_upstream_feature_build_authorized": false
+    },
+    "formal_identity_bridge": {
+      "canonical_run_root": "work/faers_identity_bridge/runs/faers_identity_bridge_v1",
+      "output_manifest": "output_manifest.json",
+      "run_complete": "RUN_COMPLETE.json",
+      "bridge_output_key": "identity_bridge",
+      "bridge_filename": "faers_identity_bridge.parquet",
+      "required_status": "IDENTITY_BRIDGE_COMPLETE_FEATURES_STILL_BLOCKED",
+      "required_bridge_id": "faers_identity_bridge_v1",
+      "require_outcome_blind": true,
+      "require_upstream_feature_build_authorized": false,
+      "expected_rows": 479,
+      "bridge_columns": [
+        "parent_structure_id",
+        "target_parent_id",
+        "analysis_active_moiety_id",
+        "old_label_stratum"
+      ]
+    }
+  },
+  "sqlite_read_contract": {
+    "mode": "read_only_immutable",
+    "allowed_tables_and_columns": {
+      "latest_cases": [
+        "case_id",
+        "report_id",
+        "source_schema",
+        "case_version",
+        "report_number",
+        "fda_dt",
+        "source_quarter",
+        "source_ordinal",
+        "period_end"
+      ],
+      "ps_report_presence": [
+        "source_quarter",
+        "report_id"
+      ],
+      "reactions": [
+        "source_quarter",
+        "report_id",
+        "pt"
+      ],
+      "target_drugs": [
+        "source_quarter",
+        "report_id",
+        "drug_seq",
+        "raw_drugname",
+        "raw_prod_ai",
+        "normalized_identity",
+        "mapping_status",
+        "mapping_method",
+        "target_parent_id",
+        "analysis_active_moiety_id",
+        "identity_semantics",
+        "target_ltkb_ids",
+        "candidate_parent_count",
+        "component_count",
+        "unmapped_component_count",
+        "primary_ic_eligible"
+      ]
+    },
+    "runtime_selected_columns": {
+      "latest_cases": [
+        "case_id",
+        "source_quarter",
+        "report_id"
+      ],
+      "ps_report_presence": [
+        "source_quarter",
+        "report_id"
+      ],
+      "reactions": [
+        "source_quarter",
+        "report_id",
+        "pt"
+      ],
+      "target_drugs": [
+        "source_quarter",
+        "report_id",
+        "target_parent_id",
+        "analysis_active_moiety_id",
+        "candidate_parent_count",
+        "component_count",
+        "unmapped_component_count",
+        "primary_ic_eligible"
+      ]
+    }
+  },
+  "phenotype": {
+    "canonical_name": "source_locked_published_47pt_severe_hepatic_reporting_proxy",
+    "normalization": "Unicode NFKC, delete every Unicode Cf character, collapse Unicode whitespace to one ASCII space, trim, then Unicode casefold",
+    "match": "exact equality only",
+    "case_event": "at least one distinct normalized REAC.PT equals one of the 47 terms extracted in memory",
+    "term_text_persistence_forbidden": true
+  },
+  "background_and_exposure": {
+    "background": "latest-visible case with at least one PS row and at least one nonempty normalized reaction PT; target mapping is not required",
+    "exposure": "per-target binary presence of at least one primary_ic_eligible uniquely mapped monocomponent PS row",
+    "identity_gate": {
+      "candidate_parent_count": 1,
+      "component_count": 1,
+      "unmapped_component_count": 0,
+      "primary_ic_eligible": true
+    },
+    "case_deduplication": true,
+    "bridge_drives_complete_universe": true
+  },
+  "score": {
+    "name": "faers_ic025_2004q1_2015q4_ps_only",
+    "one_value_per": "analysis_active_moiety_id",
+    "prior_constants": {
+      "alpha1": 1.0,
+      "beta1": 1.0,
+      "alpha": 2.0,
+      "beta": 2.0,
+      "gamma11": 1.0
+    },
+    "support_count": "target_total_ps_reports=a+b",
+    "finite_values_required": true,
+    "thresholding": false,
+    "signal_selection": false
+  },
+  "outputs": {
+    "canonical_run_root": "work/faers_ic025_feature/runs/faers_ic025_feature_v1",
+    "feature_table": "faers_ic025_feature.parquet",
+    "contingency_audit": "faers_ic025_contingency_audit.parquet",
+    "output_manifest": "output_manifest.json",
+    "run_complete": "RUN_COMPLETE.json",
+    "required_status": "FAERS_IC025_FEATURE_COMPLETE_RESULT_BLIND",
+    "single_canonical_run": true,
+    "atomic_directory_commit": true
+  }
+}

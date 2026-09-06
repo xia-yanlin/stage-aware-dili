@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-08-26T08:28:26.859144+00:00",
+  "reports": {
+    "target": {
+      "snapshot": "target",
+      "cutoff": "2022Q4",
+      "fixed_cohort_members": 264,
+      "fixed_state_counts": {
+        "0": 98,
+        "1": 118,
+        "2": 48
+      },
+      "case_selection": {
+        "normalized_versions": 19081989,
+        "selected_cases": 16011269,
+        "tied_cases_excluded": 0
+      },
+      "prior_mapping": {
+        "prior_drug_case_rows": 1980673,
+        "prior_mapped_reports": 1980665
+      },
+      "recovered_mapping": {
+        "ps_rows_scanned": 234528,
+        "mapping_status__unmatched": 189457,
+        "mapping_status__unique": 45071,
+        "recovered_drug_case_rows": 44946
+      },
+      "phenotype": {
+        "mapped_reaction_rows": 887713,
+        "mapped_dili_cases": 3423,
+        "mapped_case_pt_rows": 3843
+      },
+      "background": {
+        "all_selected_cases": 16011269,
+        "cases_with_reaction": 7150627,
+        "cases_with_ps": 16009842,
+        "background_N": 7150552,
+        "background_hepatic_events": 109838
+      },
+      "mapped_identities": 264,
+      "identities_with_zero_asof_ps_cases": 0,
+      "drug_case_rows": 2025619,
+      "elapsed_seconds": 381.216945,
+      "outputs": {
+        "panel": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\target_strict_snapshot_quarter_panel.parquet",
+        "analysis": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\target_strict_snapshot_analysis.parquet",
+        "disproportionality": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\target_strict_disproportionality.parquet",
+        "phenotype_composition": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\target_hepatic_phenotype_composition.parquet",
+        "cache": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\cache\\target_asof_2022q4.sqlite"
+      }
+    }
+  }
+}

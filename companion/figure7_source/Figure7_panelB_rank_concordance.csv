@@ -1,0 +1,197 @@
+feature,source_rank,source_mean_abs_shap_state_2,target_rank,target_mean_abs_shap_state_2,block,feature_label,label_top15_target,shared_top10,rank_shift_target_minus_source
+explicit_dili_cases,1,0.1337200723601691,1,0.1455992956573014,phenotype,Explicit DILI cases,True,True,0
+explicit_dili_fraction,2,0.1295202977493392,2,0.1378747795810389,phenotype,Explicit DILI fraction,True,True,0
+sex_known_fraction_all,3,0.0693126724133302,3,0.0844434681818311,context,Sex recorded (all),True,True,0
+reporter_known_fraction_all,9,0.0359419564187046,4,0.0633492273171173,context,Reporter recorded (all),True,True,-5
+acute_focused_dili_fraction,4,0.0582730175513316,5,0.0585877158171066,phenotype,Acute-focused DILI fraction,True,True,1
+hepatic_term_hhi,5,0.0529518518565056,6,0.0439676636731797,phenotype,Hepatic-term HHI,True,True,1
+death_fraction_all,8,0.0365073948363434,7,0.0430537187970997,context,Death outcome fraction (all),True,True,-1
+hepatic_term_effective_diversity,7,0.0473173729649936,8,0.0412137038311453,phenotype,Hepatic-term effective diversity,True,True,1
+acute_focused_dili_cases,15,0.0287377637015135,9,0.039983905903267,phenotype,Acute-focused DILI cases,True,False,-6
+hepatic_term_entropy,6,0.0488248266804282,10,0.0397443068638381,phenotype,Hepatic-term entropy,True,True,4
+ic025,10,0.0341998207971204,11,0.0374049411210432,pv,IC025,True,False,1
+outcome_known_fraction_dili,14,0.0294104647131739,12,0.0364790922701494,context,Outcome recorded (DILI),True,False,-2
+hcp_fraction_all,12,0.0306600024441929,13,0.0345836679465533,context,HCP reporter fraction (all),True,False,1
+quarters_since_first_dili,23,0.0181125606578962,14,0.033382441051504,dynamic,quarters since first dili,True,False,-9
+hepatic_distinct_pt,11,0.0318564521674757,15,0.0332670519461307,phenotype,Distinct hepatic PTs,True,False,4
+log_ror_lower95,13,0.0304241284204917,16,0.0285977339185838,pv,log ROR lower 95%,False,False,3
+context_recent8_death_fraction_all,16,0.0263790836305054,17,0.0274675475493643,context,context recent8 death fraction all,False,False,1
+log_observed_expected_shrunk,19,0.0216261293560092,18,0.0272595254640533,pv,Shrunk log observed/expected,False,False,-1
+hepatic_term_case_mentions,17,0.0251715943602571,19,0.0270700006085304,phenotype,Hepatic-term case mentions,False,False,2
+ic_expected,20,0.0213864594101145,20,0.0250582124738577,pv,ic expected,False,False,0
+active_history_quarters,44,0.009955221954981,21,0.0246401139664343,dynamic,active history quarters,False,False,-23
+recent16_dili_share,43,0.0099689314812218,22,0.0240299524843911,dynamic,recent16 dili share,False,False,-21
+country_known_fraction_all,25,0.0170044949217911,23,0.0237654415910353,context,country known fraction all,False,False,-2
+hepatic_top_term_share,21,0.0206662008624716,24,0.022520292697586,phenotype,hepatic top term share,False,False,3
+quarters_since_first_ps,47,0.0095397832241917,25,0.0219966986059704,dynamic,quarters since first ps,False,False,-22
+death_fraction_dili,18,0.0243904038291552,26,0.0213784746899943,context,Death outcome fraction (DILI),False,False,8
+recent12_dili_share,51,0.0086155358229356,27,0.0196802218334489,dynamic,recent12 dili share,False,False,-24
+log_observed_dili,33,0.0146169681596898,28,0.0191178393206754,core,log observed dili,False,False,-5
+context_recent8_hcp_fraction_all,35,0.014154221006768,29,0.0183051753761864,context,context recent8 hcp fraction all,False,False,-6
+severe_dili_cases,32,0.0146462574566574,30,0.0179039604469847,phenotype,severe dili cases,False,False,-2
+total_dili_cases,29,0.0151484794714175,31,0.017367386894412,phenotype,total dili cases,False,False,2
+raw_dili_log_rate,37,0.0136347921206509,32,0.0173480439758537,core,raw dili log rate,False,False,-5
+recent4_rate_change,38,0.013497297741794,33,0.0169964265179748,dynamic,recent4 rate change,False,False,-5
+log_ror_haldane,27,0.0153804201355033,34,0.0162834761353875,pv,log ror haldane,False,False,7
+recent8_pt_breadth_mean,30,0.0148701453454461,35,0.0155633867134769,phenotype,recent8 pt breadth mean,False,False,5
+recent12_pt_breadth_mean,42,0.0100103617251889,36,0.0150986032424961,phenotype,Recent 12Q hepatic PT breadth,False,False,-6
+recent12_rate_slope,39,0.0131253551182319,37,0.0147538960231571,dynamic,recent12 rate slope,False,False,-2
+recent8_total_burst,77,0.0058359502507165,38,0.0145909495834989,dynamic,recent8 total burst,False,False,-39
+recent16_total_burst,60,0.0075946738153294,39,0.0144680095446336,dynamic,recent16 total burst,False,False,-21
+consumer_fraction_all,24,0.0175645057073121,40,0.0144108536145999,context,consumer fraction all,False,False,16
+context_recent16_death_fraction_all,26,0.0157045259986776,41,0.014298772462141,context,context recent16 death fraction all,False,False,15
+mean_completeness_dili,41,0.0101553246059368,42,0.0142134655270679,context,mean completeness dili,False,False,1
+recent16_pt_breadth_mean,22,0.0182848217704144,43,0.0141941234115842,phenotype,recent16 pt breadth mean,False,False,21
+pediatric_fraction_all,82,0.0056330649540827,44,0.0140937330302405,context,pediatric fraction all,False,False,-38
+log_prr_haldane,31,0.0147818675662089,45,0.0132868514216519,pv,log prr haldane,False,False,14
+recent12_total_burst,78,0.0057553038535375,46,0.0127572587080853,dynamic,recent12 total burst,False,False,-32
+previous4_log_rate,40,0.0126744549666423,47,0.0126429075022191,dynamic,previous4 log rate,False,False,7
+hospital_fraction_all,64,0.0072789009565089,48,0.0124374781830293,context,hospital fraction all,False,False,-16
+recent16_volume_growth,68,0.0067515883169453,49,0.0123368940155473,dynamic,recent16 volume growth,False,False,-19
+dili_active_fraction_history,28,0.0152544581518936,50,0.011273255079488,dynamic,dili active fraction history,False,False,22
+country_known_fraction_dili,63,0.0074565318032919,51,0.0107801725402073,context,country known fraction dili,False,False,-12
+context_recent8_completeness_all,56,0.0082224583890886,52,0.0104086325720837,context,context recent8 completeness all,False,False,-4
+mean_age_known_dili,45,0.0098664206612371,53,0.0103419579135216,context,mean age known dili,False,False,8
+recent12_total_zshift,107,0.0042655318809234,54,0.0101576951416967,dynamic,recent12 total zshift,False,False,-53
+age_known_fraction_all,34,0.0145820495975047,55,0.0101188327158211,context,age known fraction all,False,False,21
+recent16_pt_diversity_mean,53,0.0085875883850562,56,0.0098962825913007,phenotype,recent16 pt diversity mean,False,False,3
+max_quarter_total_share,52,0.0085954919795864,57,0.0094986852826381,dynamic,max quarter total share,False,False,5
+recent16_log_rate,81,0.0056711926701534,58,0.0094393780278418,dynamic,recent16 log rate,False,False,-23
+recent4_total_burst,101,0.0045176092563877,59,0.0092917701452557,dynamic,recent4 total burst,False,False,-42
+ps_active_fraction_history,83,0.0056163615069067,60,0.0088457712420798,dynamic,ps active fraction history,False,False,-23
+us_fraction_all,138,0.0030916636054184,61,0.0087871079879966,context,us fraction all,False,False,-77
+recent12_dili_growth,90,0.005312794402137,62,0.0085164310652101,dynamic,recent12 dili growth,False,False,-28
+previous16_log_rate,57,0.00806464877447,63,0.0084315883895452,dynamic,previous16 log rate,False,False,6
+recent8_log_rate,55,0.008231648862355,64,0.008371901123117,dynamic,recent8 log rate,False,False,9
+context_recent16_hcp_fraction_dili,71,0.0063608178801923,65,0.008318370737542,context,context recent16 hcp fraction dili,False,False,-6
+context_recent16_log_dili,66,0.0069356069656114,66,0.0078093883481552,context,context recent16 log dili,False,False,0
+recent16_version_log_dili,72,0.006197336768132,67,0.0077903469357761,dynamic,recent16 version log dili,False,False,-5
+context_recent16_death_fraction_dili,48,0.0090916892156028,68,0.0076721245592099,context,context recent16 death fraction dili,False,False,20
+cv_quarterly_total_active,74,0.0059959268277338,69,0.007527381787041,dynamic,Quarterly report-volume CV,False,False,-5
+elderly_fraction_all,46,0.00977693956687,70,0.0074782899554981,context,elderly fraction all,False,False,24
+recent8_rate_slope,62,0.0075756829834181,71,0.007233352913572,dynamic,recent8 rate slope,False,False,9
+recent12_log_rate,61,0.0075848341427828,72,0.007224605876362,dynamic,recent12 log rate,False,False,11
+recent16_dili_growth,120,0.0035841683858148,73,0.0072190803585194,dynamic,recent16 dili growth,False,False,-47
+recent16_rate_change,59,0.0078973805789726,74,0.0072024528120906,dynamic,recent16 rate change,False,False,15
+life_threat_fraction_all,36,0.0138102310913664,75,0.0071576704661734,context,life threat fraction all,False,False,39
+recent12_volume_growth,134,0.0031486066699284,76,0.006915015337688,dynamic,recent12 volume growth,False,False,-58
+hcp_fraction_dili,58,0.0079458762817829,77,0.0068511085754679,context,hcp fraction dili,False,False,19
+serious_fraction_all,54,0.0082330527784917,78,0.0067058716216389,context,serious fraction all,False,False,24
+context_recent16_us_fraction_all,109,0.0041743751938927,79,0.0067013636693652,context,context recent16 us fraction all,False,False,-30
+context_recent8_hospital_fraction_all,65,0.0071941044430623,80,0.0065926613593583,context,context recent8 hospital fraction all,False,False,15
+us_fraction_dili,114,0.0038997428023965,81,0.0065452115367417,context,us fraction dili,False,False,-33
+recent16_volume_share,95,0.0051024959614126,82,0.0065047361334746,dynamic,recent16 volume share,False,False,-13
+recent16_total_zshift,117,0.0038526267744295,83,0.0064577400565221,dynamic,recent16 total zshift,False,False,-34
+consumer_fraction_dili,50,0.0088553674215999,84,0.0064439705679022,context,consumer fraction dili,False,False,34
+recent8_rate_change,67,0.0068675481934139,85,0.0063617042248341,dynamic,recent8 rate change,False,False,18
+log_total_cases,145,0.0029368102904765,86,0.0062686523193816,core,log total cases,False,False,-59
+context_recent16_hospital_fraction_all,75,0.0059843648094829,87,0.0060767789386382,context,context recent16 hospital fraction all,False,False,12
+recent12_version_log_dili,98,0.0048848019593968,88,0.0060723296350832,dynamic,recent12 version log dili,False,False,-10
+previous12_log_rate,91,0.0052760858310776,89,0.0060655522041853,dynamic,previous12 log rate,False,False,-2
+serious_fraction_dili,73,0.0061937278564102,90,0.0060601427471721,context,serious fraction dili,False,False,17
+female_fraction_known_dili,85,0.0055789086391847,91,0.0059208200819736,context,female fraction known dili,False,False,6
+max_quarter_dili_share,69,0.006737769970283,92,0.0056722820112071,dynamic,max quarter dili share,False,False,23
+context_recent8_life_threat_fraction_all,49,0.0090647149150579,93,0.005565925219668,context,context recent8 life threat fraction all,False,False,44
+context_recent16_hcp_fraction_all,89,0.0055024420634572,94,0.0051271699504085,context,context recent16 hcp fraction all,False,False,5
+recent12_volume_share,122,0.0035157921764519,95,0.0050207784530962,dynamic,recent12 volume share,False,False,-27
+context_recent8_consumer_fraction_all,84,0.0055959254691921,96,0.0049751684423155,context,context recent8 consumer fraction all,False,False,12
+recent12_total_slope,106,0.0044067227950393,97,0.0048762640122319,dynamic,recent12 total slope,False,False,-9
+recent8_dili_active_fraction,94,0.0051550330853526,98,0.0048438037211308,dynamic,recent8 dili active fraction,False,False,4
+life_threat_fraction_dili,97,0.0048896221520231,99,0.0048418707557106,context,life threat fraction dili,False,False,2
+female_fraction_known_all,113,0.00394120408236,100,0.0048289709982828,context,female fraction known all,False,False,-13
+age_known_fraction_dili,105,0.0044332092337825,101,0.0046476977840575,context,age known fraction dili,False,False,-4
+recent8_total_slope,92,0.0051989975442532,102,0.0045718824817618,dynamic,recent8 total slope,False,False,10
+context_recent8_log_dili,119,0.0037795878335941,103,0.0045685512245067,context,context recent8 log dili,False,False,-16
+recent8_version_log_dili,99,0.0048025064497346,104,0.0045442703466137,dynamic,recent8 version log dili,False,False,5
+severe_dili_fraction,88,0.0055247845550341,105,0.0044867631626806,phenotype,severe dili fraction,False,False,17
+recent16_log_dili,80,0.005719116168097,106,0.0044033544851818,dynamic,recent16 log dili,False,False,26
+recent4_volume_share,144,0.0029705162970223,107,0.0043159193495685,dynamic,recent4 volume share,False,False,-37
+recent12_dili_active_fraction,111,0.0040399787018373,108,0.0043095673281864,dynamic,recent12 dili active fraction,False,False,-3
+context_recent16_serious_fraction_all,86,0.0055594746570403,109,0.0042285260490656,context,context recent16 serious fraction all,False,False,23
+recent4_total_slope,103,0.0044839854914158,110,0.0041958644064118,dynamic,recent4 total slope,False,False,7
+context_recent8_hcp_fraction_dili,140,0.0030686711483058,111,0.0040222124410879,context,context recent8 hcp fraction dili,False,False,-29
+recent8_pt_diversity_mean,129,0.003197900037622,112,0.0039151514847372,phenotype,recent8 pt diversity mean,False,False,-17
+mean_quarterly_total_active,126,0.0032742692268657,113,0.0038502996617043,dynamic,mean quarterly total active,False,False,-13
+sex_known_fraction_dili,130,0.0031957996764945,114,0.0038326192287145,context,sex known fraction dili,False,False,-16
+context_recent8_us_fraction_dili,136,0.0031215609001855,115,0.0037639919355434,context,context recent8 us fraction dili,False,False,-21
+elderly_fraction_dili,87,0.0055402385834321,116,0.003683637109568,context,elderly fraction dili,False,False,29
+mean_age_known_all,125,0.0033696883866817,117,0.0036787915399245,context,mean age known all,False,False,-8
+recent12_log_dili,100,0.0047757205024803,118,0.0036669242804943,dynamic,recent12 log dili,False,False,18
+context_recent16_completeness_dili,124,0.0034057677075341,119,0.003665088489004,context,context recent16 completeness dili,False,False,-5
+recent4_log_rate,123,0.003494175742153,120,0.0036593841380371,dynamic,recent4 log rate,False,False,-3
+context_recent16_hospital_fraction_dili,139,0.0030691118214237,121,0.0036526068538838,context,context recent16 hospital fraction dili,False,False,-18
+context_recent16_serious_fraction_dili,165,0.0024057823105961,122,0.0035518647592093,context,context recent16 serious fraction dili,False,False,-43
+context_recent16_life_threat_fraction_dili,70,0.0065569778496239,123,0.0034867824756718,context,context recent16 life threat fraction dili,False,False,53
+recent12_pt_diversity_mean,96,0.0050107278155595,124,0.0034386609765298,phenotype,recent12 pt diversity mean,False,False,28
+recent8_volume_growth,159,0.0025065390423932,125,0.0033778466513716,dynamic,recent8 volume growth,False,False,-34
+selected_version_dili_fraction,167,0.0023796409059583,126,0.003242851319849,dynamic,selected version dili fraction,False,False,-41
+context_recent8_completeness_dili,150,0.0027495689205643,127,0.0031854331931556,context,context recent8 completeness dili,False,False,-23
+recent4_volume_growth,132,0.0031652069868348,128,0.0031461682836158,dynamic,recent4 volume growth,False,False,-4
+context_recent8_log_cases,168,0.0022791290542873,129,0.0031419990936666,context,context recent8 log cases,False,False,-39
+context_recent16_life_threat_fraction_all,108,0.0042125166292966,130,0.0031413785056581,context,context recent16 life threat fraction all,False,False,22
+recent4_pt_diversity_mean,156,0.0025411171696088,131,0.003131251968274,phenotype,recent4 pt diversity mean,False,False,-25
+recent12_dili_zshift,116,0.0038573613138305,132,0.0030998796887167,dynamic,recent12 dili zshift,False,False,16
+recent16_rate_slope,102,0.0044958468040953,133,0.0030621290825486,dynamic,recent16 rate slope,False,False,31
+context_recent16_completeness_all,154,0.0025961757344314,134,0.0030197874276815,context,context recent16 completeness all,False,False,-20
+recent4_version_log_total,163,0.0024285461986646,135,0.0030149977866738,dynamic,recent4 version log total,False,False,-28
+hospital_fraction_dili,115,0.0038805950914855,136,0.0029753443517849,context,hospital fraction dili,False,False,21
+context_recent8_serious_fraction_all,93,0.0051911271950638,137,0.0029646830829672,context,context recent8 serious fraction all,False,False,44
+context_recent8_us_fraction_all,133,0.0031528097890265,138,0.0028241720426503,context,context recent8 us fraction all,False,False,5
+recent8_volume_share,181,0.0017991046159751,139,0.002812859192348,dynamic,recent8 volume share,False,False,-42
+recent4_version_log_dili,188,0.0014829959287528,140,0.0027826938115139,dynamic,recent4 version log dili,False,False,-48
+context_recent8_hospital_fraction_dili,76,0.0058832118990417,141,0.0027276148588041,context,context recent8 hospital fraction dili,False,False,65
+previous8_log_rate,121,0.0035198855922268,142,0.002699792627964,dynamic,previous8 log rate,False,False,21
+recent4_pt_breadth_mean,110,0.0041568542303619,143,0.0026973975395476,phenotype,recent4 pt breadth mean,False,False,33
+context_recent8_consumer_fraction_dili,174,0.0020272718339673,144,0.0026270382212676,context,context recent8 consumer fraction dili,False,False,-30
+recent12_log_total,160,0.002454021853058,145,0.0025532695507048,dynamic,recent12 log total,False,False,-15
+recent8_version_log_total,151,0.0027258725697824,146,0.0025287904426316,dynamic,recent8 version log total,False,False,-5
+outcome_known_fraction_all,112,0.0039783155675451,147,0.0025062167694666,context,outcome known fraction all,False,False,35
+recent8_log_dili,185,0.0016638935738161,148,0.0025057282692555,dynamic,recent8 log dili,False,False,-37
+context_recent8_serious_fraction_dili,143,0.0029929397139436,149,0.0025025346891922,context,context recent8 serious fraction dili,False,False,6
+context_recent8_life_threat_fraction_dili,149,0.0027721288862929,150,0.002497840335839,context,context recent8 life threat fraction dili,False,False,1
+recent16_dili_active_fraction,79,0.0057524838015635,151,0.0024936290553359,dynamic,recent16 dili active fraction,False,False,72
+recent8_dili_growth,184,0.0017213326875091,152,0.0023826148270552,dynamic,recent8 dili growth,False,False,-32
+recent8_log_total,155,0.0025866352670057,153,0.0023633974164055,dynamic,recent8 log total,False,False,-2
+version_total_ps_cases,148,0.0027750986190481,154,0.0023621758008889,dynamic,version total ps cases,False,False,6
+mean_completeness_all,166,0.0024020341869988,155,0.0022577301944728,context,mean completeness all,False,False,-11
+recent4_log_total,169,0.0022743382888633,156,0.0022407860227245,dynamic,recent4 log total,False,False,-13
+recent16_version_log_total,161,0.0024530754685321,157,0.0022402524755644,dynamic,recent16 version log total,False,False,-4
+pediatric_fraction_dili,157,0.0025343461246119,158,0.0022306707424286,context,pediatric fraction dili,False,False,1
+recent16_total_slope,141,0.0030200131825379,159,0.0022275771551572,dynamic,recent16 total slope,False,False,18
+context_recent8_death_fraction_dili,186,0.0016048290492745,160,0.0022008484778056,context,context recent8 death fraction dili,False,False,-26
+recent12_dili_burst,118,0.0037834088149778,161,0.0020287535453163,dynamic,recent12 dili burst,False,False,43
+context_recent16_us_fraction_dili,178,0.0018708444540316,162,0.001970190712718,context,context recent16 us fraction dili,False,False,-16
+recent16_log_total,127,0.0032317135582224,163,0.001913458797298,dynamic,recent16 log total,False,False,36
+recent8_dili_share,158,0.0025244716033036,164,0.0019119557588457,dynamic,recent8 dili share,False,False,6
+context_recent16_log_cases,162,0.0024298783473815,165,0.0018663547208674,context,context recent16 log cases,False,False,3
+reporter_known_fraction_dili,137,0.0031113175541761,166,0.0018236278638845,context,reporter known fraction dili,False,False,29
+recent12_active_fraction,176,0.0019191635064852,167,0.0018159089946618,dynamic,recent12 active fraction,False,False,-9
+recent16_dili_zshift,142,0.0030103894015249,168,0.0017904352314395,dynamic,recent16 dili zshift,False,False,26
+recent4_rate_slope,135,0.0031460809960142,169,0.0017727818148837,dynamic,recent4 rate slope,False,False,34
+recent4_log_dili,128,0.0032230923754511,170,0.0017230941773473,dynamic,recent4 log dili,False,False,42
+recent4_dili_burst,195,0.0010093811268887,171,0.0016970175747918,dynamic,recent4 dili burst,False,False,-24
+recent12_rate_change,146,0.0028327427612593,172,0.0016706001249396,dynamic,recent12 rate change,False,False,26
+context_recent16_consumer_fraction_dili,153,0.0026480742329326,173,0.0016486662001536,context,context recent16 consumer fraction dili,False,False,20
+recent4_total_zshift,182,0.0017750409900582,174,0.001588019602867,dynamic,recent4 total zshift,False,False,-8
+quarterly_hepatic_pt_diversity,170,0.0022454455370878,175,0.0015802131340775,phenotype,quarterly hepatic pt diversity,False,False,5
+context_recent16_consumer_fraction_all,147,0.0028011472115315,176,0.0015643732755443,context,context recent16 consumer fraction all,False,False,29
+recent8_dili_slope,172,0.0021805079314365,177,0.0015639359929668,dynamic,recent8 dili slope,False,False,5
+recent4_dili_zshift,152,0.0027176435364785,178,0.0015587364938727,dynamic,recent4 dili zshift,False,False,26
+recent4_dili_growth,180,0.0018240776390415,179,0.0015290671976354,dynamic,recent4 dili growth,False,False,-1
+quarters_since_last_dili,189,0.001471615416579,180,0.0014774806329253,dynamic,quarters since last dili,False,False,-9
+recent4_dili_share,175,0.0019527565446256,181,0.0014473370329927,dynamic,recent4 dili share,False,False,6
+recent8_dili_burst,131,0.003172532178018,182,0.0013743153488587,dynamic,recent8 dili burst,False,False,51
+mean_hepatic_pt_breadth,173,0.0020439181863538,183,0.001368351166261,phenotype,mean hepatic pt breadth,False,False,10
+recent12_version_log_total,164,0.0024177972729281,184,0.00136450912024,dynamic,recent12 version log total,False,False,20
+recent12_dili_slope,183,0.0017267270269738,185,0.001208411620392,dynamic,recent12 dili slope,False,False,2
+recent8_total_zshift,177,0.0018773285400519,186,0.0011946815999553,dynamic,recent8 total zshift,False,False,9
+recent8_dili_zshift,171,0.0022152426252007,187,0.0011268075116886,dynamic,recent8 dili zshift,False,False,16
+version_dili_ps_cases,192,0.0011621759578131,188,0.0011140350439332,dynamic,version dili ps cases,False,False,-4
+recent4_dili_slope,190,0.0012547491540147,189,0.0011108785930438,dynamic,recent4 dili slope,False,False,-1
+recent4_dili_active_fraction,104,0.0044617387771273,190,0.0010554428980509,dynamic,recent4 dili active fraction,False,False,86
+recent8_active_fraction,191,0.0012096770053513,191,0.0009672385208883,dynamic,recent8 active fraction,False,False,0
+recent16_dili_burst,179,0.0018705680993172,192,0.0009599817926904,dynamic,recent16 dili burst,False,False,13
+recent16_active_fraction,187,0.001560186790769,193,0.0009364459734982,dynamic,recent16 active fraction,False,False,6
+recent16_dili_slope,193,0.0011614637509746,194,0.0008284178276736,dynamic,recent16 dili slope,False,False,1
+recent4_active_fraction,194,0.0010533805431379,195,0.0004791274629848,dynamic,recent4 active fraction,False,False,1
+selected_version_total_fraction,196,0.0,196,0.0,dynamic,selected version total fraction,False,False,0

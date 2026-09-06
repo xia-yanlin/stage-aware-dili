@@ -1,0 +1,2 @@
+# Additional dependency for refitting the post hoc experiment, after requirements.lock
+catboost==1.2.10

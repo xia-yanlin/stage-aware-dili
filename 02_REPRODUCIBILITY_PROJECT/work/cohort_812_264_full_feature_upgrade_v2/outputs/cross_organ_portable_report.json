@@ -1,0 +1,220 @@
+{
+  "analysis_id": "portable_count_rate_visibility_cross_organ_v2",
+  "created_utc": "2026-08-26T09:36:54.719150+00:00",
+  "portable_features": [
+    "log_event_count",
+    "log_total_cases",
+    "log_event_rate"
+  ],
+  "validation": "five repeats of five-fold stratified out-of-fold prediction",
+  "organs": {
+    "liver": {
+      "n": 812,
+      "classes": 3,
+      "state_counts": {
+        "0": 209,
+        "1": 175,
+        "2": 428
+      },
+      "metrics": {
+        "rate_logistic": {
+          "ranked_probability_score": 0.19997412148866697,
+          "ordinal_log_loss": 0.9587832859061503,
+          "multiclass_brier": 0.5693394231097917,
+          "expected_state_spearman": 0.3236941906246283,
+          "any_auc": 0.7049362438207685,
+          "any_ap": 0.8657018469216202,
+          "any_brier": 0.172092662593245,
+          "any_ece": 0.02509744209560847,
+          "definite_conditional_auc": 0.5875967957276369,
+          "definite_conditional_ap": 0.7671940941942827,
+          "definite_conditional_brier": 0.20125681867199635,
+          "definite_conditional_ece": 0.014388676612020302
+        },
+        "full_logistic": {
+          "ranked_probability_score": 0.16683054413361914,
+          "ordinal_log_loss": 0.8510827521326545,
+          "multiclass_brier": 0.49558771221252607,
+          "expected_state_spearman": 0.5422103048799791,
+          "any_auc": 0.7933855443674769,
+          "any_ap": 0.9141241100046469,
+          "any_brier": 0.1519169587196175,
+          "any_ece": 0.022469909054882418,
+          "definite_conditional_auc": 0.7488651535380506,
+          "definite_conditional_ap": 0.8751586926683774,
+          "definite_conditional_brier": 0.17642588135590465,
+          "definite_conditional_ece": 0.048350617470356586
+        },
+        "portable_catboost": {
+          "ranked_probability_score": 0.16850112949424892,
+          "ordinal_log_loss": 0.8597832797806997,
+          "multiclass_brier": 0.499757960930185,
+          "expected_state_spearman": 0.5328985554572663,
+          "any_auc": 0.7831417077292961,
+          "any_ap": 0.900877403361881,
+          "any_brier": 0.15429983867140856,
+          "any_ece": 0.017940110767721576,
+          "definite_conditional_auc": 0.7315754339118824,
+          "definite_conditional_ap": 0.8611820236275506,
+          "definite_conditional_brier": 0.17675577084978294,
+          "definite_conditional_ece": 0.038629723547447904
+        }
+      },
+      "catboost_vs_full_logistic": {
+        "logistic_minus_catboost_rps": {
+          "mean": -0.0016488394310916657,
+          "ci95": [
+            -0.004304009139471354,
+            0.0010433204206154198
+          ],
+          "probability_positive": 0.123
+        },
+        "catboost_minus_logistic_any_auc": {
+          "mean": -0.010214537361041684,
+          "ci95": [
+            -0.01781503169955647,
+            -0.002848397565601053
+          ],
+          "probability_positive": 0.0045
+        },
+        "catboost_minus_logistic_definite_auc": {
+          "mean": -0.01731116154873164,
+          "ci95": [
+            -0.03269793057409875,
+            -0.0027987316421894306
+          ],
+          "probability_positive": 0.0105
+        }
+      }
+    },
+    "cardiac": {
+      "n": 723,
+      "classes": 3,
+      "state_counts": {
+        "0": 151,
+        "1": 58,
+        "2": 514
+      },
+      "metrics": {
+        "rate_logistic": {
+          "ranked_probability_score": 0.17176954682532283,
+          "ordinal_log_loss": 0.7311970630478383,
+          "multiclass_brier": 0.41725566568093525,
+          "expected_state_spearman": 0.2759154951942368,
+          "any_auc": 0.688371231417589,
+          "any_ap": 0.887322908428809,
+          "any_brier": 0.1525975248834558,
+          "any_ece": 0.020732768018949452,
+          "definite_conditional_auc": 0.5949617603649537,
+          "definite_conditional_ap": 0.9301936598022367,
+          "definite_conditional_brier": 0.09060222017983237,
+          "definite_conditional_ece": 0.008539862443492537
+        },
+        "full_logistic": {
+          "ranked_probability_score": 0.1694496451494003,
+          "ordinal_log_loss": 0.7228204937637708,
+          "multiclass_brier": 0.4126137573213162,
+          "expected_state_spearman": 0.3068089446914218,
+          "any_auc": 0.7107164358819988,
+          "any_ap": 0.9000809379675733,
+          "any_brier": 0.15008869465846547,
+          "any_ece": 0.031994253255433806,
+          "definite_conditional_auc": 0.5936535623238964,
+          "definite_conditional_ap": 0.9327092228792422,
+          "definite_conditional_brier": 0.09076431119810445,
+          "definite_conditional_ece": 0.010703504128978567
+        },
+        "portable_catboost": {
+          "ranked_probability_score": 0.17210644078271073,
+          "ordinal_log_loss": 0.7326473132536359,
+          "multiclass_brier": 0.41829224304731305,
+          "expected_state_spearman": 0.27658356766143133,
+          "any_auc": 0.6870629370629371,
+          "any_ap": 0.8872042941953087,
+          "any_brier": 0.1531962894709189,
+          "any_ece": 0.02885311278223222,
+          "definite_conditional_auc": 0.577049510264323,
+          "definite_conditional_ap": 0.9203854932441409,
+          "definite_conditional_brier": 0.09116282001692642,
+          "definite_conditional_ece": 0.01577205089041565
+        }
+      },
+      "catboost_vs_full_logistic": {
+        "logistic_minus_catboost_rps": {
+          "mean": -0.002638330189294343,
+          "ci95": [
+            -0.005876135719672284,
+            0.00042804192859293675
+          ],
+          "probability_positive": 0.047
+        },
+        "catboost_minus_logistic_any_auc": {
+          "mean": -0.023632461908951977,
+          "ci95": [
+            -0.03907632102996346,
+            -0.009019126568795444
+          ],
+          "probability_positive": 0.0015
+        },
+        "catboost_minus_logistic_definite_auc": {
+          "mean": -0.016856483966188114,
+          "ci95": [
+            -0.059246276667113865,
+            0.029053736750301866
+          ],
+          "probability_positive": 0.218
+        }
+      }
+    },
+    "renal": {
+      "n": 267,
+      "classes": 2,
+      "state_counts": {
+        "0": 112,
+        "1": 155
+      },
+      "metrics": {
+        "rate_logistic": {
+          "log_loss": 0.6622932099109595,
+          "brier_score": 0.23448841923488833,
+          "roc_auc": 0.6221774193548387,
+          "average_precision": 0.6488972263201711
+        },
+        "full_logistic": {
+          "log_loss": 0.6156475424186668,
+          "brier_score": 0.21234075537016187,
+          "roc_auc": 0.7133640552995391,
+          "average_precision": 0.7506111200978742
+        },
+        "portable_catboost": {
+          "log_loss": 0.6303543009344907,
+          "brier_score": 0.21600354256474213,
+          "roc_auc": 0.7054147465437789,
+          "average_precision": 0.7359036347426287
+        }
+      },
+      "catboost_vs_full_logistic": {
+        "logistic_minus_catboost_brier": {
+          "mean": -0.0035588702188696776,
+          "ci95": [
+            -0.021516202421320286,
+            0.013644288801658428
+          ],
+          "probability_positive": 0.354
+        },
+        "catboost_minus_logistic_auc": {
+          "mean": -0.007575172811059904,
+          "ci95": [
+            -0.05318260368663568,
+            0.0402764976958525
+          ],
+          "probability_positive": 0.3775
+        }
+      }
+    }
+  },
+  "portable_conclusion_rule": "The general value of adding event count and total reporting visibility is portable if full logistic improves on rate-only in all organs. Algorithm superiority is portable only if CatBoost improves proper scores over full logistic in all organs.",
+  "portable_feature_principle_supported_all_organs": true,
+  "catboost_superiority_supported_all_organs": false,
+  "boundary": "Cross-organ analyses use organ-specific event definitions and endpoints. They test transport of a feature principle and model family, not a universal biological risk scale."
+}

@@ -1,0 +1,97 @@
+{
+  "finished_utc": "2026-09-05T14:50:27.214894+00:00",
+  "cohort_n": 430,
+  "upgrades": 46,
+  "metrics": {
+    "count_logistic": {
+      "auroc": 0.7414515398550725,
+      "auprc": 0.325320291868269,
+      "brier": 0.08463933934282354,
+      "log_loss": 0.29849947460882376,
+      "hits_at_10": 6,
+      "hits_at_20": 11,
+      "hits_at_40": 16
+    },
+    "full_content_catboost": {
+      "auroc": 0.7125792572463768,
+      "auprc": 0.31955816466653897,
+      "brier": 0.08465185054867316,
+      "log_loss": 0.30518891264035297,
+      "hits_at_10": 5,
+      "hits_at_20": 10,
+      "hits_at_40": 17
+    },
+    "full_content_logistic": {
+      "auroc": 0.6121490036231885,
+      "auprc": 0.25851953700027486,
+      "brier": 0.10074949740196881,
+      "log_loss": 0.45649837107298835,
+      "hits_at_10": 6,
+      "hits_at_20": 7,
+      "hits_at_40": 13
+    }
+  },
+  "paired_differences": {
+    "full_content_catboost": {
+      "auprc": {
+        "difference": -0.005762127201730027,
+        "ci95": [
+          -0.059817484040277064,
+          0.051834134609018104
+        ]
+      },
+      "auroc": {
+        "difference": -0.028872282608695676,
+        "ci95": [
+          -0.07054319519927535,
+          0.013203408061594058
+        ]
+      },
+      "hits_at_40": {
+        "difference": 1,
+        "ci95": [
+          -3.0,
+          4.0
+        ]
+      }
+    },
+    "full_content_logistic": {
+      "auprc": {
+        "difference": -0.06680075486799414,
+        "ci95": [
+          -0.17977363093051232,
+          0.02464845434766154
+        ]
+      },
+      "auroc": {
+        "difference": -0.12930253623188404,
+        "ci95": [
+          -0.21237262228260884,
+          -0.04969995471014502
+        ]
+      },
+      "hits_at_40": {
+        "difference": -3,
+        "ci95": [
+          -9.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "baseline_reproduction": {
+    "max_count_baseline_difference_from_original": 0.0,
+    "original_baseline_metrics": {
+      "auroc": 0.7414515398550725,
+      "auprc": 0.325320291868269,
+      "brier": 0.08463933934282354,
+      "log_loss": 0.29849947460882376,
+      "hits_at_10": 6,
+      "hits_at_20": 11,
+      "hits_at_40": 16
+    }
+  },
+  "warning_count": 0,
+  "clear_primary_increment": false,
+  "interpretation_boundary": "Post hoc repeated OOF prediction of later knowledge upgrades; not prospective or independent regulatory validation."
+}

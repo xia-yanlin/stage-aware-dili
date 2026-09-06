@@ -1,0 +1,180 @@
+{
+  "schema_version": "cross_national_dili_measurement_validity_v2",
+  "status": "research_in_progress_loop1_design_frozen_before_v2_results",
+  "freeze_date": "2026-08-25",
+  "governing_contract": "docs/project_notes/2026-08-24_跨国DILI监管优先级_唯一主问题与执行契约.md",
+  "numerical_recovery_contract": "configs/cross_national_dili_measurement_recovery_v2.json",
+  "historical_exposure_disclosure": {
+    "seen_under_invalid_v1_methods": [
+      "2023Q1-2025Q4 aggregate broad-hepatic results",
+      "v2_new_drugs 296-row aggregate results",
+      "Australia DAEN aggregate results",
+      "v1 retained and unstable drug lists"
+    ],
+    "allowed_role": "operationally locked reanalysis or required audit; not pristine blind validation",
+    "genuinely_new_confirmation_required": "2026+ reports or outcome-blind case/clinical adjudication"
+  },
+  "development_population": {
+    "cohort": "current_478",
+    "scope": "DILIrank-v1 old No/Ambiguous difficult-review drugs; not a representative all-drug population",
+    "loop1_primary_population": "bilateral_measurable_parent_drugs",
+    "bilateral_measurable_definition": "the same mapped parent drug has n_suspect > 0 in at least one US quarter and at least one Canada quarter during 2016Q1-2022Q4",
+    "unilateral_and_system_zero_denominator_drugs": "missingness-mechanism audit and sensitivity only; excluded from primary tau and pi_sparse",
+    "zero_primary_events_allowed": true,
+    "periods": {
+      "exploration": ["2016Q1", "2019Q4"],
+      "method_correction": ["2020Q1", "2022Q4"]
+    }
+  },
+  "validation_dimensions": {
+    "historically_exposed_time_reanalysis": ["2023Q1", "2025Q4"],
+    "historically_exposed_drug_disjoint_candidate_rows": 296,
+    "drug_identity_gate_required": true,
+    "australia_role": "case coverage, ranking and term boundary only"
+  },
+  "data_gates": {
+    "faers_as_of_cutoffs": ["2019Q4", "2022Q4", "2025Q4"],
+    "case_period_assignment": "caseid-level first received quarter; anchor to the earliest source package in which the case is visible, then within that package prefer valid init_fda_dt, earliest valid fda_dt, and source-quarter fallback",
+    "first_received_anchor": "earliest_source_package_visible_demo",
+    "future_version_may_move_case": false,
+    "us_country_primary": "occr_country when present else reporter_country; exclude if either is CA",
+    "us_country_sensitivities": ["occr_country=US", "reporter_country=US"],
+    "us_suspect_primary": ["PS", "SS"],
+    "us_suspect_sensitivity": ["PS"],
+    "canada_extract_limitation": "2026-04 current-state extract cannot reconstruct historical versions",
+    "canada_development_snapshots": {
+      "D0_asof_compatible": "initial received in 2016-2019 and latest received <= 2019-12-31",
+      "D1_asof_compatible": "initial received in 2020-2022 and latest received <= 2022-12-31",
+      "sensitivity": "current_extract_by_initial_date",
+      "strict_historical_asof_claim_allowed": false
+    },
+    "canada_report_type_primary": ["Spontaneous"],
+    "canada_report_type_sensitivities": ["Study", "Published", "All"],
+    "canada_duplicate_primary": "collapse Duplicate connected components using cutoff-eligible Spontaneous members only",
+    "canada_duplicate_sensitivity": "leave Duplicate members uncollapsed",
+    "canada_linked_rule": "never collapse Linked edges; preserve linked family/edge metadata",
+    "target_present_any_role_excluded_from_other_drug_background": true,
+    "zero_suspect_denominator_state": "unmeasurable",
+    "zero_denominator_smoothing_prohibited": true,
+    "required_case_layers": [
+      "report_master",
+      "drug_report_long",
+      "reaction_long",
+      "indication_long",
+      "coexposure_regimen"
+    ],
+    "required_qa": [
+      "zero cross-window case migration",
+      "one eligible version per case per cutoff",
+      "no explicit Canada report in US main set",
+      "numerators do not exceed denominators",
+      "drug-report and report totals recompute",
+      "single-vs-combination product provenance retained"
+    ]
+  },
+  "outcomes": {
+    "primary_explicit_injury_terms": [
+      "cholestatic liver injury",
+      "drug-induced liver injury",
+      "hepatic necrosis",
+      "hepatitis toxic",
+      "hepatocellular injury",
+      "hepatotoxicity",
+      "liver injury",
+      "mixed liver injury"
+    ],
+    "secondary_acute_severe_terms": [
+      "acute hepatic failure",
+      "coma hepatic",
+      "hepatic encephalopathy",
+      "hepatic failure",
+      "hepatic necrosis",
+      "hepatitis fulminant",
+      "hepatorenal failure",
+      "hepatorenal syndrome",
+      "liver transplant",
+      "subacute hepatic failure"
+    ],
+    "broad_47_sensitivity_source": "dynamic_model_v1/data/faers_hepatic_term_counts_by_era_2004_2025.parquet",
+    "outcome_switching_after_results": false
+  },
+  "information_description_bins": {
+    "minimum_bilateral_primary_event_count": ["0", "1-2", "3-9", ">=10"],
+    "minimum_bilateral_suspect_denominator": ["0", "1-24", "25-99", ">=100"],
+    "minimum_bilateral_active_quarter_fraction": ["0", "(0,0.25]", "(0.25,0.5]", ">0.5"],
+    "role": "description only; never a regulatory classification"
+  },
+  "primary_model": {
+    "likelihood": "quarter-level beta-binomial",
+    "us_linear_predictor": "alpha_us + gamma_us_t + theta_i",
+    "canada_linear_predictor": "alpha_ca + gamma_ca_t + beta*theta_i + delta_i",
+    "theta_distribution": "Normal(0,sigma_theta^2)",
+    "delta_distribution": "Normal(0,tau^2)",
+    "main_estimand": "pi_sparse = mean(V_diff)/(mean(V_diff)+tau^2)",
+    "main_weighting": "drug equal weight",
+    "sensitivity_weighting": "precision weighted",
+    "implementation": "PyTorch float64 exact beta-binomial logpmf plus 2D Gauss-Hermite marginal likelihood",
+    "gauss_hermite_final_nodes_per_dimension": 15,
+    "gauss_hermite_check_nodes_per_dimension": 11,
+    "node_convergence": {
+      "max_abs_pi_sparse_difference": 0.01,
+      "max_mean_per_drug_log_marginal_difference": 0.0001
+    },
+    "regularization": {
+      "sigma_theta_halfnormal_scale": 1.5,
+      "tau_halfnormal_scale": 1.5,
+      "log_beta_normal_mean": 0.0,
+      "log_beta_normal_sd": 0.5,
+      "log_kappa_normal_center": 3.912023005428146,
+      "log_kappa_normal_sd": 1.5,
+      "time_difference_sd": 0.25
+    },
+    "sensitivity_regularization": {
+      "random_effect_halfnormal_scales": [1.0, 2.5],
+      "kappa_centers": [20, 100, "binomial_limit"],
+      "time_difference_sd": [0.5]
+    },
+    "tau_zero_fitted_separately": true
+  },
+  "uncertainty_and_checks": {
+    "parametric_bootstrap_refits": 250,
+    "drug_bootstrap_refits": 200,
+    "predictive_check_replicates": 1000,
+    "shared_effect_margin_simulations": 5000,
+    "report_split_half_hash_seeds": 50,
+    "negative_control_panels": 20,
+    "negative_control_terms_per_panel": 8,
+    "negative_control_matching": [
+      "US and Canada frequency",
+      "zero proportion",
+      "serious-report proportion",
+      "report-type and reporter composition",
+      "active-quarter distribution"
+    ]
+  },
+  "simulation_recovery_gate": {
+    "numerical_details_superseded_by": "configs/cross_national_dili_measurement_recovery_v2.json",
+    "tau_values": [0.0, 0.3, 0.7],
+    "beta_values": [0.6, 1.0, 1.4],
+    "kappa_values": [20, 100, "infinity"],
+    "core_replicates": 200,
+    "stress_replicates": 100,
+    "tau_relative_bias_max_when_tau_ge_0_3": 0.15,
+    "pi_sparse_absolute_bias_max": 0.05,
+    "pi_sparse_rmse_max": 0.1,
+    "interval_coverage_range": [0.9, 0.98],
+    "tau_zero_type1_error_range": [0.03, 0.07],
+    "fallback_if_not_identifiable": "report split-half plus beta-binomial EB/EIV; do not report hierarchical pi_sparse as identified"
+  },
+  "loop1_decision_logic": {
+    "sparsity_sufficient": "observed discrepancy within shared-effect 95% predictive interval AND DILI residual heterogeneity not above matched-control 95% empirical boundary",
+    "residual_dili_specific_system_difference": "probability residual heterogeneity exceeds matched-control boundary >=0.95 AND hierarchical/split-half/simulation directions agree AND primary and broad outcomes do not conflict",
+    "partial_or_construct_mismatch": "principles disagree or only broad 47-term result is positive; no classification allowed",
+    "pi_sparse_is_continuous_not_gate": true,
+    "result_driven_additional_analysis_required": true,
+    "additional_analysis_must_be_timestamped_before_run": true
+  },
+  "future_decision_budgets": [10, 20, 50],
+  "figure_embargo": true,
+  "formal_results_not_allowed_until_data_and_simulation_gates_pass": true
+}

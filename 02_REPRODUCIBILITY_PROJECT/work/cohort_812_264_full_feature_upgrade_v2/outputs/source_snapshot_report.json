@@ -1,0 +1,49 @@
+{
+  "snapshot": "source",
+  "cutoff": "2015Q4",
+  "fixed_cohort_members": 812,
+  "fixed_state_counts": {
+    "0": 209,
+    "1": 175,
+    "2": 428
+  },
+  "case_selection": {
+    "normalized_versions": 7550257,
+    "selected_cases": 6149129,
+    "tied_cases_excluded": 0
+  },
+  "prior_mapping": {
+    "prior_drug_case_rows": 4089276,
+    "prior_mapped_reports": 4088349
+  },
+  "recovered_mapping": {
+    "ps_rows_scanned": 40744,
+    "mapping_status__unmatched": 40152,
+    "mapping_status__unique": 126,
+    "mapping_status__multiple_or_partial": 466,
+    "recovered_drug_case_rows": 0
+  },
+  "phenotype": {
+    "mapped_reaction_rows": 12972047,
+    "mapped_dili_cases": 68044,
+    "mapped_case_pt_rows": 82721
+  },
+  "background": {
+    "all_selected_cases": 6149129,
+    "cases_with_reaction": 6149078,
+    "cases_with_ps": 6149052,
+    "background_N": 6149003,
+    "background_hepatic_events": 97734
+  },
+  "mapped_identities": 812,
+  "identities_with_zero_asof_ps_cases": 0,
+  "drug_case_rows": 4089276,
+  "elapsed_seconds": 308.822111,
+  "outputs": {
+    "panel": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_strict_snapshot_quarter_panel.parquet",
+    "analysis": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_strict_snapshot_analysis.parquet",
+    "disproportionality": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_strict_disproportionality.parquet",
+    "phenotype_composition": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_hepatic_phenotype_composition.parquet",
+    "cache": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\cache\\source_asof_2015q4.sqlite"
+  }
+}

@@ -1,0 +1,2 @@
+-r requirements-full.lock
+# Raw ingestion uses the standard-library sqlite3 engine.

@@ -1,0 +1,46 @@
+{
+  "analysis_id": "final_application_refit_1076",
+  "created_utc": "2026-08-26T09:39:29.247590+00:00",
+  "training_n": 1076,
+  "source_n": 812,
+  "target_n": 264,
+  "identity_overlap": 0,
+  "state_counts": {
+    "0": 307,
+    "1": 293,
+    "2": 476
+  },
+  "feature_count": 196,
+  "locked_model": "CatBoost depth 5 with all five feature blocks",
+  "temperature": 1.0260047570353654,
+  "five_fold_oof_raw": {
+    "ranked_probability_score": 0.15530533839565214,
+    "ordinal_log_loss": 0.8250341390742844,
+    "multiclass_brier": 0.48792027767882834,
+    "expected_state_spearman": 0.6132038860255367,
+    "any_auc": 0.8121381039719082,
+    "any_ap": 0.9190856350583307,
+    "any_brier": 0.15464793560072126,
+    "any_ece": 0.02987556428575725,
+    "definite_conditional_auc": 0.8138569420942438,
+    "definite_conditional_ap": 0.876341477436529,
+    "definite_conditional_brier": 0.1688196760679976,
+    "definite_conditional_ece": 0.03511068994486537
+  },
+  "five_fold_oof_temperature": {
+    "ranked_probability_score": 0.1552453232438759,
+    "ordinal_log_loss": 0.8249150911931219,
+    "multiclass_brier": 0.4876581913457545,
+    "expected_state_spearman": 0.6132620953064755,
+    "any_auc": 0.8122016409483106,
+    "any_ap": 0.9191309342530184,
+    "any_brier": 0.15459674759288913,
+    "any_ece": 0.028379630546723742,
+    "definite_conditional_auc": 0.8138569420942438,
+    "definite_conditional_ap": 0.876341477436529,
+    "definite_conditional_brier": 0.16870804945603882,
+    "definite_conditional_ece": 0.025927411237925187
+  },
+  "evaluation_boundary": "These combined-cohort OOF metrics describe refit stability and are not a replacement for the locked 812-to-264 temporal/drug-out validation.",
+  "external_validation_model": "The external analyses retain the source-trained model; the 1,076-drug refit is application-only."
+}

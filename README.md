@@ -45,7 +45,7 @@ S3 prevalence shift uses unlabeled temperature-scaled target predictions plus th
 
 ## Inputs and boundaries
 
-Bundled aggregate snapshot and context panels allow all 196 features to be rebuilt without report-level data. Frozen matrices, source OOF predictions, target checkpoints, primary/sensitivity models, SHAP, external derived tables, and 101-pipeline outputs preserve the current analysis. `companion/` contains the analysis inputs and scripts from Additional file 5 and supplies the later-upgrade experiment, all-drug evidence export, and eight-drug reporting analysis.
+Bundled aggregate snapshot and context panels allow all 196 features to be rebuilt without report-level data. Frozen matrices, source OOF predictions, target checkpoints, primary/sensitivity models, SHAP, external derived tables, and 101-pipeline outputs preserve the current analysis. `companion/` contains the analysis inputs and scripts for the later-upgrade experiment, all-drug evidence export, and eight-drug reporting analysis.
 
 Raw rebuilding requires separately obtained official quarterly FAERS archives, the normalized FAERS SQLite database and the source/target mapping databases; these large report-level databases are not bundled. Source manifests and ingestion/helper scripts are provided. Snapshot rebuilding uses `build_snapshot_panels.py --snapshot all`, `repair_target_reactions.py`, `extract_report_context.py`, then `build_feature_matrices.py`, in that order, after raw dependencies have been recreated at the documented project paths. The reaction repair requires full quarterly REAC files. This raw route was not rerun as part of packaging. Consult `docs/raw_inputs.md` for paths and scope.
 

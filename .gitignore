@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 run-output*/
 *.log
+mplconfig/
+.mplconfig/
+run-r1-check*/
+tmp_verify*/

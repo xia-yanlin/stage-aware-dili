@@ -1,0 +1,27 @@
+{
+  "values": {
+    "rps": 0.1709543344885125,
+    "hits10": 9,
+    "hits20": 16,
+    "hits40": 27,
+    "k50": 35,
+    "count_hits40": 25,
+    "count_k50": 37,
+    "ic025_hits40": 12,
+    "ic025_k50": 82,
+    "native_max_abs_gap": 2.220446049250313e-16
+  },
+  "checks": {
+    "rps": true,
+    "hits10": true,
+    "hits20": true,
+    "hits40": true,
+    "k50": true,
+    "count_hits40": true,
+    "count_k50": true,
+    "ic025_hits40": true,
+    "ic025_k50": true,
+    "native_inference": true
+  },
+  "all_pass": true
+}

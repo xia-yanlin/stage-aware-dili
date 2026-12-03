@@ -1,0 +1,47 @@
+[
+  {
+    "source": "LiverTox",
+    "n": 125,
+    "state0": 80,
+    "state1": 28,
+    "state2": 17,
+    "original_evidence_checked": [
+      "external_state",
+      "livertox_grade"
+    ]
+  },
+  {
+    "source": "Canada",
+    "n": 264,
+    "state0": 98,
+    "state1": 118,
+    "state2": 48,
+    "original_evidence_checked": [
+      "suspect_hepatic_count",
+      "suspect_hepatic_proportion",
+      "suspect_total_report_count"
+    ]
+  },
+  {
+    "source": "JADER",
+    "n": 184,
+    "state0": 62,
+    "state1": 80,
+    "state2": 42,
+    "original_evidence_checked": [
+      "jader_suspect_narrow_hepatic_reports",
+      "jader_suspect_narrow_hepatic_proportion",
+      "jader_suspect_reports"
+    ]
+  },
+  {
+    "source": "Australia",
+    "n": 82,
+    "state0": 16,
+    "state1": 33,
+    "state2": 33,
+    "original_evidence_checked": [
+      "australia_suspect_hepatobiliary_cases"
+    ]
+  }
+]

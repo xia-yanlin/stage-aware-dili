@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "independent_sklearn_auc_ap_crosscheck_including_ties": true,
+    "input_hashes_unchanged": true,
+    "aggregate_builder_matches_both_frozen_matrices": true,
+    "source_states_match_dilirank_2_labels": true,
+    "target_states_match_dilirank_2_labels": true,
+    "predictions_cohorts_probabilities_and_exported_metrics": true,
+    "all_paired_point_differences_and_delong_ranges": true,
+    "each_source_drug_held_out_once_per_repeat": true,
+    "F1_close_to_original": true,
+    "SHAP_matches_panelC": true,
+    "early_cutoff_explicit_status_for_each_requested_quarter": true
+  },
+  "all_pass": true,
+  "ablation_metric_rows": 234,
+  "paired_difference_rows": 350
+}

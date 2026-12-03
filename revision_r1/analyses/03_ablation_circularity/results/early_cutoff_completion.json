@@ -1,0 +1,28 @@
+[
+  {
+    "quarter": "2018Q4",
+    "status": "DONE",
+    "frozen_n": 264,
+    "eligible_n": 153,
+    "state_counts": {
+      "0": 54,
+      "1": 59,
+      "2": 40
+    },
+    "excluded_n": 111,
+    "minimum_cases": 23
+  },
+  {
+    "quarter": "2020Q4",
+    "status": "DONE",
+    "frozen_n": 264,
+    "eligible_n": 221,
+    "state_counts": {
+      "0": 81,
+      "1": 93,
+      "2": 47
+    },
+    "excluded_n": 43,
+    "minimum_cases": 22
+  }
+]

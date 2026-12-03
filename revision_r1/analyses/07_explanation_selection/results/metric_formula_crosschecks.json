@@ -1,0 +1,10 @@
+{
+  "source_any_auc_max_difference": 1.1102230246251565e-16,
+  "source_conditional_auc_max_difference": 0.0,
+  "source_delong_self_p": 1.0,
+  "source_rps_formula_max_difference": 0.0,
+  "target_any_auc_max_difference": 0.0,
+  "target_conditional_auc_max_difference": 0.0,
+  "target_delong_self_p": 1.0,
+  "target_rps_formula_max_difference": 0.0
+}

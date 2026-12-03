@@ -1,0 +1,341 @@
+{
+  "identity_column": "analysis_active_moiety_id",
+  "outcome_column": "state",
+  "state_definitions": {
+    "0": "no",
+    "1": "ambiguous",
+    "2": "established (Less+Most)"
+  },
+  "expected_cohorts": {
+    "development": {
+      "n": 812,
+      "state_counts": [
+        209,
+        175,
+        428
+      ]
+    },
+    "target": {
+      "n": 264,
+      "state_counts": [
+        98,
+        118,
+        48
+      ]
+    }
+  },
+  "baseline_check": {
+    "absolute_rps_tolerance": 1e-09,
+    "expected_target": {
+      "final": {
+        "rps": 0.1709543344885125,
+        "hits_at_10": 9,
+        "hits_at_20": 16,
+        "hits_at_40": 27,
+        "k50": 35
+      },
+      "case_count": {
+        "rps": 0.21918378717429607,
+        "hits_at_40": 25,
+        "k50": 37
+      },
+      "ic025": {
+        "rps": 0.19277670584041182,
+        "hits_at_40": 12,
+        "k50": 82
+      }
+    },
+    "expected_development_rps": {
+      "legacy_rate_then_count": 0.18183670318364384,
+      "multinomial_core": 0.16683054413361914,
+      "final": 0.15573107733790345,
+      "case_count": 0.17279299356118044,
+      "ic025": 0.1778946409049211
+    },
+    "absolute_dev_rps_tolerance": 1e-07
+  },
+  "cross_validation": {
+    "splitter": "StratifiedKFold(shuffle=True); frozen source parquet row order",
+    "repeats": 5,
+    "folds": 5,
+    "base_seed": 20260826,
+    "split_seed": "base_seed + repeat",
+    "fit_seed": "base_seed + seed_index * 1000 + repeat * 10 + fold; repeat and fold are zero-based; second continuation stage uses fit_seed + 1",
+    "full_development_fit_seed": "base_seed + 50000 + seed_index; frozen univariate probability fits originally used base_seed + 1800 + seed_index",
+    "aggregation": "Mean of the five held-out predictions for each drug. For supervised rank, mean of held-out conditional scores. For equal weights, mean of held-out sums of standardized features."
+  },
+  "final_model": {
+    "label": "Locked CatBoost",
+    "target_predictions": "target_evaluated_predictions.parquet raw_probability_state_0..2",
+    "development_predictions": "source_repeated_oof_predictions.parquet catboost_full_d5 (raw)",
+    "original_hyperparameters": {
+      "loss_function": "MultiClass",
+      "depth": 5,
+      "iterations": 450,
+      "learning_rate": 0.035,
+      "l2_leaf_reg": 8,
+      "ensemble_seeds": [
+        20310826,
+        20310827,
+        20310828,
+        20310829,
+        20310830
+      ]
+    }
+  },
+  "comparators": [
+    {
+      "id": "legacy_rate_then_count",
+      "label": "Minimal two-stage",
+      "kind": "continuation",
+      "features": [
+        "raw_dili_log_rate",
+        "log_observed_dili"
+      ],
+      "C": 1,
+      "seed_index": 0
+    },
+    {
+      "id": "multinomial_core",
+      "label": "Three basic reporting measures",
+      "kind": "multinomial",
+      "features": [
+        "log_observed_dili",
+        "log_total_cases",
+        "raw_dili_log_rate"
+      ],
+      "C": 0.3,
+      "seed_index": 4
+    },
+    {
+      "id": "multinomial_count_ic025",
+      "label": "Case count and IC025",
+      "kind": "multinomial",
+      "features": [
+        "log_observed_dili",
+        "ic025"
+      ],
+      "C": 1,
+      "seed_index": 20
+    },
+    {
+      "id": "vigirank_equal",
+      "label": "Equal-weight vigiRank-style",
+      "kind": "equal_weight",
+      "features": [
+        "ic025",
+        "recent8_dili_share",
+        "us_non_us_entropy_dili",
+        "mean_completeness_dili"
+      ],
+      "C": null,
+      "seed_index": 21
+    },
+    {
+      "id": "vigirank_supervised",
+      "label": "Supervised vigiRank-style",
+      "kind": "conditional_score",
+      "features": [
+        "ic025",
+        "recent8_dili_share",
+        "us_non_us_entropy_dili",
+        "mean_completeness_dili"
+      ],
+      "C": 1,
+      "seed_index": 22
+    },
+    {
+      "id": "multinomial_phenotype",
+      "label": "Hepatic reaction phenotype",
+      "kind": "multinomial",
+      "features": [
+        "acute_focused_dili_cases",
+        "acute_focused_dili_fraction",
+        "explicit_dili_cases",
+        "explicit_dili_fraction",
+        "hepatic_distinct_pt",
+        "hepatic_term_case_mentions",
+        "hepatic_term_effective_diversity",
+        "hepatic_term_entropy",
+        "hepatic_term_hhi",
+        "hepatic_top_term_share",
+        "mean_hepatic_pt_breadth",
+        "quarterly_hepatic_pt_diversity",
+        "recent12_pt_breadth_mean",
+        "recent12_pt_diversity_mean",
+        "recent16_pt_breadth_mean",
+        "recent16_pt_diversity_mean",
+        "recent4_pt_breadth_mean",
+        "recent4_pt_diversity_mean",
+        "recent8_pt_breadth_mean",
+        "recent8_pt_diversity_mean",
+        "severe_dili_cases",
+        "severe_dili_fraction",
+        "total_dili_cases"
+      ],
+      "C": 1,
+      "seed_index": 23
+    },
+    {
+      "id": "multinomial_phenotype_core",
+      "label": "Hepatic reaction phenotype and basic measures",
+      "kind": "multinomial",
+      "features": [
+        "acute_focused_dili_cases",
+        "acute_focused_dili_fraction",
+        "explicit_dili_cases",
+        "explicit_dili_fraction",
+        "hepatic_distinct_pt",
+        "hepatic_term_case_mentions",
+        "hepatic_term_effective_diversity",
+        "hepatic_term_entropy",
+        "hepatic_term_hhi",
+        "hepatic_top_term_share",
+        "log_observed_dili",
+        "log_total_cases",
+        "mean_hepatic_pt_breadth",
+        "quarterly_hepatic_pt_diversity",
+        "raw_dili_log_rate",
+        "recent12_pt_breadth_mean",
+        "recent12_pt_diversity_mean",
+        "recent16_pt_breadth_mean",
+        "recent16_pt_diversity_mean",
+        "recent4_pt_breadth_mean",
+        "recent4_pt_diversity_mean",
+        "recent8_pt_breadth_mean",
+        "recent8_pt_diversity_mean",
+        "severe_dili_cases",
+        "severe_dili_fraction",
+        "total_dili_cases"
+      ],
+      "C": 1,
+      "seed_index": 24
+    },
+    {
+      "id": "case_count",
+      "label": "Case count",
+      "kind": "frozen_univariate",
+      "features": [
+        "log_observed_dili"
+      ],
+      "C": 0.3,
+      "seed_index": 1
+    },
+    {
+      "id": "ic025",
+      "label": "IC025",
+      "kind": "frozen_univariate",
+      "features": [
+        "ic025"
+      ],
+      "C": 0.3,
+      "seed_index": 6
+    }
+  ],
+  "fitting": {
+    "logistic": {
+      "solver": "lbfgs",
+      "regularization": "L2",
+      "l1_ratio": 0,
+      "max_iter": 5000,
+      "fit_intercept": true,
+      "standardization": "StandardScaler population SD; fitted on training rows for each model. Binary continuation Stage 2 and supervised ranking use State>=1 training rows."
+    },
+    "target": "A single fit per new model on all 812 development drugs, except conditional logistic stages fitted on the eligible subgroup. Raw predictions with no target calibration or prior adjustment.",
+    "inherited": "run_model_benchmark.py LegacyContinuation and multinomial_core; complete_pv_probability_baselines.py stored target univariate probabilities and original CV rules.",
+    "continuation_class_map": "(1 - any, any * (1 - conditional), any * conditional)",
+    "clipping_floor": 1e-10,
+    "corrected_proportion": "raw_dili_log_rate = log((hepatic count + 0.5)/(total count + 1))",
+    "reaction_block": "The 23 frozen hepatic reaction-phenotype features from feature_matrix_manifest.json, including case counts and derived diversity statistics. The DILI-specific benchmarks are approximations.",
+    "vigirank_components": {
+      "disproportionality": "ic025",
+      "recency": "recent8_dili_share",
+      "geographic_spread": {
+        "column": "us_non_us_entropy_dili",
+        "inputs": [
+          "us_fraction_dili",
+          "country_known_fraction_dili"
+        ],
+        "formula": "Natural-log binary Shannon entropy of US vs non-US among hepatic reports with a recorded country. US share = us_fraction_dili / country_known_fraction_dili, clipped to [0,1]. Entropy = 0 when country is unknown for all reports."
+      },
+      "completeness": "mean_completeness_dili"
+    },
+    "equal_weight_score": "Sum all four training-standardized values with weights +1.",
+    "supervised_score": "L2 binary logistic fitted among State>=1; use its State-2 score to rank all drugs. Use scores in conditional discrimination among State>=1."
+  },
+  "metrics": {
+    "ordinal": [
+      "rps",
+      "multiclass_brier",
+      "log_loss"
+    ],
+    "any": [
+      "any_auroc",
+      "any_auprc",
+      "any_ece"
+    ],
+    "conditional": [
+      "conditional_auroc",
+      "conditional_auprc",
+      "conditional_ece"
+    ],
+    "ranking": [
+      "hits",
+      "precision",
+      "recall",
+      "k50"
+    ],
+    "ranking_k": [
+      10,
+      20,
+      40
+    ],
+    "probability_score_definition": "any=p1+p2; conditional=p2/(p1+p2) within State>=1; rank=p2 except frozen case_count and ic025 use their original feature values.",
+    "rank_only_scope": "vigiRank-style models provide scores for full-cohort ranking and conditional AUROC/AUPRC.",
+    "tie_break": "Score descending, analysis_active_moiety_id ascending as string (companion/work/narrative_resource_exploration_20260905/evaluate.py, np.lexsort). Bootstrap duplicates of one ID have the same label.",
+    "rps": "Mean squared error of the two class-CDF thresholds, averaged across drugs and thresholds.",
+    "brier": "Mean of the per-drug sum of squared differences from one-hot labels.",
+    "auprc": "Average precision with tied scores grouped.",
+    "ece": {
+      "bins": 10,
+      "edges": "equal width [0,1]; left-closed/right-open except final bin includes 1"
+    },
+    "k50": "First rank at which cumulative State-2 hits reach ceil(total State-2 / 2)."
+  },
+  "bootstrap": {
+    "seed": 20261126,
+    "metric_replicates": 2000,
+    "ranking_replicates": 5000,
+    "percentiles": [
+      0.025,
+      0.975
+    ],
+    "sampling": "Sample drug identities with replacement independently within each observed State, preserving original state count. Share draws across methods within cohort and across metric types for the first 2000 draws. Reinitialize the seed for each cohort. Recompute ranking after sampling.",
+    "p": "Two-sided 2 * min(proportion(delta <= 0), proportion(delta >= 0)), capped at 1. Zero can occur at finite bootstrap resolution."
+  },
+  "paired_comparisons": {
+    "cohort": "target",
+    "reference": "final",
+    "difference": "final minus comparator for all metrics",
+    "metrics": [
+      "rps",
+      "any_auroc",
+      "conditional_auroc",
+      "any_auprc",
+      "conditional_auprc",
+      "hits_at_10",
+      "hits_at_20",
+      "hits_at_40",
+      "k50"
+    ],
+    "auroc_p": "Paired two-sided DeLong with average credit for ties. Table 2 p-values use the same estimands and original probabilities.",
+    "holm_metrics": [
+      "rps",
+      "conditional_auroc",
+      "hits_at_40",
+      "k50"
+    ],
+    "holm_family_size": 34,
+    "holm_input": "Raw DeLong p for conditional AUROC and raw bootstrap p for RPS, Top-40, K0.5, jointly across applicable final vs comparator tests."
+  }
+}

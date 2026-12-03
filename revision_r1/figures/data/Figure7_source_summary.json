@@ -1,0 +1,58 @@
+{
+  "figure": "Figure 7",
+  "feature_count": 196,
+  "target_drugs": 264,
+  "panelA_rows": 3960,
+  "panelA_features": [
+    "explicit_dili_cases",
+    "explicit_dili_fraction",
+    "sex_known_fraction_all",
+    "reporter_known_fraction_all",
+    "acute_focused_dili_fraction",
+    "hepatic_term_hhi",
+    "death_fraction_all",
+    "hepatic_term_effective_diversity",
+    "acute_focused_dili_cases",
+    "hepatic_term_entropy",
+    "ic025",
+    "outcome_known_fraction_dili",
+    "hcp_fraction_all",
+    "quarters_since_first_dili",
+    "hepatic_distinct_pt"
+  ],
+  "panelB_rank_spearman": 0.9112527791280511,
+  "panelB_top10_overlap": 9,
+  "panelC_block_share_sums": {
+    "source_repeated_oof": 0.9999999999999997,
+    "target_frozen_ensemble": 0.9999999999999997
+  },
+  "panelD_medians": {
+    "source_repeated_oof": {
+      "pairwise_spearman": 0.8892317254898836,
+      "top10_overlap": 8.5
+    },
+    "target_frozen_ensemble": {
+      "pairwise_spearman": 0.739042760338718,
+      "top10_overlap": 7.0
+    }
+  },
+  "panelE_drugs": [
+    {
+      "drug_label": "Fingolimod",
+      "observed_state": 2,
+      "raw_probability_state_2": 0.9345743087042679
+    },
+    {
+      "drug_label": "Dolutegravir",
+      "observed_state": 2,
+      "raw_probability_state_2": 0.9196718633544829
+    },
+    {
+      "drug_label": "Liraglutide",
+      "observed_state": 2,
+      "raw_probability_state_2": 0.916465673533265
+    }
+  ],
+  "panelE_target_tree_shap_max_additivity_error": 4.440892098500626e-15,
+  "panelE_max_abs_ensemble_probability_vs_softmax_mean_logit_gap": 0.0002877621104010464
+}

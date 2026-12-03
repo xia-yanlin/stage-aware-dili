@@ -1,0 +1,94 @@
+{
+  "seed": 20261201,
+  "bootstrap": 5000,
+  "permutations": 5000,
+  "group_selection": "Development drug counts only; lexical ties. Top4 LiverTox yields SIX groups to retain rank4 Antineoplastic; Top3 SOC yields FIVE. Also binary mapped contrast.",
+  "development_counts": {
+    "LiverTox_fine": {
+      "CNS": 133,
+      "ANTIMICROBIAL": 123,
+      "CARDIOVASCULAR": 92,
+      "ANTINEOPLASTIC": 91,
+      "ENDOCRINE": 37,
+      "GASTROINTESTINAL": 37,
+      "ANALGESIC": 32,
+      "HEMATOLOGIC": 22,
+      "RESPIRATORY": 21,
+      "UROLOGIC": 15,
+      "RHEUMATOLOGIC": 14,
+      "GENETIC": 10,
+      "GYNECOLOGICAL": 9,
+      "IMMUNOMODULATORY": 8,
+      "TOXICOLOGY": 8,
+      "SUBSTANCE ABUSE": 6,
+      "HDS: NUTRITIONAL SUPPL": 5,
+      "WEIGHT LOSS AGENT": 5,
+      "DERMATOLOGIC": 4,
+      "OPTHALMOLOGIC": 2
+    },
+    "FAERS_SOC_fine": {
+      "INFECTIONS AND INFESTATIONS": 106,
+      "NEOPLASMS BENIGN, MALIGNANT AND UNSPECIFIED (INCL CYSTS AND POLYPS)": 91,
+      "NERVOUS SYSTEM DISORDERS": 66,
+      "PSYCHIATRIC DISORDERS": 66,
+      "VASCULAR DISORDERS": 58,
+      "SURGICAL AND MEDICAL PROCEDURES": 56,
+      "METABOLISM AND NUTRITION DISORDERS": 40,
+      "MUSCULOSKELETAL AND CONNECTIVE TISSUE DISORDERS": 39,
+      "GASTROINTESTINAL DISORDERS": 36,
+      "CARDIAC DISORDERS": 28,
+      "GENERAL DISORDERS AND ADMINISTRATION SITE CONDITIONS": 25,
+      "INVESTIGATIONS": 21,
+      "RESPIRATORY, THORACIC AND MEDIASTINAL DISORDERS": 18,
+      "CONGENITAL, FAMILIAL AND GENETIC DISORDERS": 15,
+      "ENDOCRINE DISORDERS": 13,
+      "IMMUNE SYSTEM DISORDERS": 12,
+      "RENAL AND URINARY DISORDERS": 11,
+      "REPRODUCTIVE SYSTEM AND BREAST DISORDERS": 10,
+      "SKIN AND SUBCUTANEOUS TISSUE DISORDERS": 10,
+      "BLOOD AND LYMPHATIC SYSTEM DISORDERS": 5,
+      "INJURY, POISONING AND PROCEDURAL COMPLICATIONS": 5,
+      "EYE DISORDERS": 4,
+      "EAR AND LABYRINTH DISORDERS": 3,
+      "PREGNANCY, PUERPERIUM AND PERINATAL CONDITIONS": 2
+    }
+  },
+  "retained": {
+    "LiverTox_fine": [
+      "CNS",
+      "ANTIMICROBIAL",
+      "CARDIOVASCULAR",
+      "ANTINEOPLASTIC"
+    ],
+    "FAERS_SOC_fine": [
+      "INFECTIONS AND INFESTATIONS",
+      "NEOPLASMS BENIGN, MALIGNANT AND UNSPECIFIED (INCL CYSTS AND POLYPS)",
+      "NERVOUS SYSTEM DISORDERS"
+    ]
+  },
+  "era_reference": "≤2010",
+  "era_levels": [
+    "≤2010",
+    "2011–2015",
+    "≥2016"
+  ],
+  "score": "F0 raw p2 for review and conditional regression; p2/(p1+p2) for conditional discrimination; p1+p2 for any discrimination and any regression logit",
+  "bootstrap_rule": "Within each stratum resample drugs independently within State 0/1/2, paired across all methods; percentile 95% CI. Stable original ID order breaks score ties; bootstrap copies sorted by original index.",
+  "small_sample": "Conditional discrimination CI and DeLong only if n1,n2>=5; any CI if both outcomes present. DeLong only for AUROC, never AUPRC.",
+  "permutation_rule": "Fine original classes, no spelling harmonization; shuffle entire probability rows within mapped classes. Unmapped rows fixed in full-cohort test; mapped-only sensitivity. Empirical one-sided plus-one p; lower better for RPS/K50.",
+  "prior": "Development empirical 3-state proportions per original fine class including Unmapped; unseen target class uses overall development proportions. No target labels for prior.",
+  "regression": "Target association assessment only; complete known-era cases. MLE plus L2 lambda=0.5 on slopes (continuous predictors standardized within analysis sample, dummy predictors unscaled; intercept unpenalized). L2 profile penalized-likelihood 95% intervals; diagnostic separation via linear programming. MLE coefficients unreliable under separation flagged; no finite MLE claimed.",
+  "gate": {
+    "n": 264,
+    "rps": 0.1709543344885125,
+    "tolerance": 1e-09,
+    "top": [
+      9,
+      16,
+      27
+    ],
+    "k50": 35,
+    "dated": 263
+  },
+  "five_group_sensitivity": "LiverTox_class5: development Top3 CNS, ANTIMICROBIAL, CARDIOVASCULAR + Other_mapped + Unmapped; Antineoplastic enters Other here, retained independently in main six-group and binary analyses."
+}

@@ -1,0 +1,15 @@
+{
+  "rps": 0.1709543344885125,
+  "model_hits_10": 9,
+  "model_hits_20": 16,
+  "model_hits_40": 27,
+  "model_k50": 35,
+  "count_hits_10": 6,
+  "count_hits_20": 13,
+  "count_hits_40": 25,
+  "count_k50": 37,
+  "ic025_hits_10": 3,
+  "ic025_hits_20": 7,
+  "ic025_hits_40": 12,
+  "ic025_k50": 82
+}

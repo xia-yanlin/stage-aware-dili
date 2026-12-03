@@ -1,0 +1,21 @@
+{
+  "source": {
+    "asof_selected_cases": 6149129,
+    "S6_recovery_scan_ps_rows": 40744,
+    "full_asof_ps_rows": 6151173,
+    "scored": 124
+  },
+  "target": {
+    "asof_selected_cases": 16011269,
+    "S6_recovery_scan_ps_rows": 234528,
+    "full_asof_ps_rows": 16012681,
+    "scored": 18
+  },
+  "features": 196,
+  "seed": 20261126,
+  "performance_draws": 2000,
+  "ranking_draws": 5000,
+  "confidence": 0.95,
+  "cohort_n": 142,
+  "metric_and_rank_checks_pass": true
+}

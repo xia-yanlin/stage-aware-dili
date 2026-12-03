@@ -1,0 +1,28 @@
+model,metric,metric_key,direction,value,ci_low,ci_high,bootstrap_replicates,bootstrap_unit,bootstrap_method,bootstrap_seed
+Locked model,RPS,ranked_probability_score,lower,0.1709543344885125,0.15399700138744032,0.18685727775718777,2000,drug,state-stratified percentile 95% CI,20260827
+Locked model,"Any
+AUROC",any_auc,higher,0.7519670518809933,0.6954727071551512,0.8106128596016721,2000,drug,state-stratified percentile 95% CI,20260827
+Locked model,"Any
+AUPRC",any_ap,higher,0.8460444415198449,0.8047034869401427,0.887252903245753,2000,drug,state-stratified percentile 95% CI,20260827
+Locked model,"Established
+AUROC",definite_conditional_auc,higher,0.8329802259887006,0.7588232697740113,0.8998984816384181,2000,drug,state-stratified percentile 95% CI,20260827
+Locked model,"Established
+AUPRC",definite_conditional_ap,higher,0.7183276210556442,0.6119628778175827,0.8284142058125812,2000,drug,state-stratified percentile 95% CI,20260827
+DILI count,RPS,ranked_probability_score,lower,0.219183787174296,0.20135839476150502,0.23689725485689678,2000,drug,state-stratified percentile 95% CI,20260827
+DILI count,"Any
+AUROC",any_auc,higher,0.7101364642242439,0.6465399864765183,0.7717950885173346,2000,drug,state-stratified percentile 95% CI,20260827
+DILI count,"Any
+AUPRC",any_ap,higher,0.7929819597470859,0.7395090012839547,0.8488022541045258,2000,drug,state-stratified percentile 95% CI,20260827
+DILI count,"Established
+AUROC",definite_conditional_auc,higher,0.807026836158192,0.7313515183615819,0.8781801730225988,2000,drug,state-stratified percentile 95% CI,20260827
+DILI count,"Established
+AUPRC",definite_conditional_ap,higher,0.614189142539027,0.5089385132865891,0.7653241872320025,2000,drug,state-stratified percentile 95% CI,20260827
+IC025,RPS,ranked_probability_score,lower,0.1927767058404118,0.17812911125246855,0.2087177244622093,2000,drug,state-stratified percentile 95% CI,20260827
+IC025,"Any
+AUROC",any_auc,higher,0.7780304893041554,0.7161298254241456,0.8336642488320629,2000,drug,state-stratified percentile 95% CI,20260827
+IC025,"Any
+AUPRC",any_ap,higher,0.833743966945562,0.7787986048194986,0.8938686565759676,2000,drug,state-stratified percentile 95% CI,20260827
+IC025,"Established
+AUROC",definite_conditional_auc,higher,0.6467161016949152,0.5547272245762711,0.7277630649717514,2000,drug,state-stratified percentile 95% CI,20260827
+IC025,"Established
+AUPRC",definite_conditional_ap,higher,0.3880973519110559,0.3201899281082245,0.5139886925888124,2000,drug,state-stratified percentile 95% CI,20260827

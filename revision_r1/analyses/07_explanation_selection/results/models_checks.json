@@ -1,0 +1,7 @@
+{
+  "trusted_artifact": "./02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs/source_reduced_selected_model.joblib",
+  "reduced_prediction_max_absolute_difference": 2.220446049250313e-16,
+  "development_n": 812,
+  "target_n": 264,
+  "development_state2_events": 428
+}

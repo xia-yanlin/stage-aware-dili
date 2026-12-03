@@ -1,0 +1,9 @@
+cohort,comparison,task,p_delong
+source,reduced minus locked,any,0.0395463260629702
+source,reduced minus locked,conditional,0.712207523460224
+source,l1 minus locked,any,0.4236262714072917
+source,l1 minus locked,conditional,0.29818094577969867
+target,reduced minus locked,any,0.36418411989722577
+target,reduced minus locked,conditional,0.20583073693547438
+target,l1 minus locked,any,0.0038826896281147576
+target,l1 minus locked,conditional,0.8291485992350696

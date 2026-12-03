@@ -1,0 +1,5 @@
+source_order,source,evaluable_n,task,auroc,average_precision
+1,LiverTox,125,Any concern,0.855,0.7898966217636176
+2,Canada,264,Established | concern,0.8338629943502825,0.7188731811513167
+3,JADER,184,Established | concern,0.8238095238095238,0.7404103387914583
+4,Australia,82,Established | concern,0.8622589531680441,0.878124132424539

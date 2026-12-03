@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "rps": 0.17095433448851247,
+  "expected_rps": 0.1709543344885125,
+  "absolute_difference": 2.7755575615628914e-17,
+  "target_n": 264,
+  "state2_n": 48,
+  "review": [
+    {
+      "model": "locked",
+      "hits_10": 9,
+      "hits_20": 16,
+      "hits_40": 27,
+      "k50": 35
+    },
+    {
+      "model": "case_count",
+      "hits_10": 6,
+      "hits_20": 13,
+      "hits_40": 25,
+      "k50": 37
+    },
+    {
+      "model": "IC025",
+      "hits_10": 3,
+      "hits_20": 7,
+      "hits_40": 12,
+      "k50": 82
+    }
+  ],
+  "ranking_rule": "score descending, analysis_active_moiety_id ascending; stable duplicate order in bootstrap; k50=ceil(0.5*n_state2)"
+}

@@ -1,0 +1,98 @@
+{
+  "checks_pass": true,
+  "manuscript": {
+    "file": "Manuscript_EN.tex",
+    "eligibility_flow_line": 84,
+    "case_version_description_line": 98,
+    "locked_performance_table_line": 350,
+    "published_point_estimates_match": true
+  },
+  "supplementary_sheet": "Table S6 Processing",
+  "native_models_used": 5,
+  "cohort_checks": {
+    "source": {
+      "s6_rows_match": {
+        "Prior mapped drug–case rows": 4089276,
+        "Recovered drug–case rows": 0,
+        "Final drug–case rows": 4089276,
+        "Fixed cohort members": 812
+      },
+      "cutoff": "2015Q4",
+      "zero_original_candidates": 92,
+      "zero_original_crossers": 0,
+      "original_1_to_19": 124,
+      "original_1_to_19_changed": 0,
+      "net_increase_outside_locked_members": 0
+    },
+    "target": {
+      "s6_rows_match": {
+        "Prior mapped drug–case rows": 1980673,
+        "Recovered drug–case rows": 44946,
+        "Final drug–case rows": 2025619,
+        "Fixed cohort members": 264
+      },
+      "cutoff": "2022Q4",
+      "zero_original_candidates": 12,
+      "zero_original_crossers": 0,
+      "original_1_to_19": 18,
+      "original_1_to_19_changed": 5,
+      "net_increase_outside_locked_members": 76
+    }
+  },
+  "changed_case_mapping_methods": [
+    {
+      "method": "cleaned_drugsatfda_product_alias",
+      "prod_ai_blank": 1.0,
+      "case_drug_rows": 1,
+      "drugs": 1
+    },
+    {
+      "method": "cleaned_product_exact_target_name",
+      "prod_ai_blank": 1.0,
+      "case_drug_rows": 1,
+      "drugs": 1
+    },
+    {
+      "method": "drugsatfda_product_alias",
+      "prod_ai_blank": 1.0,
+      "case_drug_rows": 13,
+      "drugs": 8
+    },
+    {
+      "method": "exact_target_name",
+      "prod_ai_blank": 1.0,
+      "case_drug_rows": 1,
+      "drugs": 1
+    },
+    {
+      "method": "prod_ai_exact_target_name",
+      "prod_ai_blank": 0.0,
+      "case_drug_rows": 38188,
+      "drugs": 214
+    },
+    {
+      "method": "prod_ai_salt_to_exact_parent",
+      "prod_ai_blank": 0.0,
+      "case_drug_rows": 44,
+      "drugs": 2
+    },
+    {
+      "method": "prod_ai_unique_salt_base",
+      "prod_ai_blank": 0.0,
+      "case_drug_rows": 6774,
+      "drugs": 63
+    }
+  ],
+  "blank_prod_ai_product_alias_rows": 14,
+  "salt_resolved_prod_ai_rows": 6818,
+  "source_locators": {
+    "eligibility": [
+      "build_source_identity_and_faers_panel.py:182–256,306–355,391–470",
+      "build_target_identity_and_faers_panel.py:116–190"
+    ],
+    "snapshot": "build_snapshot_panels.py:91–101,121–174,206–299,466–533",
+    "feature": "build_feature_matrices.py:25,171–235",
+    "reactions": "repair_target_reactions.py:161–239",
+    "identity": "faers_drug_identity.py:178–192,226–293,296–360"
+  }
+}

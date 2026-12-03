@@ -1,0 +1,83 @@
+{
+  "seed": 20261126,
+  "input_policy": "Read-only frozen aggregate predictions and original external drug-level evidence; no raw FAERS, refitting of CatBoost, or imports of original analysis modules.",
+  "states": {
+    "0": "no concern",
+    "1": "ambiguous concern",
+    "2": "established concern; DILIrank 2.0 Less+Most"
+  },
+  "baseline": {
+    "rps": 0.1709543344885125,
+    "tolerance": 1e-09,
+    "top_hits": [
+      9,
+      16,
+      27
+    ],
+    "k50": 35,
+    "count_top40": 25,
+    "count_k50": 37,
+    "ic025_top40": 12,
+    "ic025_k50": 82
+  },
+  "probabilities": {
+    "any": "p1+p2",
+    "established_conditional": "p2/(p1+p2), evaluated only Y>=1",
+    "review": "p2",
+    "rps": "mean over drugs and two cumulative cutpoints",
+    "ece": "10 equal-width bins; left closed, final right closed",
+    "brier": "binary mean squared error; multiclass sum of 3 squared errors"
+  },
+  "external": {
+    "liver": "LiverTox independent external_state: any concern and established|any; model conditional score, IC025 comparator",
+    "national": "DILIrank state; p2 vs local hepatic and total report counts on same mapped drugs; AUROC/AP within state>=1; review ranking on full mapped cohort",
+    "fusion": "Existing average percentile rank fusion retained as supplementary comparator",
+    "coverage": "Canada 264; JADER authoritative JAN-mapped 184; Australia uniquely mapped 82; LiverTox unambiguous grades 125; no unmapped zero fill"
+  },
+  "bootstrap": {
+    "unit": "drug",
+    "strata": "three observed states, preserving counts",
+    "paired": true,
+    "discrimination_replicates": 2000,
+    "review_replicates": 5000,
+    "interval": "percentile 2.5%/97.5%; conditional on frozen model and coverage; not training uncertainty",
+    "auroc_p": "paired two-sided DeLong, no multiple-comparison adjustment",
+    "tie_break": "score descending, analysis_active_moiety_id ascending, stable; duplicate bootstrap copies retained",
+    "k50": "first rank reaching ceil(0.5 * observed state-2 count); LiverTox external_state"
+  },
+  "em": {
+    "temperature": "frozen metadata",
+    "source_prior": "frozen metadata",
+    "shrinkage": 50,
+    "max_iterations": 1000,
+    "tolerance": 1e-10,
+    "clipping": [
+      1e-10,
+      1
+    ],
+    "target_labels": "evaluation only; no labels in EM estimation",
+    "compare": "raw, source temperature, EM; reproduce all 3 stored checkpoints"
+  },
+  "recalibration": {
+    "budgets": [
+      20,
+      40,
+      60,
+      100
+    ],
+    "repeats": 500,
+    "split": "uniform simple random sampling without replacement from 264; calibrate on n, evaluate on remaining 264-n; shared split across methods; no stratification",
+    "input": "frozen raw probabilities",
+    "methods": [
+      "raw holdout comparator",
+      "two-stage binary logit intercept adjustment, slopes fixed at 1",
+      "two-stage Platt with intercept and slope in each binary stage"
+    ],
+    "stage1": "Y>=1 on all calibration drugs",
+    "stage2": "Y==2 on calibration drugs with Y>=1 only",
+    "fit": "Unpenalized binomial likelihood; intercept-only uses Brent root of score; Platt analytic-gradient L-BFGS-B with SLSQP retry if unsuccessful; coefficients bounded [-30,30]; logit inputs clipped [1e-8,1-1e-8]; single-class stage uses Jeffreys-smoothed constant (sum(y)+0.5)/(n+1), empty stage uses 0.5; record fallback/boundary counts",
+    "composition": "(1-a, a*(1-b), a*b)",
+    "interval": "2.5/97.5 percentiles over random splits, descriptive variability intervals, not independent-dataset confidence intervals",
+    "paired_differences": "recalibrated minus raw on identical holdout"
+  }
+}

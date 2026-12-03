@@ -1,0 +1,116 @@
+{
+  "pass": true,
+  "target_n": 264,
+  "target_state_counts": [
+    98,
+    118,
+    48
+  ],
+  "absolute_rps_tolerance": 1e-09,
+  "target_checks": {
+    "final": {
+      "expected": {
+        "rps": 0.1709543344885125,
+        "hits_at_10": 9,
+        "hits_at_20": 16,
+        "hits_at_40": 27,
+        "k50": 35
+      },
+      "observed": {
+        "rps": 0.17095433448851247,
+        "hits_at_10": 9,
+        "hits_at_20": 16,
+        "hits_at_40": 27,
+        "k50": 35
+      },
+      "pass": true
+    },
+    "case_count": {
+      "expected": {
+        "rps": 0.21918378717429607,
+        "hits_at_40": 25,
+        "k50": 37
+      },
+      "observed": {
+        "rps": 0.21918378717429607,
+        "hits_at_10": 6,
+        "hits_at_20": 13,
+        "hits_at_40": 25,
+        "k50": 37
+      },
+      "pass": true
+    },
+    "ic025": {
+      "expected": {
+        "rps": 0.19277670584041182,
+        "hits_at_40": 12,
+        "k50": 82
+      },
+      "observed": {
+        "rps": 0.1927767058404118,
+        "hits_at_10": 3,
+        "hits_at_20": 7,
+        "hits_at_40": 12,
+        "k50": 82
+      },
+      "pass": true
+    }
+  },
+  "analysis_settings": {
+    "cv_repeats": 5,
+    "cv_folds": 5,
+    "ece_bins": 10,
+    "ranking_k": [
+      10,
+      20,
+      40
+    ],
+    "bootstrap": {
+      "seed": 20261126,
+      "metric_replicates": 2000,
+      "ranking_replicates": 5000,
+      "percentiles": [
+        0.025,
+        0.975
+      ],
+      "sampling": "Sample drug identities with replacement independently within each observed State, preserving original state count. Share draws across methods within cohort and across metric types for the first 2000 draws. Reinitialize the seed for each cohort. Recompute ranking after sampling.",
+      "p": "Two-sided 2 * min(proportion(delta <= 0), proportion(delta >= 0)), capped at 1. Zero can occur at finite bootstrap resolution."
+    },
+    "holm_family_size": 34,
+    "phenotype_feature_count": 23
+  },
+  "development_n": 812,
+  "development_state_counts": [
+    209,
+    175,
+    428
+  ],
+  "absolute_dev_rps_tolerance": 1e-07,
+  "development_rps_checks": {
+    "legacy_rate_then_count": {
+      "expected": 0.18183670318364384,
+      "observed": 0.18183670318364384,
+      "pass": true
+    },
+    "multinomial_core": {
+      "expected": 0.16683054413361914,
+      "observed": 0.16683054413361909,
+      "pass": true
+    },
+    "final": {
+      "expected": 0.15573107733790345,
+      "observed": 0.15573107733790345,
+      "pass": true
+    },
+    "case_count": {
+      "expected": 0.17279299356118044,
+      "observed": 0.17279299356118047,
+      "pass": true
+    },
+    "ic025": {
+      "expected": 0.1778946409049211,
+      "observed": 0.17789464090492116,
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "cohorts": {
+    "source": {
+      "final_minus_original": {
+        "n": 812,
+        "equal": 812,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "strict_minus_original": {
+        "n": 1028,
+        "equal": 1028,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "strict_minus_final": {
+        "n": 812,
+        "equal": 812,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "strict_minus_wp4_cached": {
+        "n": 124,
+        "equal": 124,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "original_replay_minus_frozen": {
+        "n": 1028,
+        "equal": 1028,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "s6_replay_minus_frozen_final": {
+        "n": 812,
+        "equal": 812,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "candidates": 1028,
+      "frozen_members": 812,
+      "strict_members": 812,
+      "original_count_sum": 4090184,
+      "strict_count_sum": 4090184,
+      "final_count_sum": 4089276,
+      "strict_threshold_status": {
+        "up": 0,
+        "down": 0,
+        "unchanged": 1028
+      },
+      "final_threshold_down": 0,
+      "s6_replay_mapping": {
+        "locked_union_case_drug_rows": 4089276,
+        "copied_original_exact": 4089276,
+        "recovered_asof_version": 0
+      },
+      "scan": {
+        "strict_ps_rows": 6151173,
+        "legacy_ps_rows": 6151173,
+        "historical_source_db_available": false,
+        "legacy_replay_method": "historical_versions_in_extended_database_with_original_quarter_local_conflict_exclusions",
+        "alias_crosswalk": {
+          "products_rows_total": 51633,
+          "products_rows_with_any_target": 39472,
+          "products_rows_partial_target_mapping": 3027,
+          "brand_alias_eligible_rows": 34158,
+          "brand_alias_ineligible_rows": 5314,
+          "blocked_brand_alias_count": 1631,
+          "installed_alias_count": 3687,
+          "multi_parent_alias_count": 0
+        }
+      },
+      "products_file": "data/raw/fda/drugsatfda/snapshot_2026-08-10/original/extracted/Products.txt",
+      "products_sha256": "1ed684be40f7ce4149596ce3654889eccce52667f056b36b56fabf1c87abd8f4",
+      "s6_frozen_mapping": {
+        "copied_original_exact": 4089276,
+        "recovered_asof_version": 0
+      }
+    },
+    "target": {
+      "final_minus_original": {
+        "n": 264,
+        "equal": 28,
+        "greater": 236,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 8141,
+        "net_case_drug_count": 44946
+      },
+      "strict_minus_original": {
+        "n": 294,
+        "equal": 53,
+        "greater": 241,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 8141,
+        "net_case_drug_count": 45022
+      },
+      "strict_minus_final": {
+        "n": 264,
+        "equal": 264,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "strict_minus_wp4_cached": {
+        "n": 18,
+        "equal": 18,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "original_replay_minus_frozen": {
+        "n": 294,
+        "equal": 294,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "s6_replay_minus_frozen_final": {
+        "n": 264,
+        "equal": 264,
+        "greater": 0,
+        "lower": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "net_case_drug_count": 0
+      },
+      "candidates": 294,
+      "frozen_members": 264,
+      "strict_members": 266,
+      "original_count_sum": 1980804,
+      "strict_count_sum": 2025826,
+      "final_count_sum": 2025619,
+      "strict_threshold_status": {
+        "up": 2,
+        "down": 0,
+        "unchanged": 292
+      },
+      "final_threshold_down": 0,
+      "s6_replay_mapping": {
+        "locked_union_case_drug_rows": 2025619,
+        "copied_original_exact": 1980673,
+        "recovered_asof_version": 44946
+      },
+      "scan": {
+        "strict_ps_rows": 16012681,
+        "legacy_ps_rows": 15778153,
+        "historical_source_db_available": false,
+        "legacy_replay_method": "extended_latest_cases",
+        "alias_crosswalk": {
+          "products_rows_total": 51633,
+          "products_rows_with_any_target": 2794,
+          "products_rows_partial_target_mapping": 208,
+          "brand_alias_eligible_rows": 2569,
+          "brand_alias_ineligible_rows": 225,
+          "blocked_brand_alias_count": 72,
+          "installed_alias_count": 666,
+          "multi_parent_alias_count": 0
+        }
+      },
+      "products_file": "data/raw/fda/drugsatfda/snapshot_2026-08-10/original/extracted/Products.txt",
+      "products_sha256": "1ed684be40f7ce4149596ce3654889eccce52667f056b36b56fabf1c87abd8f4",
+      "s6_frozen_mapping": {
+        "copied_original_exact": 1980673,
+        "recovered_asof_version": 44946
+      },
+      "target_reaction_repair": {
+        "official_quarters": 28,
+        "total_drug_cases_after": 2025619,
+        "total_drug_cases_before": 2025619
+      }
+    }
+  },
+  "cause_summary": [
+    {
+      "cohort": "target",
+      "cause": "global_latest_after_cutoff",
+      "direction": 1,
+      "drugs": 241,
+      "case_drug_rows": 45022
+    }
+  ],
+  "lexicon_findings": {
+    "application": "Both original eligibility builders and the WP4 strict replay use the same cohort-specific identity builders and specified local Drugs@FDA Products snapshot.",
+    "method_locator": "faers_drug_identity.py:178–192,226–293,296–360",
+    "reaction_locator": "repair_target_reactions.py:162–239",
+    "case_count_intervals": "Exact enumeration of the frozen candidate census; intervals apply to performance and review sensitivity."
+  }
+}

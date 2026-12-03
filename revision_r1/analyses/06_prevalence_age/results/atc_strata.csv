@@ -1,0 +1,9 @@
+group,n,n0,n1,n2,metric
+A,7,4,1,2,below_state2_threshold
+B,1,1,0,0,below_state2_threshold
+C,1,1,0,0,below_state2_threshold
+G,1,1,0,0,below_state2_threshold
+J,1,0,0,1,below_state2_threshold
+L,7,0,4,3,below_state2_threshold
+N,2,1,1,0,below_state2_threshold
+V,2,0,2,0,below_state2_threshold

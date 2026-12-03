@@ -1,0 +1,49 @@
+a,b,marker,statistic,value,lo,hi,valid_bootstrap_draws,status
+full_report_F0,full_report_F4,serious,rho_196,0.2520775326622403,0.1292833071313168,0.3695167872052534,5000,defined
+full_report_F0,full_report_F4,serious,rho_172,0.30450456589886876,0.18498241982571334,0.4180679440040774,5000,defined
+full_report_F0,full_report_F4,serious,rho_196_minus_172,-0.05242703323662845,-0.07134414156259815,-0.034080191533858904,5000,defined
+full_report_F0,full_report_F4,serious,rho_rank_delta,0.38854353581337214,0.2557578960267955,0.486025700648442,5000,defined
+full_report_F0,full_report_F4,death,rho_196,0.20428114907172468,0.07099156891692847,0.33203553722227763,5000,defined
+full_report_F0,full_report_F4,death,rho_172,0.27673795424923336,0.14782219644577602,0.4014478157143264,5000,defined
+full_report_F0,full_report_F4,death,rho_196_minus_172,-0.07245680517750869,-0.09255195604263723,-0.05389629961571201,5000,defined
+full_report_F0,full_report_F4,death,rho_rank_delta,0.5089723322623472,0.3884843332336451,0.5832601547824051,5000,defined
+full_report_F0,full_report_F4,hospital,rho_196,0.2733162639459491,0.15673886196099418,0.38205824214171735,5000,defined
+full_report_F0,full_report_F4,hospital,rho_172,0.2971952335520551,0.18119000398101281,0.40456361490464465,5000,defined
+full_report_F0,full_report_F4,hospital,rho_196_minus_172,-0.023878969606106026,-0.04375918815182254,-0.0034081998886098717,5000,defined
+full_report_F0,full_report_F4,hospital,rho_rank_delta,0.19618779373346482,0.0576988593354833,0.31470748693186484,5000,defined
+full_report_F0,full_report_F4,life_threat,rho_196,0.23559471365917883,0.1123872059642192,0.34999409406601834,5000,defined
+full_report_F0,full_report_F4,life_threat,rho_172,0.24215737338130977,0.11932013161695457,0.3559494397852443,5000,defined
+full_report_F0,full_report_F4,life_threat,rho_196_minus_172,-0.006562659722130937,-0.02865551981922888,0.015561223325227667,5000,defined
+full_report_F0,full_report_F4,life_threat,rho_rank_delta,0.09002783226352683,-0.05287198631639529,0.2264260904798121,5000,defined
+serious_retrained_196,serious_retrained_172,serious,rho_196,0.22989057419342276,0.10620542322017859,0.34851466592153313,5000,defined
+serious_retrained_196,serious_retrained_172,serious,rho_172,0.2753441461087638,0.15325584223216782,0.38823129108110066,5000,defined
+serious_retrained_196,serious_retrained_172,serious,rho_196_minus_172,-0.04545357191534102,-0.07077570073475282,-0.0199840690147051,5000,defined
+serious_retrained_196,serious_retrained_172,serious,rho_rank_delta,0.2675342572633178,0.12996077021184974,0.37502956037044216,5000,defined
+serious_retrained_196,serious_retrained_172,death,rho_196,0.15033915754624433,0.0224232674334604,0.2748134562839266,5000,defined
+serious_retrained_196,serious_retrained_172,death,rho_172,0.2429891620491485,0.11392497817330527,0.3637071535934558,5000,defined
+serious_retrained_196,serious_retrained_172,death,rho_196_minus_172,-0.09265000450290417,-0.12088747881822255,-0.06530549784837318,5000,defined
+serious_retrained_196,serious_retrained_172,death,rho_rank_delta,0.4878232736686117,0.356929238120615,0.5689316130165624,5000,defined
+serious_retrained_196,serious_retrained_172,hospital,rho_196,0.26005665998169747,0.1417304876742912,0.3737572584453785,5000,defined
+serious_retrained_196,serious_retrained_172,hospital,rho_172,0.262667692127962,0.14399428028922284,0.3753758566122203,5000,defined
+serious_retrained_196,serious_retrained_172,hospital,rho_196_minus_172,-0.0026110321462645136,-0.02862220031883627,0.026242357259633614,5000,defined
+serious_retrained_196,serious_retrained_172,hospital,rho_rank_delta,0.06583148136631088,-0.07370347278972833,0.1906283513456306,5000,defined
+serious_retrained_196,serious_retrained_172,life_threat,rho_196,0.2701379998571688,0.14787623042303194,0.382810652923514,5000,defined
+serious_retrained_196,serious_retrained_172,life_threat,rho_172,0.3181960230767612,0.20174794487972744,0.4249716462593535,5000,defined
+serious_retrained_196,serious_retrained_172,life_threat,rho_196_minus_172,-0.048058023219592405,-0.07696253200707436,-0.018935987902217937,5000,defined
+serious_retrained_196,serious_retrained_172,life_threat,rho_rank_delta,0.25159604165783456,0.10338056140510055,0.3762960890089221,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,serious,rho_196,0.2795352323838081,0.15938183405261824,0.39057038167741986,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,serious,rho_172,0.2795352323838081,0.15938183405261824,0.39057038167741986,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,serious,rho_196_minus_172,0.0,0.0,0.0,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,serious,rho_rank_delta,,,,0,constant rank input
+non_serious_retrained_196,non_serious_retrained_172,death,rho_196,0.25703201248156426,0.1287221657423658,0.37761313394024004,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,death,rho_172,0.25703201248156426,0.1287221657423658,0.37761313394024004,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,death,rho_196_minus_172,0.0,0.0,0.0,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,death,rho_rank_delta,,,,0,constant rank input
+non_serious_retrained_196,non_serious_retrained_172,hospital,rho_196,0.26838820849315603,0.14814468322462707,0.38083679128347364,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,hospital,rho_172,0.26838820849315603,0.14814468322462707,0.38083679128347364,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,hospital,rho_196_minus_172,0.0,0.0,0.0,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,hospital,rho_rank_delta,,,,0,constant rank input
+non_serious_retrained_196,non_serious_retrained_172,life_threat,rho_196,0.21415630248264036,0.08754509811092627,0.33044050715963474,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,life_threat,rho_172,0.21415630248264036,0.08754509811092627,0.33044050715963474,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,life_threat,rho_196_minus_172,0.0,0.0,0.0,5000,defined
+non_serious_retrained_196,non_serious_retrained_172,life_threat,rho_rank_delta,,,,0,constant rank input

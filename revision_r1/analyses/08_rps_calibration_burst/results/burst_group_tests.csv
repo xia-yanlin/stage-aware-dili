@@ -1,0 +1,4 @@
+metric,U,p_two_sided,rank_biserial_top15_minus_rest
+dynamic_abs_shap_share,3053.0,3.689518905670649e-05,0.634805890227577
+dynamic_state2_net_shap,705.0,5.209477738230507e-05,-0.6224899598393574
+dynamic_abs_shap_sum,3309.0,5.235140331405626e-07,0.7718875502008031

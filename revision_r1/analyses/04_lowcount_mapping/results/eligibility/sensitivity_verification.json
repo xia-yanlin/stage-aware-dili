@@ -1,0 +1,40 @@
+{
+  "frozen_native_prediction_max_abs_difference": 2.220446049250313e-16,
+  "new_drugs": [
+    {
+      "analysis_active_moiety_id": "PARENT:DNHPDWGIXIMXSA-CXNSMIOJSA-N",
+      "compound_names": "Tenapanor hydrochloride",
+      "state": 0,
+      "label_v2": "no-dili-concern",
+      "all_candidate_strict_cases": 37,
+      "raw_probability_state_0": 0.4338117668621103,
+      "raw_probability_state_1": 0.460279030747186,
+      "raw_probability_state_2": 0.10590920239070367
+    },
+    {
+      "analysis_active_moiety_id": "PARENT:FWMNVWWHGCHHJJ-SKKKGAJSSA-N",
+      "compound_names": "Difelikefalin acetate",
+      "state": 0,
+      "label_v2": "no-dili-concern",
+      "all_candidate_strict_cases": 48,
+      "raw_probability_state_0": 0.5124382900035515,
+      "raw_probability_state_1": 0.3859303659920709,
+      "raw_probability_state_2": 0.1016313440043776
+    }
+  ],
+  "states": {
+    "0": {
+      "frozen": 98,
+      "added": 2
+    },
+    "1": {
+      "frozen": 118,
+      "added": 0
+    },
+    "2": {
+      "frozen": 48,
+      "added": 0
+    }
+  },
+  "delong": "Paired test on the overlapping observed outcomes only if conditional predictions differ; when predictions are identical on shared drugs, paired DeLong is inapplicable to the expanded vs frozen contrast"
+}

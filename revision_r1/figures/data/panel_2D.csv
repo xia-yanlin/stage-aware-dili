@@ -1,0 +1,4 @@
+model,rps,model_label
+legacy_rate_then_count,0.1818367031836438,M1  Minimal two-stage
+continuation_catboost_full,0.1605884825224921,M2  Two-stage CatBoost
+catboost_full_d5,0.1557310773379034,M3  Direct three-state CatBoost

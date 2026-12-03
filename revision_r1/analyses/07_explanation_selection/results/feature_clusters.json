@@ -1,0 +1,385 @@
+{
+  "method": "average linkage on 1-abs(Spearman rho), cut at 0.2; undefined correlations set 0 off diagonal",
+  "clusters": {
+    "0": [
+      "recent4_dili_slope"
+    ],
+    "1": [
+      "recent4_rate_slope"
+    ],
+    "2": [
+      "recent4_total_slope"
+    ],
+    "3": [
+      "elderly_fraction_dili",
+      "mean_age_known_dili"
+    ],
+    "4": [
+      "elderly_fraction_all",
+      "mean_age_known_all"
+    ],
+    "5": [
+      "pediatric_fraction_all"
+    ],
+    "6": [
+      "female_fraction_known_all"
+    ],
+    "7": [
+      "female_fraction_known_dili"
+    ],
+    "8": [
+      "context_recent16_death_fraction_all",
+      "context_recent8_death_fraction_all",
+      "death_fraction_all"
+    ],
+    "9": [
+      "death_fraction_dili"
+    ],
+    "10": [
+      "severe_dili_fraction"
+    ],
+    "11": [
+      "context_recent16_life_threat_fraction_all",
+      "context_recent8_life_threat_fraction_all"
+    ],
+    "12": [
+      "life_threat_fraction_all"
+    ],
+    "13": [
+      "consumer_fraction_all",
+      "context_recent16_consumer_fraction_all",
+      "context_recent8_consumer_fraction_all"
+    ],
+    "14": [
+      "context_recent16_hcp_fraction_all",
+      "context_recent8_hcp_fraction_all"
+    ],
+    "15": [
+      "hcp_fraction_all"
+    ],
+    "16": [
+      "context_recent16_us_fraction_all",
+      "context_recent8_us_fraction_all"
+    ],
+    "17": [
+      "us_fraction_all"
+    ],
+    "18": [
+      "context_recent16_completeness_all",
+      "context_recent8_completeness_all"
+    ],
+    "19": [
+      "age_known_fraction_all"
+    ],
+    "20": [
+      "mean_completeness_all"
+    ],
+    "21": [
+      "context_recent16_hospital_fraction_all",
+      "context_recent8_hospital_fraction_all"
+    ],
+    "22": [
+      "hospital_fraction_all"
+    ],
+    "23": [
+      "context_recent16_serious_fraction_all",
+      "context_recent8_serious_fraction_all"
+    ],
+    "24": [
+      "serious_fraction_all"
+    ],
+    "25": [
+      "outcome_known_fraction_all"
+    ],
+    "26": [
+      "sex_known_fraction_all"
+    ],
+    "27": [
+      "acute_focused_dili_fraction"
+    ],
+    "28": [
+      "explicit_dili_fraction"
+    ],
+    "29": [
+      "hospital_fraction_dili"
+    ],
+    "30": [
+      "serious_fraction_dili"
+    ],
+    "31": [
+      "outcome_known_fraction_dili"
+    ],
+    "32": [
+      "age_known_fraction_dili"
+    ],
+    "33": [
+      "mean_completeness_dili"
+    ],
+    "34": [
+      "sex_known_fraction_dili"
+    ],
+    "35": [
+      "country_known_fraction_dili"
+    ],
+    "36": [
+      "quarters_since_first_dili"
+    ],
+    "37": [
+      "hepatic_top_term_share"
+    ],
+    "38": [
+      "max_quarter_dili_share"
+    ],
+    "39": [
+      "selected_version_dili_fraction"
+    ],
+    "40": [
+      "reporter_known_fraction_dili"
+    ],
+    "41": [
+      "hcp_fraction_dili"
+    ],
+    "42": [
+      "active_history_quarters",
+      "quarters_since_first_ps"
+    ],
+    "43": [
+      "country_known_fraction_all"
+    ],
+    "44": [
+      "cv_quarterly_total_active",
+      "max_quarter_total_share"
+    ],
+    "45": [
+      "reporter_known_fraction_all"
+    ],
+    "46": [
+      "recent4_dili_growth",
+      "recent8_dili_slope"
+    ],
+    "47": [
+      "recent4_rate_change"
+    ],
+    "48": [
+      "recent8_rate_slope"
+    ],
+    "49": [
+      "recent16_dili_slope",
+      "recent8_dili_growth"
+    ],
+    "50": [
+      "recent12_dili_slope"
+    ],
+    "51": [
+      "recent16_rate_slope"
+    ],
+    "52": [
+      "recent8_rate_change"
+    ],
+    "53": [
+      "recent12_rate_slope"
+    ],
+    "54": [
+      "recent12_pt_breadth_mean",
+      "recent16_pt_breadth_mean",
+      "recent8_pt_breadth_mean"
+    ],
+    "55": [
+      "previous4_log_rate",
+      "recent12_log_rate",
+      "recent16_log_rate",
+      "recent8_log_rate"
+    ],
+    "56": [
+      "ic025",
+      "ic_expected",
+      "log_observed_expected_shrunk",
+      "log_prr_haldane",
+      "log_ror_haldane",
+      "log_ror_lower95",
+      "raw_dili_log_rate"
+    ],
+    "57": [
+      "previous12_log_rate",
+      "previous16_log_rate"
+    ],
+    "58": [
+      "previous8_log_rate"
+    ],
+    "59": [
+      "recent4_log_rate"
+    ],
+    "60": [
+      "context_recent16_hcp_fraction_dili",
+      "context_recent8_hcp_fraction_dili"
+    ],
+    "61": [
+      "context_recent16_completeness_dili"
+    ],
+    "62": [
+      "context_recent8_completeness_dili"
+    ],
+    "63": [
+      "context_recent8_hospital_fraction_dili",
+      "context_recent8_serious_fraction_dili"
+    ],
+    "64": [
+      "context_recent16_hospital_fraction_dili",
+      "context_recent16_serious_fraction_dili"
+    ],
+    "65": [
+      "context_recent16_life_threat_fraction_dili",
+      "context_recent8_life_threat_fraction_dili"
+    ],
+    "66": [
+      "life_threat_fraction_dili"
+    ],
+    "67": [
+      "context_recent16_consumer_fraction_dili",
+      "context_recent8_consumer_fraction_dili"
+    ],
+    "68": [
+      "consumer_fraction_dili"
+    ],
+    "69": [
+      "context_recent16_us_fraction_dili",
+      "context_recent8_us_fraction_dili",
+      "us_fraction_dili"
+    ],
+    "70": [
+      "context_recent16_death_fraction_dili",
+      "context_recent8_death_fraction_dili"
+    ],
+    "71": [
+      "recent12_active_fraction",
+      "recent16_active_fraction",
+      "recent4_active_fraction",
+      "recent8_active_fraction"
+    ],
+    "72": [
+      "ps_active_fraction_history"
+    ],
+    "73": [
+      "mean_hepatic_pt_breadth",
+      "quarterly_hepatic_pt_diversity",
+      "version_dili_ps_cases"
+    ],
+    "74": [
+      "context_recent16_log_cases",
+      "context_recent8_log_cases",
+      "log_total_cases",
+      "mean_quarterly_total_active",
+      "recent12_log_total",
+      "recent12_version_log_total",
+      "recent16_log_total",
+      "recent16_version_log_total",
+      "recent4_log_total",
+      "recent4_version_log_total",
+      "recent8_log_total",
+      "recent8_version_log_total",
+      "version_total_ps_cases"
+    ],
+    "75": [
+      "acute_focused_dili_cases",
+      "context_recent16_log_dili",
+      "context_recent8_log_dili",
+      "dili_active_fraction_history",
+      "explicit_dili_cases",
+      "hepatic_distinct_pt",
+      "hepatic_term_case_mentions",
+      "hepatic_term_effective_diversity",
+      "hepatic_term_entropy",
+      "hepatic_term_hhi",
+      "log_observed_dili",
+      "quarters_since_last_dili",
+      "recent12_dili_active_fraction",
+      "recent12_log_dili",
+      "recent12_pt_diversity_mean",
+      "recent12_version_log_dili",
+      "recent16_dili_active_fraction",
+      "recent16_log_dili",
+      "recent16_pt_diversity_mean",
+      "recent16_version_log_dili",
+      "recent4_dili_active_fraction",
+      "recent4_log_dili",
+      "recent4_pt_diversity_mean",
+      "recent4_version_log_dili",
+      "recent8_dili_active_fraction",
+      "recent8_log_dili",
+      "recent8_pt_diversity_mean",
+      "recent8_version_log_dili",
+      "severe_dili_cases",
+      "total_dili_cases"
+    ],
+    "76": [
+      "recent4_dili_burst",
+      "recent4_dili_share",
+      "recent4_pt_breadth_mean"
+    ],
+    "77": [
+      "recent12_dili_burst",
+      "recent16_dili_burst",
+      "recent8_dili_burst"
+    ],
+    "78": [
+      "recent12_dili_share",
+      "recent16_dili_share",
+      "recent8_dili_share"
+    ],
+    "79": [
+      "pediatric_fraction_dili"
+    ],
+    "80": [
+      "recent12_total_burst",
+      "recent16_total_burst",
+      "recent4_total_burst",
+      "recent8_total_burst"
+    ],
+    "81": [
+      "recent12_total_zshift",
+      "recent12_volume_share",
+      "recent16_total_zshift",
+      "recent16_volume_growth",
+      "recent16_volume_share",
+      "recent4_total_zshift",
+      "recent4_volume_share",
+      "recent8_total_zshift",
+      "recent8_volume_share"
+    ],
+    "82": [
+      "recent12_volume_growth"
+    ],
+    "83": [
+      "recent4_volume_growth",
+      "recent8_total_slope"
+    ],
+    "84": [
+      "recent12_total_slope",
+      "recent16_total_slope",
+      "recent8_volume_growth"
+    ],
+    "85": [
+      "recent12_rate_change"
+    ],
+    "86": [
+      "recent16_rate_change"
+    ],
+    "87": [
+      "recent12_dili_zshift",
+      "recent16_dili_zshift",
+      "recent8_dili_zshift"
+    ],
+    "88": [
+      "recent16_dili_growth"
+    ],
+    "89": [
+      "recent4_dili_zshift"
+    ],
+    "90": [
+      "recent12_dili_growth"
+    ],
+    "91": [
+      "selected_version_total_fraction"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "checks": {
+    "metric_formulas_crosschecked": true,
+    "cohorts_disjoint": true,
+    "all_features_permuted": true,
+    "cluster_partition": true,
+    "original_single_reproduced": true,
+    "permutation_intervals_ordered": true,
+    "shap_all_features": true,
+    "shap_top10_each_sign": true,
+    "shap_six_drugs_twenty_features": true,
+    "shap_signed_group_agreement": true,
+    "all_twenty_candidates": true,
+    "selection_frequencies_sum_one": true,
+    "selection_nonnegative": true,
+    "l1_target_predictions.parquet_valid": true,
+    "l1_source_oof_predictions.parquet_valid": true,
+    "reduced_target_predictions.parquet_valid": true,
+    "nested_cv_coverage": true,
+    "one_C_per_outer_fold": true,
+    "resumed_inner_scores_preserved": true,
+    "five_held_out_predictions_per_drug": true,
+    "final_l1_prediction_replay": true,
+    "final_l1_penalty": true,
+    "metrics_complete": true,
+    "metric_intervals_ordered": true,
+    "locked_target_rps": true
+  }
+}

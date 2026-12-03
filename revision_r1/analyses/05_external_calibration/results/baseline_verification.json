@@ -1,0 +1,50 @@
+{
+  "n": 264,
+  "state_counts": {
+    "0": 98,
+    "1": 118,
+    "2": 48
+  },
+  "rps": 0.1709543344885125,
+  "model": {
+    "top10_hits": 9.0,
+    "top10_precision": 0.9,
+    "top10_recall": 0.1875,
+    "top20_hits": 16.0,
+    "top20_precision": 0.8,
+    "top20_recall": 0.3333333333333333,
+    "top40_hits": 27.0,
+    "top40_precision": 0.675,
+    "top40_recall": 0.5625,
+    "k50": 35.0,
+    "work_reduction": 0.8674242424242424
+  },
+  "case_count": {
+    "top10_hits": 6.0,
+    "top10_precision": 0.6,
+    "top10_recall": 0.125,
+    "top20_hits": 13.0,
+    "top20_precision": 0.65,
+    "top20_recall": 0.2708333333333333,
+    "top40_hits": 25.0,
+    "top40_precision": 0.625,
+    "top40_recall": 0.5208333333333334,
+    "k50": 37.0,
+    "work_reduction": 0.8598484848484849
+  },
+  "ic025": {
+    "top10_hits": 3.0,
+    "top10_precision": 0.3,
+    "top10_recall": 0.0625,
+    "top20_hits": 7.0,
+    "top20_precision": 0.35,
+    "top20_recall": 0.14583333333333334,
+    "top40_hits": 12.0,
+    "top40_precision": 0.3,
+    "top40_recall": 0.25,
+    "k50": 82.0,
+    "work_reduction": 0.6893939393939394
+  },
+  "native_model_max_gap": 2.220446049250313e-16,
+  "all_pass": true
+}

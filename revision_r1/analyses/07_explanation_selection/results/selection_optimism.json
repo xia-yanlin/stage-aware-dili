@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "candidate_count": 20,
+  "drug_count": 812,
+  "bootstrap_replicates": 2000,
+  "seed": 20261126,
+  "definition": "mean(original-sample RPS of bootstrap-selected candidate - original-sample minimum RPS), per user definition",
+  "original_best_model": "catboost_full_d5",
+  "original_best_rps": 0.15573107733790345,
+  "optimism_as_requested": 0.0004328496058348997,
+  "bootstrap_regret_q025": 0.0,
+  "bootstrap_regret_q975": 0.0016496674174868442,
+  "monte_carlo_standard_error_of_mean": 1.4263548981209291e-05,
+  "locked_rank_first_fraction": 0.415,
+  "limitation": "Fixed averaged OOF predictions are bootstrapped without refitting. User-defined quantity is selection regret; percentile range is the bootstrap regret distribution, not a confidence interval for its mean or an independently validated generalization correction."
+}

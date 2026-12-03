@@ -1,0 +1,829 @@
+{
+  "baseline": {
+    "n": 264,
+    "expected_rps": 0.1709543344885125,
+    "tolerance": 1e-09,
+    "rps": 0.1709543344885125,
+    "top40_state2": 27,
+    "native_runs": 5,
+    "native_max_abs_gap": 2.220446049250313e-16,
+    "f4_rps": 0.1720827191016897,
+    "f4_top40_state2": 26,
+    "f4_removed_columns": [
+      "context_recent16_death_fraction_all",
+      "context_recent16_death_fraction_dili",
+      "context_recent16_hospital_fraction_all",
+      "context_recent16_hospital_fraction_dili",
+      "context_recent16_life_threat_fraction_all",
+      "context_recent16_life_threat_fraction_dili",
+      "context_recent16_serious_fraction_all",
+      "context_recent16_serious_fraction_dili",
+      "context_recent8_death_fraction_all",
+      "context_recent8_death_fraction_dili",
+      "context_recent8_hospital_fraction_all",
+      "context_recent8_hospital_fraction_dili",
+      "context_recent8_life_threat_fraction_all",
+      "context_recent8_life_threat_fraction_dili",
+      "context_recent8_serious_fraction_all",
+      "context_recent8_serious_fraction_dili",
+      "death_fraction_all",
+      "death_fraction_dili",
+      "hospital_fraction_all",
+      "hospital_fraction_dili",
+      "life_threat_fraction_all",
+      "life_threat_fraction_dili",
+      "serious_fraction_all",
+      "serious_fraction_dili"
+    ]
+  },
+  "reconciliation": {
+    "source": {
+      "excluded_noncohort_replay": {
+        "drugs": 124,
+        "drug_case_pairs": 908,
+        "hepatic_drug_case_pairs": 36
+      },
+      "background_expected": {
+        "N": 6149003,
+        "E": 97734
+      },
+      "background_by_subset": {
+        "serious": {
+          "N": 2289760,
+          "E": 66747
+        },
+        "non_serious": {
+          "N": 3859243,
+          "E": 30987
+        },
+        "non_serious_coded": {
+          "N": 1504011,
+          "E": 26873
+        }
+      },
+      "background_abs_delta": {
+        "N": 0,
+        "E": 0
+      },
+      "max_per_drug_total_abs_delta": 0,
+      "max_per_drug_hepatic_abs_delta": 0,
+      "max_quarterly_context_abs_delta": {
+        "n_cases": 0.0,
+        "n_dili": 0.0,
+        "serious": 0.0,
+        "death": 0.0,
+        "hospital": 0.0,
+        "life_threat": 0.0,
+        "disability": 0.0,
+        "congenital": 0.0,
+        "hcp": 0.0,
+        "consumer": 0.0,
+        "reporter_known": 0.0,
+        "country_known": 0.0,
+        "us": 0.0,
+        "sex_known": 0.0,
+        "female": 0.0,
+        "age_known": 0.0,
+        "age_sum": 2.3283064365386963e-10,
+        "pediatric": 0.0,
+        "elderly": 0.0,
+        "outcome_known": 0.0,
+        "completeness_sum": 0.0,
+        "dili_serious": 0.0,
+        "dili_death": 0.0,
+        "dili_hospital": 0.0,
+        "dili_life_threat": 0.0,
+        "dili_hcp": 0.0,
+        "dili_consumer": 0.0,
+        "dili_reporter_known": 0.0,
+        "dili_country_known": 0.0,
+        "dili_us": 0.0,
+        "dili_sex_known": 0.0,
+        "dili_female": 0.0,
+        "dili_age_known": 0.0,
+        "dili_age_sum": 4.547473508864641e-13,
+        "dili_pediatric": 0.0,
+        "dili_elderly": 0.0,
+        "dili_outcome_known": 0.0,
+        "dili_completeness_sum": 0.0
+      },
+      "subset_counts": {
+        "serious": 761,
+        "non_serious": 752,
+        "non_serious_coded": 717
+      },
+      "both_ge20": 728
+    },
+    "target": {
+      "excluded_noncohort_replay": {
+        "drugs": 18,
+        "drug_case_pairs": 207,
+        "hepatic_drug_case_pairs": 1
+      },
+      "background_expected": {
+        "N": 16009793,
+        "E": 253600
+      },
+      "background_by_subset": {
+        "serious": {
+          "N": 5152854,
+          "E": 146959
+        },
+        "non_serious": {
+          "N": 10856939,
+          "E": 106641
+        },
+        "non_serious_coded": {
+          "N": 4205301,
+          "E": 96634
+        }
+      },
+      "background_abs_delta": {
+        "N": 0,
+        "E": 0
+      },
+      "max_per_drug_total_abs_delta": 0,
+      "max_per_drug_hepatic_abs_delta": 0,
+      "max_quarterly_context_abs_delta": {
+        "n_cases": 0.0,
+        "n_dili": 0.0,
+        "serious": 0.0,
+        "death": 0.0,
+        "hospital": 0.0,
+        "life_threat": 0.0,
+        "disability": 0.0,
+        "congenital": 0.0,
+        "hcp": 0.0,
+        "consumer": 0.0,
+        "reporter_known": 0.0,
+        "country_known": 0.0,
+        "us": 0.0,
+        "sex_known": 0.0,
+        "female": 0.0,
+        "age_known": 0.0,
+        "age_sum": 5.820766091346741e-11,
+        "pediatric": 0.0,
+        "elderly": 0.0,
+        "outcome_known": 0.0,
+        "completeness_sum": 0.0,
+        "dili_serious": 0.0,
+        "dili_death": 0.0,
+        "dili_hospital": 0.0,
+        "dili_life_threat": 0.0,
+        "dili_hcp": 0.0,
+        "dili_consumer": 0.0,
+        "dili_reporter_known": 0.0,
+        "dili_country_known": 0.0,
+        "dili_us": 0.0,
+        "dili_sex_known": 0.0,
+        "dili_female": 0.0,
+        "dili_age_known": 0.0,
+        "dili_age_sum": 1.1368683772161603e-13,
+        "dili_pediatric": 0.0,
+        "dili_elderly": 0.0,
+        "dili_outcome_known": 0.0,
+        "dili_completeness_sum": 0.0
+      },
+      "subset_counts": {
+        "serious": 235,
+        "non_serious": 259,
+        "non_serious_coded": 222
+      },
+      "both_ge20": 231
+    }
+  },
+  "feature_details": {
+    "serious": {
+      "source_smoothing_prior": 0.030229897563211115,
+      "constant_columns": {
+        "source": [
+          "context_recent16_serious_fraction_all",
+          "context_recent8_serious_fraction_all",
+          "selected_version_total_fraction"
+        ],
+        "target": [
+          "context_recent16_serious_fraction_all",
+          "context_recent8_serious_fraction_all",
+          "selected_version_total_fraction"
+        ]
+      },
+      "numerically_constant_at_1e_12": {
+        "source": [
+          "outcome_known_fraction_all",
+          "serious_fraction_all"
+        ],
+        "target": [
+          "outcome_known_fraction_all",
+          "serious_fraction_all"
+        ]
+      }
+    },
+    "non_serious": {
+      "source_smoothing_prior": 0.00862857407167714,
+      "constant_columns": {
+        "source": [
+          "context_recent16_death_fraction_all",
+          "context_recent16_death_fraction_dili",
+          "context_recent16_hospital_fraction_all",
+          "context_recent16_hospital_fraction_dili",
+          "context_recent16_life_threat_fraction_all",
+          "context_recent16_life_threat_fraction_dili",
+          "context_recent16_serious_fraction_all",
+          "context_recent16_serious_fraction_dili",
+          "context_recent8_death_fraction_all",
+          "context_recent8_death_fraction_dili",
+          "context_recent8_hospital_fraction_all",
+          "context_recent8_hospital_fraction_dili",
+          "context_recent8_life_threat_fraction_all",
+          "context_recent8_life_threat_fraction_dili",
+          "context_recent8_serious_fraction_all",
+          "context_recent8_serious_fraction_dili",
+          "death_fraction_all",
+          "death_fraction_dili",
+          "hospital_fraction_all",
+          "hospital_fraction_dili",
+          "life_threat_fraction_all",
+          "life_threat_fraction_dili",
+          "selected_version_total_fraction",
+          "serious_fraction_all",
+          "serious_fraction_dili"
+        ],
+        "target": [
+          "context_recent16_death_fraction_all",
+          "context_recent16_death_fraction_dili",
+          "context_recent16_hospital_fraction_all",
+          "context_recent16_hospital_fraction_dili",
+          "context_recent16_life_threat_fraction_all",
+          "context_recent16_life_threat_fraction_dili",
+          "context_recent16_serious_fraction_all",
+          "context_recent16_serious_fraction_dili",
+          "context_recent8_death_fraction_all",
+          "context_recent8_death_fraction_dili",
+          "context_recent8_hospital_fraction_all",
+          "context_recent8_hospital_fraction_dili",
+          "context_recent8_life_threat_fraction_all",
+          "context_recent8_life_threat_fraction_dili",
+          "context_recent8_serious_fraction_all",
+          "context_recent8_serious_fraction_dili",
+          "death_fraction_all",
+          "death_fraction_dili",
+          "hospital_fraction_all",
+          "hospital_fraction_dili",
+          "life_threat_fraction_all",
+          "life_threat_fraction_dili",
+          "selected_version_total_fraction",
+          "serious_fraction_all",
+          "serious_fraction_dili"
+        ]
+      },
+      "numerically_constant_at_1e_12": {
+        "source": [],
+        "target": []
+      }
+    },
+    "non_serious_coded": {
+      "source_smoothing_prior": 0.01877432461400193,
+      "constant_columns": {
+        "source": [
+          "context_recent16_death_fraction_all",
+          "context_recent16_death_fraction_dili",
+          "context_recent16_hospital_fraction_all",
+          "context_recent16_hospital_fraction_dili",
+          "context_recent16_life_threat_fraction_all",
+          "context_recent16_life_threat_fraction_dili",
+          "context_recent16_serious_fraction_all",
+          "context_recent16_serious_fraction_dili",
+          "context_recent8_death_fraction_all",
+          "context_recent8_death_fraction_dili",
+          "context_recent8_hospital_fraction_all",
+          "context_recent8_hospital_fraction_dili",
+          "context_recent8_life_threat_fraction_all",
+          "context_recent8_life_threat_fraction_dili",
+          "context_recent8_serious_fraction_all",
+          "context_recent8_serious_fraction_dili",
+          "death_fraction_all",
+          "death_fraction_dili",
+          "hospital_fraction_all",
+          "hospital_fraction_dili",
+          "life_threat_fraction_all",
+          "life_threat_fraction_dili",
+          "selected_version_total_fraction",
+          "serious_fraction_all",
+          "serious_fraction_dili"
+        ],
+        "target": [
+          "context_recent16_death_fraction_all",
+          "context_recent16_death_fraction_dili",
+          "context_recent16_hospital_fraction_all",
+          "context_recent16_hospital_fraction_dili",
+          "context_recent16_life_threat_fraction_all",
+          "context_recent16_life_threat_fraction_dili",
+          "context_recent16_serious_fraction_all",
+          "context_recent16_serious_fraction_dili",
+          "context_recent8_death_fraction_all",
+          "context_recent8_death_fraction_dili",
+          "context_recent8_hospital_fraction_all",
+          "context_recent8_hospital_fraction_dili",
+          "context_recent8_life_threat_fraction_all",
+          "context_recent8_life_threat_fraction_dili",
+          "context_recent8_serious_fraction_all",
+          "context_recent8_serious_fraction_dili",
+          "death_fraction_all",
+          "death_fraction_dili",
+          "hospital_fraction_all",
+          "hospital_fraction_dili",
+          "life_threat_fraction_all",
+          "life_threat_fraction_dili",
+          "selected_version_total_fraction",
+          "serious_fraction_all",
+          "serious_fraction_dili"
+        ]
+      },
+      "numerically_constant_at_1e_12": {
+        "source": [
+          "outcome_known_fraction_all"
+        ],
+        "target": [
+          "outcome_known_fraction_all"
+        ]
+      }
+    }
+  },
+  "EM_T1": {
+    "common231": {
+      "full_report_F0": {
+        "estimated_prior": [
+          0.42113422303241327,
+          0.24115067001177778,
+          0.337715106955809
+        ],
+        "iterations": 80,
+        "convergence_delta": 9.340758722053977e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "serious_locked_F0": {
+        "estimated_prior": [
+          0.3485039822242855,
+          0.48524330353101175,
+          0.16625271424470273
+        ],
+        "iterations": 92,
+        "convergence_delta": 8.549860819329069e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "serious_retrained_196": {
+        "estimated_prior": [
+          0.46928974453213684,
+          0.2640973693092852,
+          0.26661288615857787
+        ],
+        "iterations": 74,
+        "convergence_delta": 7.828743209259414e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "serious_retrained_172": {
+        "estimated_prior": [
+          0.5289028598818065,
+          0.21835037288311318,
+          0.2527467672350802
+        ],
+        "iterations": 63,
+        "convergence_delta": 7.934181089908066e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "serious_case_count": {
+        "estimated_prior": [
+          0.3013064925401044,
+          0.23051521980062786,
+          0.4681782876592678
+        ],
+        "iterations": 95,
+        "convergence_delta": 9.984477133961889e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "serious_IC025": {
+        "estimated_prior": [
+          0.4293516404215542,
+          0.23991861277208684,
+          0.33072974680635897
+        ],
+        "iterations": 93,
+        "convergence_delta": 9.166578607278097e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "non_serious_locked_F0": {
+        "estimated_prior": [
+          0.5081951715009834,
+          0.22039523156830376,
+          0.27140959693071276
+        ],
+        "iterations": 67,
+        "convergence_delta": 9.580319870750031e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "non_serious_retrained_196": {
+        "estimated_prior": [
+          0.3775707825398577,
+          0.23275759609106667,
+          0.38967162136907557
+        ],
+        "iterations": 83,
+        "convergence_delta": 8.386599748000378e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      },
+      "non_serious_retrained_172": {
+        "estimated_prior": [
+          0.3775707825398577,
+          0.23275759609106667,
+          0.38967162136907557
+        ],
+        "iterations": 83,
+        "convergence_delta": 8.386599748000378e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      },
+      "non_serious_case_count": {
+        "estimated_prior": [
+          0.1790659249438302,
+          0.18090950818243487,
+          0.640024566873735
+        ],
+        "iterations": 63,
+        "convergence_delta": 9.440273562866253e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      },
+      "non_serious_IC025": {
+        "estimated_prior": [
+          0.3318553609590739,
+          0.22522984705538546,
+          0.4429147919855406
+        ],
+        "iterations": 84,
+        "convergence_delta": 9.199280226468431e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      }
+    },
+    "serious_ge20": {
+      "full_report_F0": {
+        "estimated_prior": [
+          0.4274277322192043,
+          0.24154701994340388,
+          0.33102524783739184
+        ],
+        "iterations": 79,
+        "convergence_delta": 9.758571728468723e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "serious_locked_F0": {
+        "estimated_prior": [
+          0.3552993225133173,
+          0.4813081839838457,
+          0.16339249350283702
+        ],
+        "iterations": 91,
+        "convergence_delta": 8.474665413871207e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "serious_retrained_196": {
+        "estimated_prior": [
+          0.47206343294367326,
+          0.2661926372648167,
+          0.26174392979151007
+        ],
+        "iterations": 74,
+        "convergence_delta": 9.477291174064817e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "serious_retrained_172": {
+        "estimated_prior": [
+          0.5314592282036906,
+          0.2205546744555867,
+          0.24798609734072252
+        ],
+        "iterations": 63,
+        "convergence_delta": 8.805633999742213e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "serious_case_count": {
+        "estimated_prior": [
+          0.31239816204114007,
+          0.23026672933712874,
+          0.4573351086217311
+        ],
+        "iterations": 100,
+        "convergence_delta": 8.909209481267055e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      },
+      "serious_IC025": {
+        "estimated_prior": [
+          0.4366949953056675,
+          0.23867551760968117,
+          0.32462948708465134
+        ],
+        "iterations": 93,
+        "convergence_delta": 8.513248439534493e-11,
+        "source_prior": [
+          0.240473061760841,
+          0.21156373193166886,
+          0.5479632063074902
+        ]
+      }
+    },
+    "non_serious_ge20": {
+      "full_report_F0": {
+        "estimated_prior": [
+          0.4627776323336731,
+          0.24455741296992142,
+          0.2926649546964055
+        ],
+        "iterations": 77,
+        "convergence_delta": 9.930306577032866e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "non_serious_locked_F0": {
+        "estimated_prior": [
+          0.5380050749544826,
+          0.2277032890335462,
+          0.23429163601197117
+        ],
+        "iterations": 66,
+        "convergence_delta": 8.888986768873508e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "non_serious_retrained_196": {
+        "estimated_prior": [
+          0.42357345073317126,
+          0.2358283378882937,
+          0.340598211378535
+        ],
+        "iterations": 82,
+        "convergence_delta": 9.700068526186101e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      },
+      "non_serious_retrained_172": {
+        "estimated_prior": [
+          0.42357345073317126,
+          0.2358283378882937,
+          0.340598211378535
+        ],
+        "iterations": 82,
+        "convergence_delta": 9.700068526186101e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      },
+      "non_serious_case_count": {
+        "estimated_prior": [
+          0.23090397284605305,
+          0.19963781541868428,
+          0.5694582117352627
+        ],
+        "iterations": 79,
+        "convergence_delta": 8.766348758015852e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      },
+      "non_serious_IC025": {
+        "estimated_prior": [
+          0.3696723559127248,
+          0.23033399814096223,
+          0.39999364594631304
+        ],
+        "iterations": 92,
+        "convergence_delta": 8.660613892708113e-11,
+        "source_prior": [
+          0.24601063829787234,
+          0.20877659574468085,
+          0.5452127659574468
+        ]
+      }
+    },
+    "non_serious_coded_ge20": {
+      "full_report_F0": {
+        "estimated_prior": [
+          0.40964109479868804,
+          0.2351915677433738,
+          0.3551673374579382
+        ],
+        "iterations": 79,
+        "convergence_delta": 8.127329365059666e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "non_serious_coded_locked_F0": {
+        "estimated_prior": [
+          0.4223780665869756,
+          0.3284737814371829,
+          0.2491481519758415
+        ],
+        "iterations": 89,
+        "convergence_delta": 8.655148819869396e-11,
+        "source_prior": [
+          0.25738916256157635,
+          0.21551724137931033,
+          0.5270935960591133
+        ]
+      },
+      "non_serious_coded_retrained_196": {
+        "estimated_prior": [
+          0.3393541125633366,
+          0.3235007922117568,
+          0.33714509522490665
+        ],
+        "iterations": 93,
+        "convergence_delta": 8.55055470871946e-11,
+        "source_prior": [
+          0.2384937238493724,
+          0.20502092050209206,
+          0.5564853556485355
+        ]
+      },
+      "non_serious_coded_retrained_172": {
+        "estimated_prior": [
+          0.3393541125633366,
+          0.3235007922117568,
+          0.33714509522490665
+        ],
+        "iterations": 93,
+        "convergence_delta": 8.55055470871946e-11,
+        "source_prior": [
+          0.2384937238493724,
+          0.20502092050209206,
+          0.5564853556485355
+        ]
+      },
+      "non_serious_coded_case_count": {
+        "estimated_prior": [
+          0.19645400294023027,
+          0.1850854017210946,
+          0.618460595338675
+        ],
+        "iterations": 60,
+        "convergence_delta": 8.135370155315513e-11,
+        "source_prior": [
+          0.2384937238493724,
+          0.20502092050209206,
+          0.5564853556485355
+        ]
+      },
+      "non_serious_coded_IC025": {
+        "estimated_prior": [
+          0.231988374216627,
+          0.2131495232360871,
+          0.554862102547286
+        ],
+        "iterations": 83,
+        "convergence_delta": 9.252745791776817e-11,
+        "source_prior": [
+          0.2384937238493724,
+          0.20502092050209206,
+          0.5564853556485355
+        ]
+      }
+    }
+  },
+  "counts": {
+    "common231": {
+      "n": 231,
+      "states": [
+        79,
+        104,
+        48
+      ]
+    },
+    "serious_ge20": {
+      "n": 235,
+      "states": [
+        81,
+        106,
+        48
+      ]
+    },
+    "non_serious_ge20": {
+      "n": 259,
+      "states": [
+        95,
+        116,
+        48
+      ]
+    },
+    "non_serious_coded_ge20": {
+      "n": 222,
+      "states": [
+        75,
+        99,
+        48
+      ]
+    }
+  },
+  "protocol": {
+    "cv": {
+      "folds": 5,
+      "repeats": 1,
+      "split_seed": 20260826,
+      "fit_seeds": [
+        20271826,
+        20271827,
+        20271828,
+        20271829,
+        20271830
+      ]
+    },
+    "bootstrap": {
+      "strata": "observed class",
+      "paired": true,
+      "metric_draws": 2000,
+      "ranking_draws": 5000,
+      "seed": 20261201,
+      "interval": "percentile 95%"
+    },
+    "raw_baselines": "One scaled multinomial logit per score for RPS (log1p count or IC025); raw scores for discrimination and ranking",
+    "ranked_utility": "Expected hits under uniform tie breaking within tied score groups; K0.5 uses the first integer K with expected hits reaching half of State 2, rounded up",
+    "paired_auc": "Unadjusted two-sided DeLong p-values",
+    "bootstrap_em": "Conditional intervals with EM prior held fixed at the unlabeled population estimate",
+    "coded_sensitivity": "Complete matrices, retraining, OOF, frozen transfer and baselines"
+  }
+}

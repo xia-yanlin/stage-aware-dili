@@ -1,0 +1,2803 @@
+[
+  {
+    "quarter": "2004Q1",
+    "backgrounds": {
+      "source": [
+        [
+          18656,
+          29
+        ],
+        [
+          22298,
+          961
+        ],
+        [
+          9313,
+          179
+        ]
+      ],
+      "target": [
+        [
+          18650,
+          29
+        ],
+        [
+          22283,
+          960
+        ],
+        [
+          9300,
+          179
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.7387327999458648,
+      "pre_context_seconds": 1.0765544999740086,
+      "selected_pairs": 35635,
+      "demo_matches": 35635,
+      "outcome_rows": 0,
+      "reporter_rows": 39683
+    },
+    "seconds": 2.5680010999785736
+  },
+  {
+    "quarter": "2004Q2",
+    "backgrounds": {
+      "source": [
+        [
+          10533,
+          15
+        ],
+        [
+          22581,
+          886
+        ],
+        [
+          10981,
+          163
+        ]
+      ],
+      "target": [
+        [
+          10532,
+          15
+        ],
+        [
+          22563,
+          885
+        ],
+        [
+          10970,
+          163
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.6751268000225537,
+      "pre_context_seconds": 0.9959219000302255,
+      "selected_pairs": 30365,
+      "demo_matches": 30365,
+      "outcome_rows": 0,
+      "reporter_rows": 39571
+    },
+    "seconds": 2.2892354000359774
+  },
+  {
+    "quarter": "2004Q3",
+    "backgrounds": {
+      "source": [
+        [
+          19589,
+          24
+        ],
+        [
+          25932,
+          1085
+        ],
+        [
+          12506,
+          265
+        ]
+      ],
+      "target": [
+        [
+          19586,
+          24
+        ],
+        [
+          25914,
+          1084
+        ],
+        [
+          12500,
+          265
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.8455599999870174,
+      "pre_context_seconds": 1.3110254000057466,
+      "selected_pairs": 43172,
+      "demo_matches": 43172,
+      "outcome_rows": 0,
+      "reporter_rows": 48738
+    },
+    "seconds": 3.002362900006119
+  },
+  {
+    "quarter": "2004Q4",
+    "backgrounds": {
+      "source": [
+        [
+          12459,
+          16
+        ],
+        [
+          26060,
+          1010
+        ],
+        [
+          12114,
+          249
+        ]
+      ],
+      "target": [
+        [
+          12459,
+          16
+        ],
+        [
+          26040,
+          1010
+        ],
+        [
+          12106,
+          249
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.7645167000009678,
+      "pre_context_seconds": 1.110974500013981,
+      "selected_pairs": 34016,
+      "demo_matches": 34016,
+      "outcome_rows": 0,
+      "reporter_rows": 37092
+    },
+    "seconds": 2.5377837999840267
+  },
+  {
+    "quarter": "2005Q1",
+    "backgrounds": {
+      "source": [
+        [
+          13986,
+          60
+        ],
+        [
+          24875,
+          1056
+        ],
+        [
+          14222,
+          223
+        ]
+      ],
+      "target": [
+        [
+          13984,
+          60
+        ],
+        [
+          24851,
+          1054
+        ],
+        [
+          14209,
+          223
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.8116344000445679,
+      "pre_context_seconds": 1.2104980000294745,
+      "selected_pairs": 38413,
+      "demo_matches": 38413,
+      "outcome_rows": 0,
+      "reporter_rows": 35504
+    },
+    "seconds": 2.7805688999942504
+  },
+  {
+    "quarter": "2005Q2",
+    "backgrounds": {
+      "source": [
+        [
+          15250,
+          33
+        ],
+        [
+          25302,
+          970
+        ],
+        [
+          16920,
+          258
+        ]
+      ],
+      "target": [
+        [
+          15249,
+          33
+        ],
+        [
+          25280,
+          970
+        ],
+        [
+          16914,
+          257
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.9065014999941923,
+      "pre_context_seconds": 1.412125000031665,
+      "selected_pairs": 41822,
+      "demo_matches": 41822,
+      "outcome_rows": 0,
+      "reporter_rows": 45938
+    },
+    "seconds": 3.0587225999915972
+  },
+  {
+    "quarter": "2005Q3",
+    "backgrounds": {
+      "source": [
+        [
+          13562,
+          28
+        ],
+        [
+          29276,
+          1009
+        ],
+        [
+          15677,
+          243
+        ]
+      ],
+      "target": [
+        [
+          13562,
+          28
+        ],
+        [
+          29251,
+          1007
+        ],
+        [
+          15663,
+          243
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.8889303000178188,
+      "pre_context_seconds": 1.40841500001261,
+      "selected_pairs": 42954,
+      "demo_matches": 42954,
+      "outcome_rows": 0,
+      "reporter_rows": 43173
+    },
+    "seconds": 3.0877465999801643
+  },
+  {
+    "quarter": "2005Q4",
+    "backgrounds": {
+      "source": [
+        [
+          16322,
+          24
+        ],
+        [
+          29449,
+          1042
+        ],
+        [
+          17353,
+          319
+        ]
+      ],
+      "target": [
+        [
+          16319,
+          24
+        ],
+        [
+          29428,
+          1041
+        ],
+        [
+          17352,
+          318
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.9325609999941662,
+      "pre_context_seconds": 1.4369119000039063,
+      "selected_pairs": 37790,
+      "demo_matches": 37790,
+      "outcome_rows": 0,
+      "reporter_rows": 40811
+    },
+    "seconds": 3.0631060000159778
+  },
+  {
+    "quarter": "2006Q1",
+    "backgrounds": {
+      "source": [
+        [
+          13199,
+          31
+        ],
+        [
+          30618,
+          1057
+        ],
+        [
+          17735,
+          312
+        ]
+      ],
+      "target": [
+        [
+          13196,
+          31
+        ],
+        [
+          30578,
+          1051
+        ],
+        [
+          17726,
+          312
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.0776973000029102,
+      "pre_context_seconds": 1.5242509999661706,
+      "selected_pairs": 39177,
+      "demo_matches": 39177,
+      "outcome_rows": 0,
+      "reporter_rows": 35811
+    },
+    "seconds": 3.2508083999855444
+  },
+  {
+    "quarter": "2006Q2",
+    "backgrounds": {
+      "source": [
+        [
+          10969,
+          13
+        ],
+        [
+          30325,
+          1088
+        ],
+        [
+          16240,
+          317
+        ]
+      ],
+      "target": [
+        [
+          10968,
+          13
+        ],
+        [
+          30295,
+          1084
+        ],
+        [
+          16228,
+          317
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.0286679999553598,
+      "pre_context_seconds": 1.4584093999583274,
+      "selected_pairs": 34677,
+      "demo_matches": 34677,
+      "outcome_rows": 0,
+      "reporter_rows": 37123
+    },
+    "seconds": 3.032986100006383
+  },
+  {
+    "quarter": "2006Q3",
+    "backgrounds": {
+      "source": [
+        [
+          13378,
+          27
+        ],
+        [
+          23907,
+          943
+        ],
+        [
+          14543,
+          262
+        ]
+      ],
+      "target": [
+        [
+          13376,
+          27
+        ],
+        [
+          23869,
+          941
+        ],
+        [
+          14533,
+          262
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.8907478000037372,
+      "pre_context_seconds": 1.2655820000218228,
+      "selected_pairs": 35878,
+      "demo_matches": 35878,
+      "outcome_rows": 0,
+      "reporter_rows": 34946
+    },
+    "seconds": 2.822185700002592
+  },
+  {
+    "quarter": "2006Q4",
+    "backgrounds": {
+      "source": [
+        [
+          20281,
+          39
+        ],
+        [
+          25417,
+          952
+        ],
+        [
+          16365,
+          306
+        ]
+      ],
+      "target": [
+        [
+          20277,
+          39
+        ],
+        [
+          25372,
+          949
+        ],
+        [
+          16352,
+          306
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.0147029000218026,
+      "pre_context_seconds": 1.4553977000177838,
+      "selected_pairs": 42867,
+      "demo_matches": 42867,
+      "outcome_rows": 0,
+      "reporter_rows": 32956
+    },
+    "seconds": 3.2219226000015624
+  },
+  {
+    "quarter": "2007Q1",
+    "backgrounds": {
+      "source": [
+        [
+          17439,
+          23
+        ],
+        [
+          27760,
+          798
+        ],
+        [
+          19516,
+          292
+        ]
+      ],
+      "target": [
+        [
+          17435,
+          23
+        ],
+        [
+          27685,
+          793
+        ],
+        [
+          19485,
+          292
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.0326566000003368,
+      "pre_context_seconds": 1.5683824999723583,
+      "selected_pairs": 45216,
+      "demo_matches": 45216,
+      "outcome_rows": 0,
+      "reporter_rows": 29174
+    },
+    "seconds": 3.3056497999932617
+  },
+  {
+    "quarter": "2007Q2",
+    "backgrounds": {
+      "source": [
+        [
+          13126,
+          51
+        ],
+        [
+          26229,
+          877
+        ],
+        [
+          19757,
+          309
+        ]
+      ],
+      "target": [
+        [
+          13122,
+          51
+        ],
+        [
+          26099,
+          870
+        ],
+        [
+          19720,
+          308
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 0.9763203000184149,
+      "pre_context_seconds": 1.4489678000099957,
+      "selected_pairs": 42651,
+      "demo_matches": 42651,
+      "outcome_rows": 0,
+      "reporter_rows": 28736
+    },
+    "seconds": 3.179495999997016
+  },
+  {
+    "quarter": "2007Q3",
+    "backgrounds": {
+      "source": [
+        [
+          24226,
+          36
+        ],
+        [
+          28900,
+          765
+        ],
+        [
+          18074,
+          309
+        ]
+      ],
+      "target": [
+        [
+          24224,
+          36
+        ],
+        [
+          28839,
+          763
+        ],
+        [
+          18028,
+          308
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.130182299995795,
+      "pre_context_seconds": 1.6975063999998383,
+      "selected_pairs": 51950,
+      "demo_matches": 51950,
+      "outcome_rows": 0,
+      "reporter_rows": 24826
+    },
+    "seconds": 3.5562238999991678
+  },
+  {
+    "quarter": "2007Q4",
+    "backgrounds": {
+      "source": [
+        [
+          34213,
+          49
+        ],
+        [
+          26659,
+          822
+        ],
+        [
+          21119,
+          371
+        ]
+      ],
+      "target": [
+        [
+          34207,
+          49
+        ],
+        [
+          26574,
+          817
+        ],
+        [
+          21083,
+          370
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.2976881000213325,
+      "pre_context_seconds": 1.9126380999805406,
+      "selected_pairs": 59933,
+      "demo_matches": 59933,
+      "outcome_rows": 0,
+      "reporter_rows": 25296
+    },
+    "seconds": 3.9798545999801718
+  },
+  {
+    "quarter": "2008Q1",
+    "backgrounds": {
+      "source": [
+        [
+          23268,
+          45
+        ],
+        [
+          29704,
+          885
+        ],
+        [
+          19230,
+          311
+        ]
+      ],
+      "target": [
+        [
+          23266,
+          45
+        ],
+        [
+          29633,
+          879
+        ],
+        [
+          19190,
+          311
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.2156898999819532,
+      "pre_context_seconds": 1.7331206999951974,
+      "selected_pairs": 52200,
+      "demo_matches": 52200,
+      "outcome_rows": 0,
+      "reporter_rows": 24073
+    },
+    "seconds": 3.763688000035472
+  },
+  {
+    "quarter": "2008Q2",
+    "backgrounds": {
+      "source": [
+        [
+          24191,
+          50
+        ],
+        [
+          30441,
+          983
+        ],
+        [
+          20281,
+          423
+        ]
+      ],
+      "target": [
+        [
+          24186,
+          50
+        ],
+        [
+          30372,
+          979
+        ],
+        [
+          20230,
+          422
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.2596548000001349,
+      "pre_context_seconds": 1.7911858999868855,
+      "selected_pairs": 52410,
+      "demo_matches": 52410,
+      "outcome_rows": 0,
+      "reporter_rows": 22105
+    },
+    "seconds": 3.819441600004211
+  },
+  {
+    "quarter": "2008Q3",
+    "backgrounds": {
+      "source": [
+        [
+          23577,
+          76
+        ],
+        [
+          32235,
+          1178
+        ],
+        [
+          19551,
+          412
+        ]
+      ],
+      "target": [
+        [
+          23572,
+          76
+        ],
+        [
+          32145,
+          1172
+        ],
+        [
+          19492,
+          411
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.2845874999766238,
+      "pre_context_seconds": 1.8173035999643616,
+      "selected_pairs": 55186,
+      "demo_matches": 55186,
+      "outcome_rows": 0,
+      "reporter_rows": 24300
+    },
+    "seconds": 3.9272952000028454
+  },
+  {
+    "quarter": "2008Q4",
+    "backgrounds": {
+      "source": [
+        [
+          34594,
+          53
+        ],
+        [
+          30915,
+          1070
+        ],
+        [
+          21171,
+          401
+        ]
+      ],
+      "target": [
+        [
+          34576,
+          53
+        ],
+        [
+          30835,
+          1065
+        ],
+        [
+          21117,
+          401
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.8340045000077225,
+      "pre_context_seconds": 2.5133630000054836,
+      "selected_pairs": 65197,
+      "demo_matches": 65197,
+      "outcome_rows": 0,
+      "reporter_rows": 20570
+    },
+    "seconds": 4.771187799982727
+  },
+  {
+    "quarter": "2009Q1",
+    "backgrounds": {
+      "source": [
+        [
+          20711,
+          45
+        ],
+        [
+          32860,
+          1120
+        ],
+        [
+          21659,
+          379
+        ]
+      ],
+      "target": [
+        [
+          20705,
+          45
+        ],
+        [
+          32789,
+          1113
+        ],
+        [
+          21604,
+          379
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.691673900000751,
+      "pre_context_seconds": 2.3258771000546403,
+      "selected_pairs": 51848,
+      "demo_matches": 51848,
+      "outcome_rows": 0,
+      "reporter_rows": 18054
+    },
+    "seconds": 4.224168700049631
+  },
+  {
+    "quarter": "2009Q2",
+    "backgrounds": {
+      "source": [
+        [
+          18787,
+          30
+        ],
+        [
+          33895,
+          1137
+        ],
+        [
+          21729,
+          449
+        ]
+      ],
+      "target": [
+        [
+          18775,
+          30
+        ],
+        [
+          33794,
+          1133
+        ],
+        [
+          21652,
+          449
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.8295569999609143,
+      "pre_context_seconds": 2.4871675000176765,
+      "selected_pairs": 51033,
+      "demo_matches": 51033,
+      "outcome_rows": 0,
+      "reporter_rows": 17403
+    },
+    "seconds": 4.395813999988604
+  },
+  {
+    "quarter": "2009Q3",
+    "backgrounds": {
+      "source": [
+        [
+          30863,
+          78
+        ],
+        [
+          35441,
+          1177
+        ],
+        [
+          23460,
+          415
+        ]
+      ],
+      "target": [
+        [
+          30861,
+          78
+        ],
+        [
+          35315,
+          1175
+        ],
+        [
+          23386,
+          409
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.164017100003548,
+      "pre_context_seconds": 2.8132309000357054,
+      "selected_pairs": 67951,
+      "demo_matches": 67951,
+      "outcome_rows": 0,
+      "reporter_rows": 19975
+    },
+    "seconds": 5.3355956000159495
+  },
+  {
+    "quarter": "2009Q4",
+    "backgrounds": {
+      "source": [
+        [
+          32086,
+          103
+        ],
+        [
+          39632,
+          1324
+        ],
+        [
+          24137,
+          490
+        ]
+      ],
+      "target": [
+        [
+          32047,
+          103
+        ],
+        [
+          39510,
+          1323
+        ],
+        [
+          24047,
+          490
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.5214953999966383,
+      "pre_context_seconds": 3.199262899986934,
+      "selected_pairs": 70515,
+      "demo_matches": 70515,
+      "outcome_rows": 0,
+      "reporter_rows": 20891
+    },
+    "seconds": 5.876596099988092
+  },
+  {
+    "quarter": "2010Q1",
+    "backgrounds": {
+      "source": [
+        [
+          31249,
+          84
+        ],
+        [
+          39551,
+          1296
+        ],
+        [
+          22210,
+          383
+        ]
+      ],
+      "target": [
+        [
+          31244,
+          84
+        ],
+        [
+          39393,
+          1289
+        ],
+        [
+          22151,
+          382
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.0586770999943838,
+      "pre_context_seconds": 2.8343810999649577,
+      "selected_pairs": 64258,
+      "demo_matches": 64258,
+      "outcome_rows": 0,
+      "reporter_rows": 18633
+    },
+    "seconds": 5.152687399997376
+  },
+  {
+    "quarter": "2010Q2",
+    "backgrounds": {
+      "source": [
+        [
+          27697,
+          49
+        ],
+        [
+          38769,
+          1277
+        ],
+        [
+          30323,
+          497
+        ]
+      ],
+      "target": [
+        [
+          27677,
+          49
+        ],
+        [
+          38635,
+          1273
+        ],
+        [
+          30219,
+          496
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.492253599979449,
+      "pre_context_seconds": 3.180265999981202,
+      "selected_pairs": 68631,
+      "demo_matches": 68631,
+      "outcome_rows": 0,
+      "reporter_rows": 20809
+    },
+    "seconds": 5.843071599956602
+  },
+  {
+    "quarter": "2010Q3",
+    "backgrounds": {
+      "source": [
+        [
+          72620,
+          120
+        ],
+        [
+          46999,
+          1416
+        ],
+        [
+          37282,
+          514
+        ]
+      ],
+      "target": [
+        [
+          72599,
+          120
+        ],
+        [
+          46804,
+          1407
+        ],
+        [
+          37154,
+          514
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.5329206999740563,
+      "pre_context_seconds": 4.783795099996496,
+      "selected_pairs": 130938,
+      "demo_matches": 130938,
+      "outcome_rows": 0,
+      "reporter_rows": 21531
+    },
+    "seconds": 9.263243599969428
+  },
+  {
+    "quarter": "2010Q4",
+    "backgrounds": {
+      "source": [
+        [
+          51230,
+          97
+        ],
+        [
+          49468,
+          1305
+        ],
+        [
+          30211,
+          505
+        ]
+      ],
+      "target": [
+        [
+          51180,
+          97
+        ],
+        [
+          49244,
+          1285
+        ],
+        [
+          30061,
+          503
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.9831821999978274,
+      "pre_context_seconds": 4.039244799991138,
+      "selected_pairs": 97594,
+      "demo_matches": 97594,
+      "outcome_rows": 0,
+      "reporter_rows": 17214
+    },
+    "seconds": 7.564016000018455
+  },
+  {
+    "quarter": "2011Q1",
+    "backgrounds": {
+      "source": [
+        [
+          43442,
+          105
+        ],
+        [
+          50750,
+          1309
+        ],
+        [
+          29884,
+          532
+        ]
+      ],
+      "target": [
+        [
+          43426,
+          105
+        ],
+        [
+          50495,
+          1288
+        ],
+        [
+          29738,
+          530
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.843318499973975,
+      "pre_context_seconds": 3.9206143000046723,
+      "selected_pairs": 93151,
+      "demo_matches": 93151,
+      "outcome_rows": 0,
+      "reporter_rows": 18766
+    },
+    "seconds": 7.351732799957972
+  },
+  {
+    "quarter": "2011Q2",
+    "backgrounds": {
+      "source": [
+        [
+          37095,
+          127
+        ],
+        [
+          59330,
+          1515
+        ],
+        [
+          34526,
+          564
+        ]
+      ],
+      "target": [
+        [
+          37041,
+          127
+        ],
+        [
+          59021,
+          1498
+        ],
+        [
+          34380,
+          559
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.029683100001421,
+      "pre_context_seconds": 4.234957399952691,
+      "selected_pairs": 95159,
+      "demo_matches": 95159,
+      "outcome_rows": 0,
+      "reporter_rows": 20262
+    },
+    "seconds": 7.833619399985764
+  },
+  {
+    "quarter": "2011Q3",
+    "backgrounds": {
+      "source": [
+        [
+          45454,
+          91
+        ],
+        [
+          56262,
+          1459
+        ],
+        [
+          36933,
+          546
+        ]
+      ],
+      "target": [
+        [
+          45427,
+          91
+        ],
+        [
+          55965,
+          1446
+        ],
+        [
+          36738,
+          545
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.1351952999830246,
+      "pre_context_seconds": 4.3286159000126645,
+      "selected_pairs": 110960,
+      "demo_matches": 110960,
+      "outcome_rows": 0,
+      "reporter_rows": 26745
+    },
+    "seconds": 8.50525430002017
+  },
+  {
+    "quarter": "2011Q4",
+    "backgrounds": {
+      "source": [
+        [
+          58954,
+          76
+        ],
+        [
+          52635,
+          1447
+        ],
+        [
+          35097,
+          628
+        ]
+      ],
+      "target": [
+        [
+          58824,
+          75
+        ],
+        [
+          52321,
+          1434
+        ],
+        [
+          34900,
+          620
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.387154800002463,
+      "pre_context_seconds": 4.711847200000193,
+      "selected_pairs": 112894,
+      "demo_matches": 112894,
+      "outcome_rows": 0,
+      "reporter_rows": 17711
+    },
+    "seconds": 8.793946699996013
+  },
+  {
+    "quarter": "2012Q1",
+    "backgrounds": {
+      "source": [
+        [
+          62020,
+          128
+        ],
+        [
+          61450,
+          1438
+        ],
+        [
+          39274,
+          653
+        ]
+      ],
+      "target": [
+        [
+          61957,
+          128
+        ],
+        [
+          61083,
+          1424
+        ],
+        [
+          39055,
+          651
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.054909700003918,
+      "pre_context_seconds": 5.302278799994383,
+      "selected_pairs": 122806,
+      "demo_matches": 122805,
+      "outcome_rows": 0,
+      "reporter_rows": 25139,
+      "demo_malformed_rows_excluded": 1
+    },
+    "seconds": 9.903317599964794
+  },
+  {
+    "quarter": "2012Q2",
+    "backgrounds": {
+      "source": [
+        [
+          49446,
+          127
+        ],
+        [
+          63035,
+          1646
+        ],
+        [
+          42877,
+          789
+        ]
+      ],
+      "target": [
+        [
+          49304,
+          127
+        ],
+        [
+          62664,
+          1628
+        ],
+        [
+          42577,
+          786
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.92064989998471,
+      "pre_context_seconds": 5.336363299982622,
+      "selected_pairs": 114123,
+      "demo_matches": 114123,
+      "outcome_rows": 0,
+      "reporter_rows": 24263
+    },
+    "seconds": 9.582993899995927
+  },
+  {
+    "quarter": "2012Q3",
+    "backgrounds": {
+      "source": [
+        [
+          32687,
+          51
+        ],
+        [
+          35201,
+          881
+        ],
+        [
+          23475,
+          386
+        ]
+      ],
+      "target": [
+        [
+          32591,
+          51
+        ],
+        [
+          34805,
+          865
+        ],
+        [
+          23285,
+          381
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.2203329000039957,
+      "pre_context_seconds": 3.0566315000178292,
+      "selected_pairs": 69683,
+      "demo_matches": 69683,
+      "outcome_rows": 0,
+      "reporter_rows": 6165
+    },
+    "seconds": 5.632752800011076
+  },
+  {
+    "quarter": "2012Q4",
+    "backgrounds": {
+      "source": [
+        [
+          79129,
+          143
+        ],
+        [
+          87796,
+          2231
+        ],
+        [
+          53390,
+          957
+        ]
+      ],
+      "target": [
+        [
+          78869,
+          143
+        ],
+        [
+          86978,
+          2193
+        ],
+        [
+          52903,
+          953
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.761174500046764,
+      "pre_context_seconds": 6.540087300003506,
+      "selected_pairs": 152279,
+      "demo_matches": 152279,
+      "outcome_rows": 0,
+      "reporter_rows": 18093
+    },
+    "seconds": 11.588216100004502
+  },
+  {
+    "quarter": "2013Q1",
+    "backgrounds": {
+      "source": [
+        [
+          95346,
+          150
+        ],
+        [
+          72108,
+          1820
+        ],
+        [
+          49259,
+          873
+        ]
+      ],
+      "target": [
+        [
+          95163,
+          148
+        ],
+        [
+          71446,
+          1789
+        ],
+        [
+          48799,
+          860
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.67095810000319,
+      "pre_context_seconds": 6.288136399991345,
+      "selected_pairs": 155729,
+      "demo_matches": 155729,
+      "outcome_rows": 0,
+      "reporter_rows": 39758
+    },
+    "seconds": 11.418351400003303
+  },
+  {
+    "quarter": "2013Q2",
+    "backgrounds": {
+      "source": [
+        [
+          57988,
+          112
+        ],
+        [
+          62229,
+          1713
+        ],
+        [
+          46498,
+          802
+        ]
+      ],
+      "target": [
+        [
+          57753,
+          112
+        ],
+        [
+          61334,
+          1670
+        ],
+        [
+          45913,
+          780
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.778724899981171,
+      "pre_context_seconds": 5.0035692999954335,
+      "selected_pairs": 112113,
+      "demo_matches": 112113,
+      "outcome_rows": 0,
+      "reporter_rows": 18701
+    },
+    "seconds": 8.797147699980997
+  },
+  {
+    "quarter": "2013Q3",
+    "backgrounds": {
+      "source": [
+        [
+          66008,
+          82
+        ],
+        [
+          67736,
+          1851
+        ],
+        [
+          46104,
+          820
+        ]
+      ],
+      "target": [
+        [
+          65673,
+          82
+        ],
+        [
+          66764,
+          1800
+        ],
+        [
+          45371,
+          806
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.8743494999944232,
+      "pre_context_seconds": 5.077637800015509,
+      "selected_pairs": 123635,
+      "demo_matches": 123635,
+      "outcome_rows": 0,
+      "reporter_rows": 16546
+    },
+    "seconds": 9.304336500004865
+  },
+  {
+    "quarter": "2013Q4",
+    "backgrounds": {
+      "source": [
+        [
+          102346,
+          130
+        ],
+        [
+          69112,
+          1994
+        ],
+        [
+          50158,
+          869
+        ]
+      ],
+      "target": [
+        [
+          102043,
+          130
+        ],
+        [
+          67872,
+          1931
+        ],
+        [
+          49278,
+          848
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.4555896000238135,
+      "pre_context_seconds": 5.909507900010794,
+      "selected_pairs": 139964,
+      "demo_matches": 139964,
+      "outcome_rows": 0,
+      "reporter_rows": 17201
+    },
+    "seconds": 10.574866400042083
+  },
+  {
+    "quarter": "2014Q1",
+    "backgrounds": {
+      "source": [
+        [
+          107842,
+          128
+        ],
+        [
+          78392,
+          1884
+        ],
+        [
+          53538,
+          899
+        ]
+      ],
+      "target": [
+        [
+          106869,
+          128
+        ],
+        [
+          76890,
+          1819
+        ],
+        [
+          52004,
+          869
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.778842700005043,
+      "pre_context_seconds": 6.643859900010284,
+      "selected_pairs": 175976,
+      "demo_matches": 175976,
+      "outcome_rows": 0,
+      "reporter_rows": 28266
+    },
+    "seconds": 12.24570319999475
+  },
+  {
+    "quarter": "2014Q2",
+    "backgrounds": {
+      "source": [
+        [
+          71026,
+          158
+        ],
+        [
+          72028,
+          1983
+        ],
+        [
+          47110,
+          869
+        ]
+      ],
+      "target": [
+        [
+          70378,
+          155
+        ],
+        [
+          70409,
+          1919
+        ],
+        [
+          45925,
+          844
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.8327839000266977,
+      "pre_context_seconds": 5.340514599985909,
+      "selected_pairs": 124071,
+      "demo_matches": 124071,
+      "outcome_rows": 0,
+      "reporter_rows": 14533
+    },
+    "seconds": 9.695809299999382
+  },
+  {
+    "quarter": "2014Q3",
+    "backgrounds": {
+      "source": [
+        [
+          72746,
+          140
+        ],
+        [
+          76923,
+          2107
+        ],
+        [
+          51613,
+          928
+        ]
+      ],
+      "target": [
+        [
+          71912,
+          140
+        ],
+        [
+          75167,
+          2011
+        ],
+        [
+          50234,
+          901
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.174019699974451,
+      "pre_context_seconds": 5.8079885999904945,
+      "selected_pairs": 142659,
+      "demo_matches": 142659,
+      "outcome_rows": 0,
+      "reporter_rows": 17082
+    },
+    "seconds": 10.569339799985755
+  },
+  {
+    "quarter": "2014Q4",
+    "backgrounds": {
+      "source": [
+        [
+          73934,
+          140
+        ],
+        [
+          75236,
+          2039
+        ],
+        [
+          51048,
+          1109
+        ]
+      ],
+      "target": [
+        [
+          72929,
+          137
+        ],
+        [
+          73000,
+          1950
+        ],
+        [
+          49365,
+          1049
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 4.3317433999618515,
+      "pre_context_seconds": 5.924630999972578,
+      "selected_pairs": 143284,
+      "demo_matches": 143284,
+      "outcome_rows": 0,
+      "reporter_rows": 16829
+    },
+    "seconds": 10.725594999967143
+  },
+  {
+    "quarter": "2015Q1",
+    "backgrounds": {
+      "source": [
+        [
+          133063,
+          192
+        ],
+        [
+          108150,
+          2292
+        ],
+        [
+          67186,
+          1038
+        ]
+      ],
+      "target": [
+        [
+          129195,
+          186
+        ],
+        [
+          104762,
+          2158
+        ],
+        [
+          64733,
+          991
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 6.238478299987037,
+      "pre_context_seconds": 8.864195999980439,
+      "selected_pairs": 240320,
+      "demo_matches": 240320,
+      "outcome_rows": 0,
+      "reporter_rows": 20844
+    },
+    "seconds": 16.68026369996369
+  },
+  {
+    "quarter": "2015Q2",
+    "backgrounds": {
+      "source": [
+        [
+          125852,
+          144
+        ],
+        [
+          87094,
+          2486
+        ],
+        [
+          64927,
+          1185
+        ]
+      ],
+      "target": [
+        [
+          121870,
+          132
+        ],
+        [
+          81873,
+          2276
+        ],
+        [
+          60932,
+          1097
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 5.640702000004239,
+      "pre_context_seconds": 7.695657899952494,
+      "selected_pairs": 201730,
+      "demo_matches": 201730,
+      "outcome_rows": 0,
+      "reporter_rows": 14865
+    },
+    "seconds": 14.470997199998237
+  },
+  {
+    "quarter": "2015Q3",
+    "backgrounds": {
+      "source": [
+        [
+          229216,
+          329
+        ],
+        [
+          95651,
+          2464
+        ],
+        [
+          69452,
+          1260
+        ]
+      ],
+      "target": [
+        [
+          223240,
+          322
+        ],
+        [
+          87482,
+          2194
+        ],
+        [
+          62986,
+          1132
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 7.861980699992273,
+      "pre_context_seconds": 10.507953600026667,
+      "selected_pairs": 280848,
+      "demo_matches": 280848,
+      "outcome_rows": 0,
+      "reporter_rows": 8505
+    },
+    "seconds": 19.64858840004308
+  },
+  {
+    "quarter": "2015Q4",
+    "backgrounds": {
+      "source": [
+        [
+          153577,
+          233
+        ],
+        [
+          93144,
+          2699
+        ],
+        [
+          67983,
+          1610
+        ]
+      ],
+      "target": [
+        [
+          144469,
+          224
+        ],
+        [
+          82543,
+          2307
+        ],
+        [
+          59843,
+          1409
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 6.257951999956276,
+      "pre_context_seconds": 8.620169800007716,
+      "selected_pairs": 231817,
+      "demo_matches": 231817,
+      "outcome_rows": 0,
+      "reporter_rows": 4210
+    },
+    "seconds": 16.10404219996417
+  },
+  {
+    "quarter": "2016Q1",
+    "backgrounds": {
+      "target": [
+        [
+          191260,
+          222
+        ],
+        [
+          83728,
+          2179
+        ],
+        [
+          60937,
+          1273
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.9786254999926314,
+      "pre_context_seconds": 5.933558800024912,
+      "selected_pairs": 44495,
+      "demo_matches": 44495,
+      "outcome_rows": 0,
+      "reporter_rows": 1134
+    },
+    "seconds": 8.557529100042302
+  },
+  {
+    "quarter": "2016Q2",
+    "backgrounds": {
+      "target": [
+        [
+          126139,
+          197
+        ],
+        [
+          81017,
+          2193
+        ],
+        [
+          62760,
+          1244
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.5218535999883898,
+      "pre_context_seconds": 5.133177799987607,
+      "selected_pairs": 39100,
+      "demo_matches": 39100,
+      "outcome_rows": 0,
+      "reporter_rows": 1722
+    },
+    "seconds": 7.5213935999781825
+  },
+  {
+    "quarter": "2016Q3",
+    "backgrounds": {
+      "target": [
+        [
+          125458,
+          159
+        ],
+        [
+          81990,
+          2160
+        ],
+        [
+          62403,
+          1372
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.6645813999930397,
+      "pre_context_seconds": 5.2026274999952875,
+      "selected_pairs": 46854,
+      "demo_matches": 46854,
+      "outcome_rows": 0,
+      "reporter_rows": 1226
+    },
+    "seconds": 7.785870100022294
+  },
+  {
+    "quarter": "2016Q4",
+    "backgrounds": {
+      "target": [
+        [
+          125133,
+          148
+        ],
+        [
+          82000,
+          2202
+        ],
+        [
+          61315,
+          1491
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.5903297999757342,
+      "pre_context_seconds": 5.300610699981917,
+      "selected_pairs": 42836,
+      "demo_matches": 42836,
+      "outcome_rows": 0,
+      "reporter_rows": 1336
+    },
+    "seconds": 7.787491200026125
+  },
+  {
+    "quarter": "2017Q1",
+    "backgrounds": {
+      "target": [
+        [
+          148053,
+          169
+        ],
+        [
+          90782,
+          2203
+        ],
+        [
+          66257,
+          1337
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.9123524999595247,
+      "pre_context_seconds": 6.059555999992881,
+      "selected_pairs": 50168,
+      "demo_matches": 50168,
+      "outcome_rows": 0,
+      "reporter_rows": 1738
+    },
+    "seconds": 8.547292599978391
+  },
+  {
+    "quarter": "2017Q2",
+    "backgrounds": {
+      "target": [
+        [
+          142098,
+          227
+        ],
+        [
+          86366,
+          2124
+        ],
+        [
+          71436,
+          1586
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.8184502000221983,
+      "pre_context_seconds": 5.760483700025361,
+      "selected_pairs": 43724,
+      "demo_matches": 43724,
+      "outcome_rows": 0,
+      "reporter_rows": 1906
+    },
+    "seconds": 8.066742399998475
+  },
+  {
+    "quarter": "2017Q3",
+    "backgrounds": {
+      "target": [
+        [
+          150058,
+          202
+        ],
+        [
+          85797,
+          2459
+        ],
+        [
+          70896,
+          1618
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.1130460999556817,
+      "pre_context_seconds": 5.925052999984473,
+      "selected_pairs": 57024,
+      "demo_matches": 57024,
+      "outcome_rows": 0,
+      "reporter_rows": 1925
+    },
+    "seconds": 8.580638499988709
+  },
+  {
+    "quarter": "2017Q4",
+    "backgrounds": {
+      "target": [
+        [
+          130596,
+          181
+        ],
+        [
+          92703,
+          2306
+        ],
+        [
+          70187,
+          1753
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 1.9073953999904916,
+      "pre_context_seconds": 5.533260500000324,
+      "selected_pairs": 47762,
+      "demo_matches": 47762,
+      "outcome_rows": 0,
+      "reporter_rows": 2331
+    },
+    "seconds": 7.860304300033022
+  },
+  {
+    "quarter": "2018Q1",
+    "backgrounds": {
+      "target": [
+        [
+          164794,
+          269
+        ],
+        [
+          114035,
+          2587
+        ],
+        [
+          76979,
+          1816
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.195472899999004,
+      "pre_context_seconds": 6.519672800030094,
+      "selected_pairs": 60739,
+      "demo_matches": 60739,
+      "outcome_rows": 0,
+      "reporter_rows": 2892
+    },
+    "seconds": 9.4444719000021
+  },
+  {
+    "quarter": "2018Q2",
+    "backgrounds": {
+      "target": [
+        [
+          174588,
+          200
+        ],
+        [
+          113653,
+          2912
+        ],
+        [
+          84385,
+          2271
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.2266531999921426,
+      "pre_context_seconds": 6.965324999997392,
+      "selected_pairs": 52190,
+      "demo_matches": 52190,
+      "outcome_rows": 0,
+      "reporter_rows": 2548
+    },
+    "seconds": 9.916087899997365
+  },
+  {
+    "quarter": "2018Q3",
+    "backgrounds": {
+      "target": [
+        [
+          171633,
+          238
+        ],
+        [
+          100708,
+          3080
+        ],
+        [
+          77697,
+          2308
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.05104329995811,
+      "pre_context_seconds": 6.460765599971637,
+      "selected_pairs": 61062,
+      "demo_matches": 61062,
+      "outcome_rows": 0,
+      "reporter_rows": 3546
+    },
+    "seconds": 9.481300299987197
+  },
+  {
+    "quarter": "2018Q4",
+    "backgrounds": {
+      "target": [
+        [
+          149297,
+          247
+        ],
+        [
+          106587,
+          3483
+        ],
+        [
+          83399,
+          2398
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.1063632000004873,
+      "pre_context_seconds": 6.665575299994089,
+      "selected_pairs": 56952,
+      "demo_matches": 56952,
+      "outcome_rows": 0,
+      "reporter_rows": 3232
+    },
+    "seconds": 9.58593329996802
+  },
+  {
+    "quarter": "2019Q1",
+    "backgrounds": {
+      "target": [
+        [
+          152502,
+          235
+        ],
+        [
+          108464,
+          2903
+        ],
+        [
+          80766,
+          2187
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.1513269999995828,
+      "pre_context_seconds": 6.651604700018652,
+      "selected_pairs": 58925,
+      "demo_matches": 58925,
+      "outcome_rows": 0,
+      "reporter_rows": 2635
+    },
+    "seconds": 9.672196200001054
+  },
+  {
+    "quarter": "2019Q2",
+    "backgrounds": {
+      "target": [
+        [
+          165707,
+          217
+        ],
+        [
+          103631,
+          3167
+        ],
+        [
+          90152,
+          2162
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.2475434000371024,
+      "pre_context_seconds": 7.020944399992004,
+      "selected_pairs": 61730,
+      "demo_matches": 61730,
+      "outcome_rows": 0,
+      "reporter_rows": 4072
+    },
+    "seconds": 10.198099300032482
+  },
+  {
+    "quarter": "2019Q3",
+    "backgrounds": {
+      "target": [
+        [
+          179895,
+          243
+        ],
+        [
+          106363,
+          3025
+        ],
+        [
+          89555,
+          2271
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.3968351000221446,
+      "pre_context_seconds": 7.417142899997998,
+      "selected_pairs": 62187,
+      "demo_matches": 62187,
+      "outcome_rows": 0,
+      "reporter_rows": 3406
+    },
+    "seconds": 10.591344200016465
+  },
+  {
+    "quarter": "2019Q4",
+    "backgrounds": {
+      "target": [
+        [
+          147070,
+          214
+        ],
+        [
+          115348,
+          3310
+        ],
+        [
+          92323,
+          2224
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.3605705999652855,
+      "pre_context_seconds": 7.177909999969415,
+      "selected_pairs": 66173,
+      "demo_matches": 66173,
+      "outcome_rows": 0,
+      "reporter_rows": 4456
+    },
+    "seconds": 10.36608820001129
+  },
+  {
+    "quarter": "2020Q1",
+    "backgrounds": {
+      "target": [
+        [
+          176368,
+          264
+        ],
+        [
+          120328,
+          3283
+        ],
+        [
+          90827,
+          2266
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.4468809999525547,
+      "pre_context_seconds": 7.781841199961491,
+      "selected_pairs": 71962,
+      "demo_matches": 71962,
+      "outcome_rows": 0,
+      "reporter_rows": 2995
+    },
+    "seconds": 11.212192999955732
+  },
+  {
+    "quarter": "2020Q2",
+    "backgrounds": {
+      "target": [
+        [
+          167349,
+          188
+        ],
+        [
+          104469,
+          3281
+        ],
+        [
+          83349,
+          2426
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.357108700030949,
+      "pre_context_seconds": 7.07133290002821,
+      "selected_pairs": 64517,
+      "demo_matches": 64517,
+      "outcome_rows": 0,
+      "reporter_rows": 3381
+    },
+    "seconds": 10.13220839999849
+  },
+  {
+    "quarter": "2020Q3",
+    "backgrounds": {
+      "target": [
+        [
+          128524,
+          191
+        ],
+        [
+          118223,
+          3468
+        ],
+        [
+          108379,
+          3352
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.439137400011532,
+      "pre_context_seconds": 7.6402745000086725,
+      "selected_pairs": 65036,
+      "demo_matches": 65036,
+      "outcome_rows": 0,
+      "reporter_rows": 4175
+    },
+    "seconds": 10.767693100031465
+  },
+  {
+    "quarter": "2020Q4",
+    "backgrounds": {
+      "target": [
+        [
+          132721,
+          208
+        ],
+        [
+          117556,
+          3341
+        ],
+        [
+          103944,
+          2621
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.3828101999824867,
+      "pre_context_seconds": 7.4800580000155605,
+      "selected_pairs": 69215,
+      "demo_matches": 69215,
+      "outcome_rows": 0,
+      "reporter_rows": 3374
+    },
+    "seconds": 10.95898459997261
+  },
+  {
+    "quarter": "2021Q1",
+    "backgrounds": {
+      "target": [
+        [
+          150435,
+          190
+        ],
+        [
+          111928,
+          3427
+        ],
+        [
+          126821,
+          3559
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.4099549000384286,
+      "pre_context_seconds": 7.810732000041753,
+      "selected_pairs": 64372,
+      "demo_matches": 64372,
+      "outcome_rows": 0,
+      "reporter_rows": 2634
+    },
+    "seconds": 11.031600000045728
+  },
+  {
+    "quarter": "2021Q2",
+    "backgrounds": {
+      "target": [
+        [
+          149064,
+          172
+        ],
+        [
+          103252,
+          3149
+        ],
+        [
+          158078,
+          3820
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.504957600031048,
+      "pre_context_seconds": 8.17382110003382,
+      "selected_pairs": 62460,
+      "demo_matches": 62460,
+      "outcome_rows": 0,
+      "reporter_rows": 2553
+    },
+    "seconds": 11.441331100009847
+  },
+  {
+    "quarter": "2021Q3",
+    "backgrounds": {
+      "target": [
+        [
+          137631,
+          181
+        ],
+        [
+          108506,
+          3697
+        ],
+        [
+          189235,
+          6086
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.653695199987851,
+      "pre_context_seconds": 8.452302199963015,
+      "selected_pairs": 65932,
+      "demo_matches": 65932,
+      "outcome_rows": 0,
+      "reporter_rows": 3296
+    },
+    "seconds": 11.70456969999941
+  },
+  {
+    "quarter": "2021Q4",
+    "backgrounds": {
+      "target": [
+        [
+          135188,
+          183
+        ],
+        [
+          111607,
+          3141
+        ],
+        [
+          131618,
+          3406
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.33579290000489,
+      "pre_context_seconds": 7.44395489996532,
+      "selected_pairs": 63240,
+      "demo_matches": 63240,
+      "outcome_rows": 0,
+      "reporter_rows": 858
+    },
+    "seconds": 10.37482899997849
+  },
+  {
+    "quarter": "2022Q1",
+    "backgrounds": {
+      "target": [
+        [
+          151766,
+          226
+        ],
+        [
+          118929,
+          3017
+        ],
+        [
+          140194,
+          3392
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.5245549000101164,
+      "pre_context_seconds": 7.967544500017539,
+      "selected_pairs": 71412,
+      "demo_matches": 71412,
+      "outcome_rows": 0,
+      "reporter_rows": 2721
+    },
+    "seconds": 11.02085500000976
+  },
+  {
+    "quarter": "2022Q2",
+    "backgrounds": {
+      "target": [
+        [
+          163076,
+          238
+        ],
+        [
+          100383,
+          3020
+        ],
+        [
+          125433,
+          3557
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.590853800007608,
+      "pre_context_seconds": 7.533892099978402,
+      "selected_pairs": 74615,
+      "demo_matches": 74615,
+      "outcome_rows": 0,
+      "reporter_rows": 2679
+    },
+    "seconds": 10.586151900002733
+  },
+  {
+    "quarter": "2022Q3",
+    "backgrounds": {
+      "target": [
+        [
+          163164,
+          190
+        ],
+        [
+          111106,
+          3036
+        ],
+        [
+          143745,
+          3416
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 2.6361868999665603,
+      "pre_context_seconds": 7.7502545999595895,
+      "selected_pairs": 70228,
+      "demo_matches": 70228,
+      "outcome_rows": 0,
+      "reporter_rows": 2985
+    },
+    "seconds": 10.723184999951627
+  },
+  {
+    "quarter": "2022Q4",
+    "backgrounds": {
+      "target": [
+        [
+          225304,
+          337
+        ],
+        [
+          127131,
+          3834
+        ],
+        [
+          130800,
+          3272
+        ]
+      ]
+    },
+    "audit": {
+      "sqlite_background_seconds": 3.0740755000151694,
+      "pre_context_seconds": 8.763593000010587,
+      "selected_pairs": 93621,
+      "demo_matches": 93621,
+      "outcome_rows": 0,
+      "reporter_rows": 2812
+    },
+    "seconds": 11.907174699997995
+  }
+]

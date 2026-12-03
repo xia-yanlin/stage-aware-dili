@@ -1,0 +1,13 @@
+model,metric,value,model_label
+legacy_rate_then_count,Any AUROC,0.7048251565140803,M1  Minimal two-stage
+legacy_rate_then_count,Any AUPRC,0.8655551042645251,M1  Minimal two-stage
+legacy_rate_then_count,Established AUROC,0.7448331108144193,M1  Minimal two-stage
+legacy_rate_then_count,Established AUPRC,0.8768670205093052,M1  Minimal two-stage
+continuation_catboost_full,Any AUROC,0.815674418973712,M2  Two-stage CatBoost
+continuation_catboost_full,Any AUPRC,0.929555449663449,M2  Two-stage CatBoost
+continuation_catboost_full,Established AUROC,0.7649265687583445,M2  Two-stage CatBoost
+continuation_catboost_full,Established AUPRC,0.8942614269087876,M2  Two-stage CatBoost
+catboost_full_d5,Any AUROC,0.8226808541026922,M3  Direct three-state CatBoost
+catboost_full_d5,Any AUPRC,0.9328512630189888,M3  Direct three-state CatBoost
+catboost_full_d5,Established AUROC,0.7701068090787717,M3  Direct three-state CatBoost
+catboost_full_d5,Established AUPRC,0.8959809986875378,M3  Direct three-state CatBoost

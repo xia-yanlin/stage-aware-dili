@@ -1,0 +1,77 @@
+{
+  "excluded_noncohort_replay": {
+    "drugs": 124,
+    "drug_case_pairs": 908,
+    "hepatic_drug_case_pairs": 36
+  },
+  "background_expected": {
+    "N": 6149003,
+    "E": 97734
+  },
+  "background_by_subset": {
+    "serious": {
+      "N": 2289760,
+      "E": 66747
+    },
+    "non_serious": {
+      "N": 3859243,
+      "E": 30987
+    },
+    "non_serious_coded": {
+      "N": 1504011,
+      "E": 26873
+    }
+  },
+  "background_abs_delta": {
+    "N": 0,
+    "E": 0
+  },
+  "max_per_drug_total_abs_delta": 0,
+  "max_per_drug_hepatic_abs_delta": 0,
+  "max_quarterly_context_abs_delta": {
+    "n_cases": 0.0,
+    "n_dili": 0.0,
+    "serious": 0.0,
+    "death": 0.0,
+    "hospital": 0.0,
+    "life_threat": 0.0,
+    "disability": 0.0,
+    "congenital": 0.0,
+    "hcp": 0.0,
+    "consumer": 0.0,
+    "reporter_known": 0.0,
+    "country_known": 0.0,
+    "us": 0.0,
+    "sex_known": 0.0,
+    "female": 0.0,
+    "age_known": 0.0,
+    "age_sum": 2.3283064365386963e-10,
+    "pediatric": 0.0,
+    "elderly": 0.0,
+    "outcome_known": 0.0,
+    "completeness_sum": 0.0,
+    "dili_serious": 0.0,
+    "dili_death": 0.0,
+    "dili_hospital": 0.0,
+    "dili_life_threat": 0.0,
+    "dili_hcp": 0.0,
+    "dili_consumer": 0.0,
+    "dili_reporter_known": 0.0,
+    "dili_country_known": 0.0,
+    "dili_us": 0.0,
+    "dili_sex_known": 0.0,
+    "dili_female": 0.0,
+    "dili_age_known": 0.0,
+    "dili_age_sum": 4.547473508864641e-13,
+    "dili_pediatric": 0.0,
+    "dili_elderly": 0.0,
+    "dili_outcome_known": 0.0,
+    "dili_completeness_sum": 0.0
+  },
+  "subset_counts": {
+    "serious": 761,
+    "non_serious": 752,
+    "non_serious_coded": 717
+  },
+  "both_ge20": 728
+}

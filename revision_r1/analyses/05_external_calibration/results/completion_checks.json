@@ -1,0 +1,9 @@
+{
+  "s3_s5_audit_rows": 49,
+  "all_point_audits_pass": true,
+  "simulation_rows": 36000,
+  "stage_fits": 8000,
+  "all_fit_success": true,
+  "fallback_fits": 26,
+  "boundary_fits": 98
+}

@@ -1,0 +1,3 @@
+﻿cohort,analysis_active_moiety_id,compound_names,label_v2,state,original_eligibility_cases,locked_member,final_model_cases,wp4_cached_cases,all_candidate_strict_cases,original_replay_cases,strict_only_cases,original_replay_only_cases,original_extra_report_rows,s6_snapshot_replay_cases,final_minus_original,strict_minus_original,strict_minus_final,strict_minus_wp4_cached,original_replay_minus_frozen,s6_replay_minus_frozen_final,strict_threshold_status,final_threshold_status
+target,PARENT:DNHPDWGIXIMXSA-CXNSMIOJSA-N,Tenapanor hydrochloride,no-dili-concern,0,4,False,,37,37,4,33,0,0,,,33,,0,0,,up,not_in_final_matrix
+target,PARENT:FWMNVWWHGCHHJJ-SKKKGAJSSA-N,Difelikefalin acetate,no-dili-concern,0,12,False,,48,48,12,36,0,0,,,36,,0,0,,up,not_in_final_matrix

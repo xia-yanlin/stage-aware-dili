@@ -1,0 +1,16 @@
+{
+  "archives": {
+    "data/raw/cms/partd/2015/PartD_Prescriber_PUF_Drug_Ntl_15.zip": false,
+    "data/raw/meps/2015/h178assp.zip": false
+  },
+  "partial_cms": "<raw-data-dir>/data/frozen/final_protocol_inputs/outputs/tables/cms_partd_utilization_analysis_cohort.csv",
+  "partial_cms_rows": 317,
+  "target_n": 264,
+  "partial_cms_positive_matches": 0,
+  "partial_coverage": 0.0,
+  "threshold": 0.5,
+  "full_source_available": false,
+  "adjustment_performed": false,
+  "meps_partial": "chen_2025_dilin_meps_dili_incidence.tsv (published selected-drug estimates)",
+  "conclusion": "Full national utilization denominators were unavailable."
+}

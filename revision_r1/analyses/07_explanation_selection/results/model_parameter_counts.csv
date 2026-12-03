@@ -1,0 +1,4 @@
+model,input_feature_count,nonzero_feature_count,nonzero_coefficients,leaf_values,split_threshold_occurrences,parameter_count_proxy,target_events,development_events,target_events_per_parameter,development_events_per_parameter,target_events_per_input_feature,development_events_per_input_feature,intercepts,selected_C
+locked,196,,,215916.0,11247.0,227163,48,428,0.00021130201661362106,0.001884109648138121,0.24489795918367346,2.183673469387755,,
+reduced,102,,,216000.0,11250.0,227250,48,428,0.00021122112211221123,0.0018833883388338834,0.47058823529411764,4.196078431372549,,
+l1,196,48.0,57.0,,,60,48,428,0.8,7.133333333333334,0.24489795918367346,2.183673469387755,3.0,0.1

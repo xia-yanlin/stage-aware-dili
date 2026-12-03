@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "matrices": [
+    {
+      "subset": "serious",
+      "cohort": "source",
+      "matrix_drugs": 812,
+      "threshold_drugs": 761
+    },
+    {
+      "subset": "serious",
+      "cohort": "target",
+      "matrix_drugs": 264,
+      "threshold_drugs": 235
+    },
+    {
+      "subset": "non_serious",
+      "cohort": "source",
+      "matrix_drugs": 812,
+      "threshold_drugs": 752
+    },
+    {
+      "subset": "non_serious",
+      "cohort": "target",
+      "matrix_drugs": 264,
+      "threshold_drugs": 259
+    },
+    {
+      "subset": "non_serious_coded",
+      "cohort": "source",
+      "matrix_drugs": 812,
+      "threshold_drugs": 717
+    },
+    {
+      "subset": "non_serious_coded",
+      "cohort": "target",
+      "matrix_drugs": 264,
+      "threshold_drugs": 222
+    }
+  ],
+  "metric_rows": 29,
+  "phenotype_additive_columns": [
+    "total_dili_cases",
+    "explicit_dili_cases",
+    "severe_dili_cases",
+    "acute_focused_dili_cases",
+    "hepatic_term_case_mentions"
+  ],
+  "matching_target_later_background_quarters": 28,
+  "paired_rows": 209,
+  "maximum_point_metric_abs_gap": 3.552713678800501e-15
+}

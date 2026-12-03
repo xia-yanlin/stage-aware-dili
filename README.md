@@ -1,8 +1,8 @@
-# Stage-aware modeling of DILI concern
+# Stage-aware modeling of spontaneous report content for ranking drugs by DILIrank liver-injury concern: a retrospective evaluation
 
-Version: 2026.09.06-812-264-196. Analysis code, fitted models, and derived data for the accompanying manuscript.
+Version: 2026.12.03-r1. Analysis code, fitted models, and derived data for the accompanying manuscript.
 
-This repository accompanies “Stage-aware pharmacovigilance modeling of spontaneous report content for drug-induced liver injury concern assessment and safety review prioritization.” Development: 812 drugs; locked, non-overlapping target: 264 drugs; features: 196 (core 3, disproportionality 6, dynamics 94, context 70, phenotype 23). The primary model is the five-model source-trained CatBoost ensemble `catboost_full_d5`.
+This repository accompanies “Stage-aware modeling of spontaneous report content for ranking drugs by DILIrank liver-injury concern: a retrospective evaluation.” Development: 812 drugs; locked, non-overlapping target: 264 drugs; features: 196 (core 3, disproportionality 6, dynamics 94, context 70, phenotype 23). The primary model is the five-model source-trained CatBoost ensemble `catboost_full_d5`.
 
 ## Install and reproduce (PowerShell)
 
@@ -50,3 +50,12 @@ Bundled aggregate snapshot and context panels allow all 196 features to be rebui
 Raw rebuilding requires separately obtained official quarterly FAERS archives, the normalized FAERS SQLite database and the source/target mapping databases; these large report-level databases are not bundled. Source manifests and ingestion/helper scripts are provided. Snapshot rebuilding uses `build_snapshot_panels.py --snapshot all`, `repair_target_reactions.py`, `extract_report_context.py`, then `build_feature_matrices.py`, in that order, after raw dependencies have been recreated at the documented project paths. The reaction repair requires full quarterly REAC files. This raw route was not rerun as part of packaging. Consult `docs/raw_inputs.md` for paths and scope.
 
 Distribution terms are recorded in `LICENSE_STATUS.md`; third-party data and software retain their original terms.
+
+## Peer-review revision (R1) analyses and figures
+
+See the [R1 reproduction guide](revision_r1/README.md) for the manuscript crosswalk, analysis inputs and figure dependencies. From the repository root, use fresh output directories:
+
+```powershell
+.\.venv\Scripts\python.exe reproduce.py --out run-output-1
+.\.venv\Scripts\python.exe revision_r1\verify_r1_release.py --out run-r1-check
+```

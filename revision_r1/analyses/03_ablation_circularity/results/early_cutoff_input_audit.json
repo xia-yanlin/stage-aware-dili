@@ -1,0 +1,18 @@
+{
+  "missing_prior_mapping": "./02_REPRODUCIBILITY_PROJECT/work/report_only_cohort_rebuild_v1/outputs/target_faers_mapping.sqlite",
+  "prior_mapping_exists": false,
+  "replacement": "Same lexicon eligibility on all latest-visible PS rows; no label-based mappings",
+  "identity_alias_audit": {
+    "products_rows_total": 51633,
+    "products_rows_with_any_target": 2794,
+    "products_rows_partial_target_mapping": 208,
+    "brand_alias_eligible_rows": 2569,
+    "brand_alias_ineligible_rows": 225,
+    "blocked_brand_alias_count": 72,
+    "installed_alias_count": 666,
+    "multi_parent_alias_count": 0
+  },
+  "database": "<raw-data-dir>/dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.sqlite",
+  "mode": "ro",
+  "packages_available": 76
+}

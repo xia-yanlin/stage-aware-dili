@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "n": 264,
+  "state2": 48,
+  "rps": 0.1709543344885125,
+  "expected_rps": 0.1709543344885125,
+  "tolerance": 1e-09,
+  "rows": [
+    {
+      "method": "full",
+      "top10": 9,
+      "top20": 16,
+      "top40": 27,
+      "k50": 35,
+      "expected": [
+        9,
+        16,
+        27,
+        35
+      ],
+      "passed": true
+    },
+    {
+      "method": "count",
+      "top10": 6,
+      "top20": 13,
+      "top40": 25,
+      "k50": 37,
+      "expected": [
+        6,
+        13,
+        25,
+        37
+      ],
+      "passed": true
+    },
+    {
+      "method": "ic025",
+      "top10": 3,
+      "top20": 7,
+      "top40": 12,
+      "k50": 82,
+      "expected": [
+        3,
+        7,
+        12,
+        82
+      ],
+      "passed": true
+    }
+  ]
+}

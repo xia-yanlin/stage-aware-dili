@@ -1,0 +1,1029 @@
+﻿cohort,analysis_active_moiety_id,compound_names,label_v2,state,original_eligibility_cases,locked_member,final_model_cases,wp4_cached_cases,all_candidate_strict_cases,original_replay_cases,strict_only_cases,original_replay_only_cases,original_extra_report_rows,s6_snapshot_replay_cases,final_minus_original,strict_minus_original,strict_minus_final,strict_minus_wp4_cached,original_replay_minus_frozen,s6_replay_minus_frozen_final,strict_threshold_status,final_threshold_status
+source,PARENT:AAKJLRGGTJKAMG-UHFFFAOYSA-N,erlotinib,most-dili-concern,2,25511,True,25511,,25511,25511,0,0,0,25511,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AAOVKJBEBIDNHE-UHFFFAOYSA-N,diazepam,less-dili-concern,2,6267,True,6267,,6267,6267,0,0,0,6267,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ACGDKVXYNVEAGU-UHFFFAOYSA-N,guanethidine,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ACTRVOBWPAIOHC-XIXRPRMCSA-N,succimer,less-dili-concern,2,7,False,,7,7,7,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ACWBQPMHZXGDFX-QFIPXVFZSA-N,valsartan,less-dili-concern,2,12356,True,12356,,12356,12356,0,0,0,12356,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ADEBPBSSDYVVLD-UHFFFAOYSA-N,donepezil,less-dili-concern,2,3654,True,3654,,3654,3654,0,0,0,3654,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ADFOJJHRTBFFOF-RBRWEJTLSA-N,estramustine,most-dili-concern,2,106,True,106,,106,106,0,0,0,106,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ADIMAYPTOBDMTL-UHFFFAOYSA-N,oxazepam,ambiguous-dili-concern,1,239,True,239,,239,239,0,0,0,239,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ADXGNEYLLLSOAR-UHFFFAOYSA-N,tasosartan,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:AELCINSCMGFISI-BDAKNGLRSA-N,tranylcypromine,less-dili-concern,2,275,True,275,,275,275,0,0,0,275,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AEOCXXJPGCBFJA-UHFFFAOYSA-N,ethionamide,less-dili-concern,2,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:AEUTYOVWOVBAKS-UWVGGRQHSA-N,ethambutol,most-dili-concern,2,285,True,285,,285,285,0,0,0,285,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AFCGFAGUEYAMAO-UHFFFAOYSA-N,acamprosate,less-dili-concern,2,314,True,314,,314,314,0,0,0,314,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AFZFFLVORLEPPO-UVYJNCLZSA-N,cefditoren,less-dili-concern,2,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:AGHANLSBXUWXTB-UHFFFAOYSA-N,ticrynafen,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:AGOYDEPGAOXOCK-KCBOHYOISA-N,clarithromycin,most-dili-concern,2,6381,True,6381,,6381,6381,0,0,0,6381,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AHLBNYSZXLDEJQ-FWEHEUNISA-N,orlistat,most-dili-concern,2,19446,True,19446,,19446,19446,0,0,0,19446,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AHOUBRCZNHFOSL-YOEHRIQHSA-N,paroxetine,less-dili-concern,2,27433,True,27433,,27433,27433,0,0,0,27433,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AJXPJJZHWIXJCJ-UHFFFAOYSA-N,methsuximide,no-dili-concern,0,25,True,25,,25,25,0,0,0,25,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ALEXXDVDDISNDU-JZYPGELDSA-N,hydrocortisone,no-dili-concern,0,1597,True,1597,,1597,1597,0,0,0,1597,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ALOBUEHUHMBRLE-UHFFFAOYSA-N,ibutilide,no-dili-concern,0,20,True,20,,20,20,0,0,0,20,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AMDBBAQNWSUWGN-UHFFFAOYSA-N,ioversol,no-dili-concern,0,1900,True,1900,,1900,1900,0,0,0,1900,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AMKVXSZCKVJAGH-UHFFFAOYSA-N,naratriptan,ambiguous-dili-concern,1,227,True,227,,227,227,0,0,0,227,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ANGKOCUUWGHLCE-UHFFFAOYSA-N,glycopyrrolate,no-dili-concern,0,170,True,170,,170,170,0,0,0,170,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AOJJSUZBOXZQNB-TZSSRYMLSA-N,doxorubicin,less-dili-concern,2,9038,True,9038,,9038,9038,0,0,0,9038,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AOJJSUZBOXZQNB-VTZDEGQISA-N,epirubicin,ambiguous-dili-concern,1,2030,True,2030,,2030,2030,0,0,0,2030,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:APBSKHYXXKHJFK-UHFFFAOYSA-N,fenclozic acid,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:APKFDSVGJQXUKY-INPOYWNPSA-N,amphotericin b,less-dili-concern,2,2144,True,2144,,2144,2144,0,0,0,2144,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AQCHWTWZEMGIFD-UHFFFAOYSA-N,metolazone,ambiguous-dili-concern,1,209,True,209,,209,209,0,0,0,209,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AQHHHDLHHXJYJD-UHFFFAOYSA-N,propranolol,ambiguous-dili-concern,1,2514,True,2514,,2514,2514,0,0,0,2514,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AQIXAKUUQRKLND-UHFFFAOYSA-N,cimetidine,less-dili-concern,2,741,True,741,,741,741,0,0,0,741,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AQNDDEOPVVGCPG-UHFFFAOYSA-N,esmolol,no-dili-concern,0,84,True,84,,84,84,0,0,0,84,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AQOXEJNYXXLRQQ-UHFFFAOYSA-N,gadolinium ethoxybenzyl DTPA,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ARHWPKZXBHOEEE-UHFFFAOYSA-N,alclofenac,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ASUTZQLVASHGKV-JDFRZJQESA-N,galantamine,ambiguous-dili-concern,1,1045,True,1045,,1045,1045,0,0,0,1045,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ATALOFNDEOCMKK-OITMNORJSA-N,aprepitant,ambiguous-dili-concern,1,1493,True,1493,,1493,1493,0,0,0,1493,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ATEBXHFBFRCZMA-VXTBVIBXSA-N,rifabutin,less-dili-concern,2,202,True,202,,202,202,0,0,0,202,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AUYYCJSJGJYCDS-LBPRGKRZSA-N,liothyronine,no-dili-concern,0,584,True,584,,584,584,0,0,0,584,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AUZONCFQVSMFAP-UHFFFAOYSA-N,disulfiram,most-dili-concern,2,227,True,227,,227,227,0,0,0,227,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AVAACINZEOAHHE-VFZPANTDSA-N,doripenem,ambiguous-dili-concern,1,281,True,281,,281,281,0,0,0,281,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AVKUERGKIZMTKX-NJBDSQKTSA-N,ampicillin,less-dili-concern,2,255,True,255,,255,255,0,0,0,255,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AVOLMBLBETYQHX-UHFFFAOYSA-N,ethacrynic acid,ambiguous-dili-concern,1,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AXFGWXLCWCNPHP-UHFFFAOYSA-N,gadoversetamide,no-dili-concern,0,274,True,274,,274,274,0,0,0,274,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AXOIZCJOOAYSMI-UHFFFAOYSA-N,succinylcholine,no-dili-concern,0,298,True,298,,298,298,0,0,0,298,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AXRYRYVKAWYZBR-GASGPIRDSA-N,atazanavir,less-dili-concern,2,3174,True,3174,,3174,3174,0,0,0,3174,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:AYXYPKUFHZROOJ-ZETCQYMHSA-N,pregabalin,less-dili-concern,2,60006,True,60006,,60006,60006,0,0,0,60006,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BARDROPHSZEBKC-OITMNORJSA-N,fosaprepitant,ambiguous-dili-concern,1,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BBBFJLBPOGFECG-VJVYQDLKSA-N,calcitonin salmon,no-dili-concern,0,658,True,658,,658,658,0,0,0,658,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BCEHBSKCWLPMDN-MGPLVRAMSA-N,voriconazole,most-dili-concern,2,4315,True,4315,,4315,4315,0,0,0,4315,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BCFGMOOMADDAQU-UHFFFAOYSA-N,lapatinib,most-dili-concern,2,2208,True,2208,,2208,2208,0,0,0,2208,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BCGWQEUPMDMJNV-UHFFFAOYSA-N,imipramine,less-dili-concern,2,478,True,478,,478,478,0,0,0,478,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BDBMLMBYCXNVMC-UHFFFAOYSA-O,indocyanine green,no-dili-concern,0,22,True,22,,22,22,0,0,0,22,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BFCDFTHTSVTWOG-UHFFFAOYSA-N,suloctidil,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:BFUJHVVEMMWLHC-UHFFFAOYSA-N,fipexide,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:BFYIZQONLCFLEV-DAELLWKTSA-N,exemestane,most-dili-concern,2,3373,True,3373,,3373,3373,0,0,0,3373,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BGSZAXLLHYERSY-XQIGCQGXSA-N,vecuronium,no-dili-concern,0,332,True,332,,332,332,0,0,0,332,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BIDNLKIUORFRQP-FKDWWROVSA-N,fosinopril,less-dili-concern,2,405,True,405,,405,405,0,0,0,405,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BLCLNMBMMGCOAS-URPVMXJPSA-N,goserelin,ambiguous-dili-concern,1,1953,True,1953,,1953,1953,0,0,0,1953,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BLJRIMJGRPQVNF-JTQLQIEISA-N,timolol,ambiguous-dili-concern,1,855,True,855,,855,855,0,0,0,855,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BLXXJMDCKKHMKV-UHFFFAOYSA-N,nabumetone,ambiguous-dili-concern,1,357,True,357,,357,357,0,0,0,357,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BMKDZUISNHGIBY-ZETCQYMHSA-N,dexrazoxane,ambiguous-dili-concern,1,36,True,36,,36,36,0,0,0,36,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BMUKKTUHUDJSNZ-UHFFFAOYSA-N,isoxsuprine,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:BNRNXUUZRGQAQC-UHFFFAOYSA-N,sildenafil,less-dili-concern,2,24397,True,24397,,24397,24397,0,0,0,24397,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BOEGTKLJZSQCCD-UEKVPHQBSA-N,cefadroxil,less-dili-concern,2,72,True,72,,72,72,0,0,0,72,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BOFQWVMAQOTZIW-UHFFFAOYSA-N,deferasirox,most-dili-concern,2,15099,True,15099,,15099,15099,0,0,0,15099,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BPEGJWRSRHCHSN-UHFFFAOYSA-N,temozolomide,less-dili-concern,2,4356,True,4356,,4356,4356,0,0,0,4356,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BPKAHTKRCLCHEA-UBFJEZKGSA-N,paricalcitol,ambiguous-dili-concern,1,7714,True,7714,,7714,7714,0,0,0,7714,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BPLBGHOLXOTWMN-MBNYWOFBSA-N,penicillin v,no-dili-concern,0,226,True,226,,226,226,0,0,0,226,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BPOMPTVRBWXZBY-UHFFFAOYSA-N,xenazoic acid,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:BPRHUIZQVSMCRT-VEUZHWNKSA-N,rosuvastatin,less-dili-concern,2,29264,True,29264,,29264,29264,0,0,0,29264,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BQJCRHHNABKAKU-KBQPJGBKSA-N,morphine,no-dili-concern,0,14069,True,14069,,14069,14069,0,0,0,14069,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BQSJTQLCZDPROO-UHFFFAOYSA-N,febuxostat,most-dili-concern,2,2475,True,2475,,2475,2475,0,0,0,2475,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BRUQQQPBMZOVGD-XFKAJCMBSA-N,oxycodone,less-dili-concern,2,25124,True,25124,,25124,25124,0,0,0,25124,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BSYNRYMUTXBXSQ-UHFFFAOYSA-N,aspirin,less-dili-concern,2,11296,True,11296,,11296,11296,0,0,0,11296,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BUCORZSTKDOEKQ-UHFFFAOYSA-N,chlordiazepoxide,less-dili-concern,2,129,True,129,,129,129,0,0,0,129,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BUGYDGFZZOZRHP-UHFFFAOYSA-N,memantine,less-dili-concern,2,5619,True,5619,,5619,5619,0,0,0,5619,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BVKZGUZCCUSVTD-UHFFFAOYSA-N,lanthanum carbonate|sodium bicarbonate,no-dili-concern,0,1719,True,1719,,1719,1719,0,0,0,1719,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BWPIARFWQZKAIA-UHFFFAOYSA-N,protriptyline,no-dili-concern,0,13,False,,13,13,13,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:BXZVVICBKDXVGW-NKWVEPMBSA-N,didanosine,most-dili-concern,2,789,True,789,,789,789,0,0,0,789,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BYFMCKSPFYVMOU-UHFFFAOYSA-N,bendazac,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:BYPFEZZEUUWMEJ-UHFFFAOYSA-N,pentoxifylline,ambiguous-dili-concern,1,154,True,154,,154,154,0,0,0,154,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:BZKPWHYZMXOIDC-UHFFFAOYSA-N,acetazolamide,most-dili-concern,2,228,True,228,,228,228,0,0,0,228,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CBEQULMOCCWAQT-WOJGMQOQSA-N,triprolidine,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:CBHCDHNUZWWAPP-UHFFFAOYSA-N,mepazine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:CBPNZQVSJQDFBE-FUXHJELOSA-N,temsirolimus,no-dili-concern,0,2607,True,2607,,2607,2607,0,0,0,2607,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CBVCZFGXHXORBI-PXQQMZJSSA-N,indinavir,ambiguous-dili-concern,1,366,True,366,,366,366,0,0,0,366,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CCQPAEQGAVNNIA-UHFFFAOYSA-N,carboplatin,less-dili-concern,2,9818,True,9818,,9818,9818,0,0,0,9818,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CDCHDCWJMGXXRH-UHFFFAOYSA-N,estazolam,no-dili-concern,0,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CESYKOGBSMNBPD-UHFFFAOYSA-N,methyclothiazide,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:CEUORZQYGODEFX-UHFFFAOYSA-N,aripiprazole,less-dili-concern,2,26566,True,26566,,26566,26566,0,0,0,26566,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CGIGDMFJXJATDK-UHFFFAOYSA-N,indomethacin,most-dili-concern,2,1139,True,1139,,1139,1139,0,0,0,1139,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CIWBSHSKHKDKBQ-JLAZNSOCSA-N,vitamin c,no-dili-concern,0,9,False,,9,9,9,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:CJBJHOAVZSMMDJ-HEXNFIEUSA-N,darunavir,most-dili-concern,2,1259,True,1259,,1259,1259,0,0,0,1259,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CJCSPKMFHVPWAR-JTQLQIEISA-N,methyldopa,most-dili-concern,2,276,True,276,,276,276,0,0,0,276,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CJKGNDLRMLFWEX-IUJNAFBCSA-N,epoetin alfa|erythropoietin,no-dili-concern,0,809,True,809,,809,809,0,0,0,809,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CJOFXWAVKWHTFT-XSFVSMFZSA-N,fluvoxamine,ambiguous-dili-concern,1,616,True,616,,616,616,0,0,0,616,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CLKOFPXJLQSYAH-ABRJDSQDSA-N,bacitracin,no-dili-concern,0,107,True,107,,107,107,0,0,0,107,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CMSMOCZEIVJLDB-UHFFFAOYSA-N,cyclophosphamide,less-dili-concern,2,11140,True,11140,,11140,11140,0,0,0,11140,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CMWTZPSULFXXJA-VIFPVBQESA-N,naproxen,less-dili-concern,2,36077,True,36077,,36077,36077,0,0,0,36077,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:COKMIXFXJJXBQG-NRFANRHFSA-N,tirofiban,no-dili-concern,0,500,True,500,,500,500,0,0,0,500,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:COVZYZSDYWQREU-UHFFFAOYSA-N,busulfan,most-dili-concern,2,2127,True,2127,,2127,2127,0,0,0,2127,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CPTBDICYNRMXFX-UHFFFAOYSA-N,procarbazine,less-dili-concern,2,447,True,447,,447,447,0,0,0,447,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CPZBLNMUGSZIPR-NVXWUHKLSA-N,palonosetron,ambiguous-dili-concern,1,270,True,270,,270,270,0,0,0,270,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CTRLABGOLIVAIY-UHFFFAOYSA-N,oxcarbazepine,less-dili-concern,2,4694,True,4694,,4694,4694,0,0,0,4694,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CUHVIMMYOGQXCV-NSHDSACASA-N,dexmedetomidine,ambiguous-dili-concern,1,400,True,400,,400,400,0,0,0,400,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CUIHSIWYWATEQL-UHFFFAOYSA-N,pazopanib,most-dili-concern,2,10532,True,10532,,10532,10532,0,0,0,10532,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CURUTKGFNZGFSE-UHFFFAOYSA-N,dicyclomine,no-dili-concern,0,156,True,156,,156,156,0,0,0,156,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CXAGHAZMQSCAKJ-WAHHBDPQSA-N,pralnacasan,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:CXOFVDLJLONNDW-UHFFFAOYSA-N,phenytoin,most-dili-concern,2,8888,True,8888,,8888,8888,0,0,0,8888,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CYLWJCABXYDINA-UHFFFAOYSA-N,polythiazide,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:CYQFCXCEBYINGO-IAGOWNOFSA-N,marinol,ambiguous-dili-concern,1,155,True,155,,155,155,0,0,0,155,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CYWFCPPBTWOZSF-UHFFFAOYSA-N,ibufenac,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:CYXKNKQEMFBLER-UHFFFAOYSA-N,perhexiline,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:CZCHIEJNWPNBDE-UHFFFAOYSA-N,benziodarone,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:CZFFBEXEKNGXKS-UHFFFAOYSA-N,raltegravir,most-dili-concern,2,2727,True,2727,,2727,2727,0,0,0,2727,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:CZKPOZZJODAYPZ-LROMGURASA-N,eptifibatide,no-dili-concern,0,996,True,996,,996,996,0,0,0,996,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DBABZHXKTCFAPX-UHFFFAOYSA-N,probenecid,ambiguous-dili-concern,1,18,False,,18,18,18,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:DBEPLOCGEIEOCV-WSBQPABSSA-N,finasteride,less-dili-concern,2,5305,True,5305,,5305,5305,0,0,0,5305,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DBVJJBKOTRCVKF-UHFFFAOYSA-N,etidronic acid,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:DCCSDBARQIPTGU-HSZRJFAPSA-N,fesoterodine,no-dili-concern,0,3841,True,3841,,3841,3841,0,0,0,3841,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DCOPUUMXTXDBNB-UHFFFAOYSA-N,diclofenac,most-dili-concern,2,9264,True,9264,,9264,9264,0,0,0,9264,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DDBREPKUVSBGFI-UHFFFAOYSA-N,phenobarbital,less-dili-concern,2,323,True,323,,323,323,0,0,0,323,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DDLIGBOFAVUZHB-UHFFFAOYSA-N,midazolam,no-dili-concern,0,922,True,922,,922,922,0,0,0,922,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DDUHZTYCFQRHIY-RBHXEPJQSA-N,griseofulvin,most-dili-concern,2,50,True,50,,50,50,0,0,0,50,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DEQANNDTNATYII-OULOTJBUSA-N,octreotide,less-dili-concern,2,8038,True,8038,,8038,8038,0,0,0,8038,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DGBIGWXXNGSACT-UHFFFAOYSA-N,clonazepam,less-dili-concern,2,4545,True,4545,,4545,4545,0,0,0,4545,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DGMZLCLHHVYDIS-UHFFFAOYSA-N,clometacin,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:DHHVAGZRUROJKS-UHFFFAOYSA-N,phentermine,less-dili-concern,2,487,True,487,,487,487,0,0,0,487,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DIWRORZWFLOCLC-UHFFFAOYSA-N,lorazepam,less-dili-concern,2,3759,True,3759,,3759,3759,0,0,0,3759,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DJBNUMBKLMJRSA-UHFFFAOYSA-N,flecainide,less-dili-concern,2,670,True,670,,670,670,0,0,0,670,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DKJJVAGXPKPDRL-UHFFFAOYSA-N,tiludronate,no-dili-concern,0,7,False,,7,7,7,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:DKNWSYNQZKUICI-UHFFFAOYSA-N,amantadine,ambiguous-dili-concern,1,301,True,301,,301,301,0,0,0,301,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DKYWVDODHFEZIM-UHFFFAOYSA-N,ketoprofen,less-dili-concern,2,212,True,212,,212,212,0,0,0,212,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DLJKPYFALUEJCK-IIELGFQLSA-N,carboprost tromethamine,no-dili-concern,0,28,True,28,,28,28,0,0,0,28,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DMDGGSIALPNSEE-UHFFFAOYSA-N,hydroflumethiazide,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:DMJNNHOOLUXYBV-PQTSNVLCSA-N,meropenem,less-dili-concern,2,966,True,966,,966,966,0,0,0,966,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DNXHEGUUPJUMQT-CBZIJGRNSA-N,estrone,ambiguous-dili-concern,1,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:DOAKLVKFURWEDJ-QCMAZARJSA-N,daptomycin,less-dili-concern,2,4072,True,4072,,4072,4072,0,0,0,4072,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DOMWKUIIPQCAJU-LJHIYBGHSA-N,hydroxyprogesterone caproate,ambiguous-dili-concern,1,492,True,492,,492,492,0,0,0,492,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DOMXUEMWDBAQBQ-WEVVVXLNSA-N,terbinafine,most-dili-concern,2,4287,True,4287,,4287,4287,0,0,0,4287,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DQCKKXVULJGBQN-XFWGSAIBSA-N,naltrexone,ambiguous-dili-concern,1,1662,True,1662,,1662,1662,0,0,0,1662,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DQMZLTXERSFNPB-UHFFFAOYSA-N,primidone,no-dili-concern,0,272,True,272,,272,272,0,0,0,272,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DRHKJLXJIQTDTD-OAHLLOKOSA-N,tamsulosin,less-dili-concern,2,5780,True,5780,,5780,5780,0,0,0,5780,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DTGLZDAWLRGWQN-UHFFFAOYSA-N,prasugrel hydrochloride,less-dili-concern,2,4939,True,4939,,4939,4939,0,0,0,4939,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DUGOZIWVEXMGBE-CHWSQXEVSA-N,dexmethylphenidate,less-dili-concern,2,686,True,686,,686,686,0,0,0,686,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DUGOZIWVEXMGBE-UHFFFAOYSA-N,methylphenidate,less-dili-concern,2,18487,True,18487,,18487,18487,0,0,0,18487,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DXCDTAQKDOXTKV-UHFFFAOYSA-N,tetrabamate,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:DYDCUQKUCUHJBH-UWTATZPHSA-N,cycloserine,ambiguous-dili-concern,1,59,True,59,,59,59,0,0,0,59,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:DZGWFCGJZKJUFP-UHFFFAOYSA-N,tyramine,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:FABPRXSRWADJSP-MEDUHNTESA-N,moxifloxacin,less-dili-concern,2,11328,True,11328,,11328,11328,0,0,0,11328,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FABUFPQFXZVHFB-PVYNADRNSA-N,ixabepilone,ambiguous-dili-concern,1,1004,True,1004,,1004,1004,0,0,0,1004,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FAEKWTJYAYMJKF-QHCPKHFHSA-N,repaglinide,less-dili-concern,2,394,True,394,,394,394,0,0,0,394,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FAGUFWYHJQFNRV-UHFFFAOYSA-N,colestipol,less-dili-concern,2,187,True,187,,187,187,0,0,0,187,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FAKRSMQSSFJEIM-RQJHMYQMSA-N,captopril,less-dili-concern,2,323,True,323,,323,323,0,0,0,323,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FASDKYOPVNHBLU-ZETCQYMHSA-N,pramipexole,ambiguous-dili-concern,1,4907,True,4907,,4907,4907,0,0,0,4907,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FBOUYBDGKBSUES-VXKWHMMOSA-N,solifenacin,less-dili-concern,2,7279,True,7279,,7279,7279,0,0,0,7279,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FBOZXECLQNJBKD-ZDUSSCGKSA-N,methotrexate,most-dili-concern,2,11994,True,11994,,11994,11994,0,0,0,11994,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FBPFZTCFMRRESA-JGWLITMVSA-N,sorbitol,no-dili-concern,0,13,False,,13,13,13,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FBPFZTCFMRRESA-KVTDHHQDSA-N,mannitol,no-dili-concern,0,155,True,155,,155,155,0,0,0,155,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FDKXTQMXEQVLRF-ZHACJKMWSA-N,dacarbazine,most-dili-concern,2,465,True,465,,465,465,0,0,0,465,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FELGMEQIXOGIFQ-UHFFFAOYSA-N,ondansetron,less-dili-concern,2,3969,True,3969,,3969,3969,0,0,0,3969,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FEWJPZIEWOKRBE-JCYAYHJZSA-N,cysteamine,ambiguous-dili-concern,1,286,True,286,,286,286,0,0,0,286,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FEZBIKUBAYAZIU-UHFFFAOYSA-N,trimethobenzamide,ambiguous-dili-concern,1,42,True,42,,42,42,0,0,0,42,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FFEARJCKVFRZRR-BYPYZUCNSA-N,l-methionine,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:FFGPTBGBLSHEPO-UHFFFAOYSA-N,carbamazepine,most-dili-concern,2,11218,True,11218,,11218,11218,0,0,0,11218,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FFINMCNLQNTKLU-UHFFFAOYSA-N,iodipamide meglumine,no-dili-concern,0,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FFTVPQUHLQBXQZ-KVUCHLLUSA-N,minocycline,most-dili-concern,2,1835,True,1835,,1835,1835,0,0,0,1835,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FIBJDTSHOUXTKV-BRHMIFOHSA-N,lepirudin,ambiguous-dili-concern,1,31,True,31,,31,31,0,0,0,31,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FJLBFSROUSIWMA-UHFFFAOYSA-N,metyrapone,no-dili-concern,0,88,True,88,,88,88,0,0,0,88,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FJLGEFLZQAZZCD-JUFISIKESA-N,fluvastatin,less-dili-concern,2,887,True,887,,887,887,0,0,0,887,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FLOSMHQXBMRNHR-UHFFFAOYSA-N,methazolamide,less-dili-concern,2,12,False,,12,12,12,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FNKQXYHWGSIFBK-RPDRRWSUSA-N,tetrahydrobiopterin,no-dili-concern,0,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FNYLWPVRPXGIIP-UHFFFAOYSA-N,triamterene,less-dili-concern,2,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FOCVUCIESVLUNU-UHFFFAOYSA-N,thiotepa,less-dili-concern,2,19,False,,19,19,19,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FPPNZSSZRUTDAP-UWFZAAFLSA-N,carbenicillin,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:FPVKHBSQESCIEP-JQCXWYLXSA-N,pentostatin,most-dili-concern,2,266,True,266,,266,266,0,0,0,266,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FPZLLRFZJZRHSY-HJYUBDRYSA-N,tigecycline,most-dili-concern,2,1184,True,1184,,1184,1184,0,0,0,1184,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FSVJFNAIGNNGKK-UHFFFAOYSA-N,praziquantel,ambiguous-dili-concern,1,59,True,59,,59,59,0,0,0,59,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FTALBRSUTCGOEG-UHFFFAOYSA-N,riluzole,most-dili-concern,2,370,True,370,,370,370,0,0,0,370,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:FTCYIGBVOHNHCD-UHFFFAOYSA-N,isaxonine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:FTFRZXFNZVCRSK-UHFFFAOYSA-N,falnidamol,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:FUBVWMNBEHXPSU-UHFFFAOYSA-N,moricizine,ambiguous-dili-concern,1,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FVTCRASFADXXNN-SCRDCRAPSA-N,riboflavin,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:FZSPJBYOKQPKCD-UHFFFAOYSA-N,alaproclate,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:GAGWJHPBXLXJQN-UORFTKCHSA-N,capecitabine,less-dili-concern,2,16836,True,16836,,16836,16836,0,0,0,16836,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GBABOYUKABKIAF-IELIFDKJSA-N,vinorelbine,ambiguous-dili-concern,1,1471,True,1471,,1471,1471,0,0,0,1471,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GBBSUAFBMRNDJC-INIZCTEOSA-N,eszopiclone,less-dili-concern,2,9549,True,9549,,9549,9549,0,0,0,9549,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GBXSMTUPTTWBMN-XIRDDKMYSA-N,enalapril,less-dili-concern,2,2162,True,2162,,2162,2162,0,0,0,2162,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GCFBRXLSHGKWDP-XCGNWRKASA-N,cefoperazone,less-dili-concern,2,81,True,81,,81,81,0,0,0,81,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GCKFUYQCUCGESZ-BPIQYHPVSA-N,etonogestrel,ambiguous-dili-concern,1,18082,True,18082,,18082,18082,0,0,0,18082,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GCKMFJBGXUYNAG-HLXURNFRSA-N,methyltestosterone,less-dili-concern,2,6,False,,6,6,6,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:GDLBFKVLRPITMI-UHFFFAOYSA-N,diazoxide,ambiguous-dili-concern,1,194,True,194,,194,194,0,0,0,194,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GDLIGKIOYRNHDA-UHFFFAOYSA-N,clomipramine,most-dili-concern,2,437,True,437,,437,437,0,0,0,437,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GECBBEABIDMGGL-UHFFFAOYSA-N,nabilone,no-dili-concern,0,37,True,37,,37,37,0,0,0,37,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GFBKORZTTCHDGY-UWVJOHFNSA-N,thiothixene,ambiguous-dili-concern,1,150,True,150,,150,150,0,0,0,150,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GFIJNRVAKGFPGQ-LIJARHBVSA-N,leuprolide,less-dili-concern,2,15831,True,15831,,15831,15831,0,0,0,15831,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GGCSSNBKKAUURC-UHFFFAOYSA-N,sufentanil,no-dili-concern,0,28,True,28,,28,28,0,0,0,28,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GGXKWVWZWMLJEH-UHFFFAOYSA-N,famciclovir,ambiguous-dili-concern,1,393,True,393,,393,393,0,0,0,393,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GHASVSINZRGABV-UHFFFAOYSA-N,fluorouracil,less-dili-concern,2,6591,True,6591,,6591,6591,0,0,0,6591,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GHOSNRCGJFBJIB-UHFFFAOYSA-N,candesartan,less-dili-concern,2,189,True,189,,189,189,0,0,0,189,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GIJXKZJWITVLHI-UHFFFAOYSA-N,benztropine,no-dili-concern,0,187,True,187,,187,187,0,0,0,187,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GIUYCYHIANZCFB-FJFJXFQQSA-N,fludarabine,no-dili-concern,0,3765,True,3765,,3765,3765,0,0,0,3765,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GJJFMKBJSRMPLA-HIFRSBDPSA-N,milnacipran,most-dili-concern,2,2119,True,2119,,2119,2119,0,0,0,2119,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GJNXBNATEDXMAK-PFLSVRRQSA-N,ganirelix acetate,no-dili-concern,0,188,True,188,,188,188,0,0,0,188,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GJPICJJJRGTNOD-UHFFFAOYSA-N,bosentan,most-dili-concern,2,22439,True,22439,,22439,22439,0,0,0,22439,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GJQPMPFPNINLKP-UHFFFAOYSA-N,dichlorphenamide,no-dili-concern,0,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:GJSURZIOUXUGAL-UHFFFAOYSA-N,clonidine,ambiguous-dili-concern,1,3558,True,3558,,3558,3558,0,0,0,3558,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GKIRPKYJQBWNGO-UHFFFAOYSA-N,clomiphene,less-dili-concern,2,443,True,443,,443,443,0,0,0,443,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GKNPSSNBBWDAGH-UHFFFAOYSA-N,mepenzolate,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:GKTWGGQPFAXNFI-HNNXBMFYSA-N,clopidogrel,less-dili-concern,2,17512,True,17512,,17512,17512,0,0,0,17512,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GLVAUDGFNGKCSF-UHFFFAOYSA-N,mercaptopurine,most-dili-concern,2,798,True,798,,798,798,0,0,0,798,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GMHKMTDVRCWUDX-UHFFFAOYSA-N,mephenytoin,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:GMRQFYUYWCNGIN-NKMMMXOESA-N,calcitriol,no-dili-concern,0,526,True,526,,526,526,0,0,0,526,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GNXFOGHNGIVQEH-UHFFFAOYSA-N,methocarbamol,ambiguous-dili-concern,1,146,True,146,,146,146,0,0,0,146,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GOEMGAFJFRBGGG-UHFFFAOYSA-N,acebutolol,less-dili-concern,2,56,True,56,,56,56,0,0,0,56,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GOTYRUGSSMKFNF-UHFFFAOYSA-N,lenalidomide,less-dili-concern,2,85274,True,85274,,85274,85274,0,0,0,85274,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GPRBEKHLDVQUJE-QSWIMTSFSA-N,cefotaxime,less-dili-concern,2,326,True,326,,326,326,0,0,0,326,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GPXLMGHLHQJAGZ-JTDSTZFVSA-N,nafcillin,less-dili-concern,2,221,True,221,,221,221,0,0,0,221,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GQYIWUVLTXOXAJ-UHFFFAOYSA-N,lomustine,less-dili-concern,2,54,True,54,,54,54,0,0,0,54,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GSDSWSVVBLHKDQ-JTQLQIEISA-N,levofloxacin,most-dili-concern,2,15696,True,15696,,15696,15696,0,0,0,15696,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GSDSWSVVBLHKDQ-UHFFFAOYSA-N,ofloxacin,less-dili-concern,2,381,True,381,,381,381,0,0,0,381,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GSNHKUDZZFZSJB-QUMGSSFMSA-N,maraviroc,most-dili-concern,2,676,True,676,,676,676,0,0,0,676,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GUTXTARXLVFHDK-UHFFFAOYSA-N,haloperidol decanoate,less-dili-concern,2,590,True,590,,590,590,0,0,0,590,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GUXHBMASAHGULD-SEYHBJAFSA-N,demeclocycline,ambiguous-dili-concern,1,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GVEAYVLWDAFXET-XGHATYIMSA-N,pancuronium,no-dili-concern,0,51,True,51,,51,51,0,0,0,51,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GVJHHUAWPYXKBD-IEOSBIPESA-N,vitamin e,no-dili-concern,0,10,False,,10,10,10,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:GVOUFPWUYJWQSK-UHFFFAOYSA-N,cyclofenil,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:GWNOTCOIYUNTQP-FQLXRVMXSA-N,aplaviroc,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:GWOFUCIGLDBNKM-UHFFFAOYSA-N,glafenine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:GXJABQQUPOEUTA-RDJZCZTQSA-N,bortezomib,most-dili-concern,2,14304,True,14304,,14304,14304,0,0,0,14304,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GXPHKUHSUJUWKP-UHFFFAOYSA-N,troglitazone,most-dili-concern,2,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:GYDJEQRTZSCIOI-LJGSYFOKSA-N,tranexamic acid,no-dili-concern,0,384,True,384,,384,384,0,0,0,384,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GYHCTFXIZSNGJT-UHFFFAOYSA-N,tolvaptan,most-dili-concern,2,1687,True,1687,,1687,1687,0,0,0,1687,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:GZUITABIAKMVPG-UHFFFAOYSA-N,raloxifene,less-dili-concern,2,6664,True,6664,,6664,6664,0,0,0,6664,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HAPOVYFOVVWLRS-UHFFFAOYSA-N,ethosuximide,ambiguous-dili-concern,1,243,True,243,,243,243,0,0,0,243,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HAWPXGHAZFHHAD-UHFFFAOYSA-N,mechlorethamine,ambiguous-dili-concern,1,383,True,383,,383,383,0,0,0,383,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HBOMLICNUCNMMY-XLPZGREQSA-N,zidovudine,most-dili-concern,2,1758,True,1758,,1758,1758,0,0,0,1758,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HCFDWZZGGLSKEP-UHFFFAOYSA-N,doxylamine,no-dili-concern,0,427,True,427,,427,427,0,0,0,427,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HCYAFALTSJYZDH-UHFFFAOYSA-N,desipramine,ambiguous-dili-concern,1,59,True,59,,59,59,0,0,0,59,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HDACQVRGBOVJII-JBDAPHQKSA-N,ramipril,less-dili-concern,2,6630,True,6630,,6630,6630,0,0,0,6630,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HDOVUKNUBWVHOX-QMMMGPOBSA-N,valaciclovir,less-dili-concern,2,77,True,77,,77,77,0,0,0,77,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HDWIHXWEUNVBIY-UHFFFAOYSA-N,bendroflumethiazide,less-dili-concern,2,57,True,57,,57,57,0,0,0,57,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HEFNNWSXXWATRW-UHFFFAOYSA-N,ibuprofen,less-dili-concern,2,24811,True,24811,,24811,24811,0,0,0,24811,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HEMJJKBWTPKOJG-UHFFFAOYSA-N,gemfibrozil,most-dili-concern,2,768,True,768,,768,768,0,0,0,768,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HHRZAEJMHSGZNP-UHFFFAOYSA-N,mebanazine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:HHXHVIJIIXKSOE-QILQGKCVSA-N,histrelin acetate,ambiguous-dili-concern,1,551,True,551,,551,551,0,0,0,551,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HHZIURLSWUIHRB-UHFFFAOYSA-N,nilotinib,most-dili-concern,2,9247,True,9247,,9247,9247,0,0,0,9247,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HJLSLZFTEKNLFI-UHFFFAOYSA-N,tinidazole,less-dili-concern,2,31,True,31,,31,31,0,0,0,31,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HKVAMNSJSFKALM-GKUWKFKPSA-N,everolimus,less-dili-concern,2,11659,True,11659,,11659,11659,0,0,0,11659,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HKXBNHCUPKIYDM-CGMHZMFXSA-N,doxercalciferol,ambiguous-dili-concern,1,324,True,324,,324,324,0,0,0,324,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HMJIYCCIJYRONP-UHFFFAOYSA-N,isradipine,less-dili-concern,2,139,True,139,,139,139,0,0,0,139,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HOMGKSMUEGBAAB-UHFFFAOYSA-N,ifosfamide,less-dili-concern,2,1129,True,1129,,1129,1129,0,0,0,1129,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HPHUVLMMVZITSG-LURJTMIESA-N,levetiracetam,less-dili-concern,2,12834,True,12834,,12834,12834,0,0,0,12834,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HPJKCIUCZWXJDR-UHFFFAOYSA-N,letrozole,less-dili-concern,2,4794,True,4794,,4794,4794,0,0,0,4794,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HPNRHPKXQZSDFX-OAQDCNSJSA-N,nesiritide,no-dili-concern,0,235,True,235,,235,235,0,0,0,235,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HPNSFSBZBAHARI-RUDMXATFSA-N,mycophenolic acid,ambiguous-dili-concern,1,917,True,917,,917,917,0,0,0,917,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HSMNQINEKMPTIC-UHFFFAOYSA-N,aminohippurate,no-dili-concern,0,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:HSRJKNPTNIJEKV-UHFFFAOYSA-N,guaifenesin,no-dili-concern,0,1266,True,1266,,1266,1266,0,0,0,1266,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HSUGRBWQSSZJOP-RTWAWAEBSA-N,diltiazem,most-dili-concern,2,3489,True,3489,,3489,3489,0,0,0,3489,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HTIQEAQVCYTUBX-UHFFFAOYSA-N,amlodipine,less-dili-concern,2,14335,True,14335,,14335,14335,0,0,0,14335,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HTQBXNHDCUEHJF-XWLPCZSASA-N,exenatide,no-dili-concern,0,6224,True,6224,,6224,6224,0,0,0,6224,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HTTJABKRGRZYRN-UHFFFAOYSA-N,heparin sodium,less-dili-concern,2,8876,True,8876,,8876,8876,0,0,0,8876,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HUNXMJYCHXQEGX-UHFFFAOYSA-N,zaleplon,no-dili-concern,0,370,True,370,,370,370,0,0,0,370,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HUPFGZXOMWLGNK-UHFFFAOYSA-N,diflunisal,most-dili-concern,2,19,False,,19,19,19,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:HVFLCNVBZFFHBT-ZKDACBOMSA-O,cefepime,less-dili-concern,2,778,True,778,,778,778,0,0,0,778,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HWHLPVGTWGOCJO-UHFFFAOYSA-N,trihexyphenidyl,no-dili-concern,0,109,True,109,,109,109,0,0,0,109,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HXGBXQDTNZMWGS-RUZDIDTESA-N,darifenacin,no-dili-concern,0,1850,True,1850,,1850,1850,0,0,0,1850,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HXHWSAZORRCQMX-UHFFFAOYSA-N,albendazole,most-dili-concern,2,345,True,345,,345,345,0,0,0,345,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HXRSXEDVVARPHP-UHFFFAOYSA-N,niperotidine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:HYAFETHFCAUJAY-UHFFFAOYSA-N,pioglitazone,less-dili-concern,2,10733,True,10733,,10733,10733,0,0,0,10733,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HYIMSNHJOBLJNT-UHFFFAOYSA-N,nifedipine,less-dili-concern,2,2710,True,2710,,2710,2710,0,0,0,2710,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HYPPXZBJBPSRLK-UHFFFAOYSA-N,diphenoxylate,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:HYWYRSMBCFDLJT-UHFFFAOYSA-N,nimesulide,most-dili-concern,2,41,True,41,,41,41,0,0,0,41,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:HYYBABOKPJLUIN-UHFFFAOYSA-N,mefenamic acid,most-dili-concern,2,103,True,103,,103,103,0,0,0,103,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IAKHMKGGTNLKSZ-INIZCTEOSA-N,colchicine,ambiguous-dili-concern,1,1034,True,1034,,1034,1034,0,0,0,1034,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IBAQFPQHRJAVAV-ULAWRXDQSA-N,miglitol,no-dili-concern,0,263,True,263,,263,263,0,0,0,263,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ICMWWNHDUZJFDW-DHODBPELSA-N,oxymetholone,most-dili-concern,2,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:IDBPHNDTYPBSNI-UHFFFAOYSA-N,alfentanil,no-dili-concern,0,11,False,,11,11,11,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:IDLFZVILOHSSID-OVLDLUHVSA-N,corticotropin,no-dili-concern,0,1216,True,1216,,1216,1216,0,0,0,1216,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IEDVJHCEMCRBQM-UHFFFAOYSA-N,trimethoprim,less-dili-concern,2,770,True,770,,770,770,0,0,0,770,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IENZQIKPVFGBNW-UHFFFAOYSA-N,prazosin,ambiguous-dili-concern,1,234,True,234,,234,234,0,0,0,234,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IFKLAQQSCNILHL-QHAWAJNXSA-N,butorphanol,no-dili-concern,0,1309,True,1309,,1309,1309,0,0,0,1309,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IHUNBGSDBOWDMA-AQFIFDHZSA-N,acitretin,most-dili-concern,2,1117,True,1117,,1117,1117,0,0,0,1117,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IIDJRNMFWXDHID-UHFFFAOYSA-N,risedronate,ambiguous-dili-concern,1,3366,True,3366,,3366,3366,0,0,0,3366,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IKBKZGMPCYNSLU-RGVLZGJSSA-N,tegaserod,ambiguous-dili-concern,1,2922,True,2922,,2922,2922,0,0,0,2922,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IKENVDNFQMCRTR-UHFFFAOYSA-N,conivaptan,no-dili-concern,0,48,True,48,,48,48,0,0,0,48,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IKMPWMZBZSAONZ-UHFFFAOYSA-N,quazepam,no-dili-concern,0,23,True,23,,23,23,0,0,0,23,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ILVYCEVXHALBSC-OTBYEXOQSA-N,mivacurium,no-dili-concern,0,31,True,31,,31,31,0,0,0,31,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IMONTRJLAWHYGT-ZCPXKWAGSA-N,norethindrone acetate,no-dili-concern,0,275,True,275,,275,275,0,0,0,275,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IMWZZHHPURKASS-UHFFFAOYSA-N,metaxalone,less-dili-concern,2,735,True,735,,735,735,0,0,0,735,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IMYZQPCYWPFTAG-UHFFFAOYSA-N,mecamylamine,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:IMZMKUWMOSJXDT-UHFFFAOYSA-N,cromoglicate,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:INDBQLZJXZLFIT-UHFFFAOYSA-N,primaquine,no-dili-concern,0,35,True,35,,35,35,0,0,0,35,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:INJOMKTZOLKMBF-UHFFFAOYSA-N,guanfacine,ambiguous-dili-concern,1,899,True,899,,899,899,0,0,0,899,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:INWLQCZOYSRPNW-UHFFFAOYSA-N,mepivacaine,less-dili-concern,2,173,True,173,,173,173,0,0,0,173,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IPEHBUMCGVEMRF-UHFFFAOYSA-N,pyrazinamide,less-dili-concern,2,145,True,145,,145,145,0,0,0,145,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IPOKCKJONYRRHP-UHFFFAOYSA-N,balsalazide,ambiguous-dili-concern,1,188,True,188,,188,188,0,0,0,188,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IPVFGAYTKQKGBM-BYPJNBLXSA-N,fialuridine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:IPVQLZZIHOAWMC-QXKUPLGCSA-N,perindopril,ambiguous-dili-concern,1,268,True,268,,268,268,0,0,0,268,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IQFYYKKMVGJFEH-CSMHCCOUSA-N,telbivudine,ambiguous-dili-concern,1,166,True,166,,166,166,0,0,0,166,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IQPSEEYGBUAQFF-UHFFFAOYSA-N,pantoprazole,less-dili-concern,2,5113,True,5113,,5113,5113,0,0,0,5113,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IQUHNCOJRJBMSU-UHFFFAOYSA-N,gadoteridol,no-dili-concern,0,371,True,371,,371,371,0,0,0,371,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IRSCQMHQWWYFCW-UHFFFAOYSA-N,ganciclovir,ambiguous-dili-concern,1,446,True,446,,446,446,0,0,0,446,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IRYJRGCIQBGHIV-UHFFFAOYSA-N,trimethadione,ambiguous-dili-concern,1,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ITRJWOMZKQRYTA-RFZYENFJSA-N,cortisone acetate,no-dili-concern,0,170,True,170,,170,170,0,0,0,170,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IVBHGBMCVLDMKU-GXNBUGAJSA-N,piperacillin,ambiguous-dili-concern,1,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IWUCXVSUMQZMFG-AFCXAGJDSA-N,ribavirin,less-dili-concern,2,9023,True,9023,,9023,9023,0,0,0,9023,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IWVCMVBTMGNXQD-PXOLEDIWSA-N,oxytetracycline,ambiguous-dili-concern,1,16,False,,16,16,16,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:IXOXBSCIXZEQEQ-UHTZMRCNSA-N,nelarabine,less-dili-concern,2,261,True,261,,261,261,0,0,0,261,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IXTMWRCNAAVVAI-UHFFFAOYSA-N,dofetilide,less-dili-concern,2,3546,True,3546,,3546,3546,0,0,0,3546,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IYIKLHRQXLHMJQ-UHFFFAOYSA-N,amiodarone,most-dili-concern,2,7120,True,7120,,7120,7120,0,0,0,7120,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IZEKFCXSFNUWAM-UHFFFAOYSA-N,dipyridamole,ambiguous-dili-concern,1,604,True,604,,604,604,0,0,0,604,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:IZTQOLKUZKXIRV-YRVFCXMDSA-N,sincalide,no-dili-concern,0,65,True,65,,65,65,0,0,0,65,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JAPHQRWPEGVNBT-UTUOFQBUSA-N,loracarbef,less-dili-concern,2,24,True,24,,24,24,0,0,0,24,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JAQUASYNZVUNQP-USXIJHARSA-N,levorphanol,no-dili-concern,0,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:JAUOIFJMECXRGI-UHFFFAOYSA-N,desloratadine,less-dili-concern,2,784,True,784,,784,784,0,0,0,784,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JBIWCJUYHHGXTC-AKNGSSGZSA-N,doxycycline,less-dili-concern,2,2798,True,2798,,2798,2798,0,0,0,2798,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JBKPUQTUERUYQE-UHFFFAOYSA-O,pralidoxime,ambiguous-dili-concern,1,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:JBMKAUGHUNFTOL-UHFFFAOYSA-N,chlorothiazide,less-dili-concern,2,11,False,,11,11,11,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:JCCNYMKQOSZNPW-UHFFFAOYSA-N,loratadine,no-dili-concern,0,9103,True,9103,,9103,9103,0,0,0,9103,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JCKYGMPEJWAADB-UHFFFAOYSA-N,chlorambucil,less-dili-concern,2,606,True,606,,606,606,0,0,0,606,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JCQLYHFGKNRPGE-RUKGUBFJSA-N,lactulose,no-dili-concern,0,211,True,211,,211,211,0,0,0,211,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JFPVXVDWJQMJEE-IZRZKJBUSA-N,cefuroxime,less-dili-concern,2,1562,True,1562,,1562,1562,0,0,0,1562,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JFRLWWDJCFYFSU-UHFFFAOYSA-N,clomacran,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:JFVZFKDSXNQEJW-CQSZACIVSA-N,tenofovir,less-dili-concern,2,85,True,85,,85,85,0,0,0,85,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JGSARLDLIJGVTE-MBNYWOFBSA-N,penicillin g,less-dili-concern,2,409,True,409,,409,409,0,0,0,409,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JHVAMHSQVVQIOT-FUVWCVBOSA-N,anidulafungin,most-dili-concern,2,134,True,134,,134,134,0,0,0,134,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JIVPVXMEBJLZRO-UHFFFAOYSA-N,chlorthalidone,ambiguous-dili-concern,1,109,True,109,,109,109,0,0,0,109,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JJCFRYNCJDLXIK-UHFFFAOYSA-N,cyproheptadine,less-dili-concern,2,56,True,56,,56,56,0,0,0,56,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JKKFKPJIXZFSSB-CBZIJGRNSA-N,estropipate,ambiguous-dili-concern,1,112,True,112,,112,112,0,0,0,112,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JKKFKPJIXZFSSB-GUZDXLFXSA-N,"Estrogens, Conjugated",ambiguous-dili-concern,1,9792,True,9792,,9792,9792,0,0,0,9792,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JKOQGQFVAUAYPM-UHFFFAOYSA-N,amifostine,no-dili-concern,0,508,True,508,,508,508,0,0,0,508,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JLRGJRBPOGGCBT-UHFFFAOYSA-N,tolbutamide,ambiguous-dili-concern,1,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:JMOVFFLYGIQXMM-UHFFFAOYSA-N,tilbroquinol,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:JNIIDKODPGHQSS-FHLJGSFWSA-N,capreomycin,ambiguous-dili-concern,1,25,True,25,,25,25,0,0,0,25,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JNMRHUJNCSQMMB-UHFFFAOYSA-N,sulfathiazole,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:JOFWLTCLBGQGBO-UHFFFAOYSA-N,triazolam,ambiguous-dili-concern,1,830,True,830,,830,830,0,0,0,830,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JPGUEMQIAGJQSJ-UHFFFAOYSA-N,triacetyldiphenolisatin,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:JQSHBVHOMNKWFT-DTORHVGOSA-N,varenicline,less-dili-concern,2,61481,True,61481,,61481,61481,0,0,0,61481,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JQXXHWHPUNPDRT-WLSIYKJHSA-N,rifampin,most-dili-concern,2,1322,True,1322,,1322,1322,0,0,0,1322,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JRTIDHTUMYMPRU-UHFFFAOYSA-N,alpidem,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:JRURYQJSLYLRLN-BJMVGYQFSA-N,entacapone,less-dili-concern,2,1032,True,1032,,1032,1032,0,0,0,1032,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JRWZLRBJNMZMFE-UHFFFAOYSA-N,dobutamine,no-dili-concern,0,355,True,355,,355,355,0,0,0,355,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JSDRRTOADPPCHY-HSQYWUDLSA-N,quinapril,less-dili-concern,2,872,True,872,,872,872,0,0,0,872,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JSWZEAMFRNKZNL-UHFFFAOYSA-N,alosetron,less-dili-concern,2,525,True,525,,525,525,0,0,0,525,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JTEGQNOMFQHVDC-NKWVEPMBSA-N,lamivudine,less-dili-concern,2,2843,True,2843,,2843,2843,0,0,0,2843,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JUKPWJGBANNWMW-VWBFHTRKSA-N,eplerenone,less-dili-concern,2,645,True,645,,645,645,0,0,0,645,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JURKNVYFZMSNLP-UHFFFAOYSA-N,cyclobenzaprine,less-dili-concern,2,1182,True,1182,,1182,1182,0,0,0,1182,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JUZNIMUFDBIJCM-ANEDZVCMSA-N,ertapenem,ambiguous-dili-concern,1,1327,True,1327,,1327,1327,0,0,0,1327,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JVLBPIPGETUEET-GAAHOAFPSA-O,methylnaltrexone bromide,no-dili-concern,0,199,True,199,,199,199,0,0,0,199,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JVTAAEKCZFNVCJ-UHFFFAOYSA-N,sodium lactate,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:JWBOIMRXGHLCPP-UHFFFAOYSA-N,mitotane,no-dili-concern,0,241,True,241,,241,241,0,0,0,241,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JWHAUXFOSRPERK-UHFFFAOYSA-N,propafenone,less-dili-concern,2,1349,True,1349,,1349,1349,0,0,0,1349,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JWJOTENAMICLJG-QWBYCMEYSA-N,dutasteride,no-dili-concern,0,5268,True,5268,,5268,5268,0,0,0,5268,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JWZZKOKVBUJMES-UHFFFAOYSA-N,isoproterenol,no-dili-concern,0,29,True,29,,29,29,0,0,0,29,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JXLYSJRDGCGARV-CFWMRBGOSA-N,vinblastine,less-dili-concern,2,92,True,92,,92,92,0,0,0,92,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JYIKNQVWKBUSNH-OGZDCFRISA-N,caspofungin,ambiguous-dili-concern,1,1212,True,1212,,1212,1212,0,0,0,1212,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JZQKKSLKJUAGIC-UHFFFAOYSA-N,pindolol,no-dili-concern,0,50,True,50,,50,50,0,0,0,50,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:JZRWCGZRTZMZEH-UHFFFAOYSA-N,thiamine,no-dili-concern,0,9,False,,9,9,9,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:JZUFKLXOESDKRF-UHFFFAOYSA-N,hydrochlorothiazide,less-dili-concern,2,2606,True,2606,,2606,2606,0,0,0,2606,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KANJSNBRCNMZMV-ABRZTLGGSA-N,fondaparinux sodium,less-dili-concern,2,4824,True,4824,,4824,4824,0,0,0,4824,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KAQKFAOMNZTLHT-OZUDYXHBSA-N,epoprostenol,ambiguous-dili-concern,1,4825,True,4825,,4825,4825,0,0,0,4825,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KBOPZPXVLCULAV-UHFFFAOYSA-N,mesalazine,less-dili-concern,2,69,True,69,,69,69,0,0,0,69,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KBZOIRJILGZLEJ-LGYYRGKSSA-N,Argipressin,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:KCXVZYZYPLLWCC-UHFFFAOYSA-N,edetic acid,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:KDLRVYVGXIQJDK-AWPVFWJPSA-N,clindamycin,less-dili-concern,2,2898,True,2898,,2898,2898,0,0,0,2898,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KHOITXIGCFIULA-UHFFFAOYSA-N,bisacodyl,no-dili-concern,0,93,True,93,,93,93,0,0,0,93,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KHPKQFYUPIUARC-UHFFFAOYSA-N,lumiracoxib,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:KJADKKWYZYXHBB-XBWDGYHZSA-N,topiramate,less-dili-concern,2,10167,True,10167,,10167,10167,0,0,0,10167,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KKZJGLLVHKMTCM-UHFFFAOYSA-N,mitoxantrone,less-dili-concern,2,1310,True,1310,,1310,1310,0,0,0,1310,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KLBQZWRITKRQQV-UHFFFAOYSA-N,thioridazine,less-dili-concern,2,136,True,136,,136,136,0,0,0,136,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KNAHARQHSZJURB-UHFFFAOYSA-N,propylthiouracil,most-dili-concern,2,232,True,232,,232,232,0,0,0,232,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KNHUKKLJHYUCFP-UHFFFAOYSA-N,clofibrate,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:KOHIRBRYDXPAMZ-YHBROIRLSA-N,nebivolol,ambiguous-dili-concern,1,1739,True,1739,,1739,1739,0,0,0,1739,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KORNTPPJEAJQIU-KJXAQDMKSA-N,cabergoline,no-dili-concern,0,1666,True,1666,,1666,1666,0,0,0,1666,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KPBZROQVTHLCDU-UHFFFAOYSA-N,clevidipine,no-dili-concern,0,133,True,133,,133,133,0,0,0,133,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KPJZHOPZRAFDTN-ZRGWGRIASA-N,methysergide,no-dili-concern,0,18,False,,18,18,18,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:KPYSYYIEGFHWSV-UHFFFAOYSA-N,baclofen,less-dili-concern,2,13467,True,13467,,13467,13467,0,0,0,13467,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KQKPFRSPSRPDEB-UHFFFAOYSA-N,sumatriptan,ambiguous-dili-concern,1,8270,True,8270,,8270,8270,0,0,0,8270,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KQPKPCNLIDLUMF-UHFFFAOYSA-N,secobarbital,ambiguous-dili-concern,1,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:KQXKVJAGOJTNJS-HNNXBMFYSA-N,penbutolol,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:KRMDCWKBEZIMAB-UHFFFAOYSA-N,amitriptyline,less-dili-concern,2,1670,True,1670,,1670,1670,0,0,0,1670,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KSCFJBIXMNOVSH-UHFFFAOYSA-N,dyphylline,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:KTUFNOKKBVMGRW-UHFFFAOYSA-N,imatinib,most-dili-concern,2,19529,True,19529,,19529,19529,0,0,0,19529,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KUCQYCKVKVOKAY-CTYIDZIISA-N,atovaquone,ambiguous-dili-concern,1,359,True,359,,359,359,0,0,0,359,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KVWDHTXUZHCGIO-UHFFFAOYSA-N,olanzapine,less-dili-concern,2,22676,True,22676,,22676,22676,0,0,0,22676,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KWGRBVOPPLSCSI-WCBMZHEXSA-N,pseudoephedrine,no-dili-concern,0,1093,True,1093,,1093,1093,0,0,0,1093,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KWGRBVOPPLSCSI-WPRPVWTQSA-N,ephedrine,no-dili-concern,0,46,True,46,,46,46,0,0,0,46,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KWIUHFFTVRNATP-UHFFFAOYSA-N,betaine,no-dili-concern,0,105,True,105,,105,105,0,0,0,105,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KWTSXDURSIMDCE-QMMMGPOBSA-N,dextroamphetamine,no-dili-concern,0,621,True,621,,621,621,0,0,0,621,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KWTSXDURSIMDCE-UHFFFAOYSA-N,amphetamine,less-dili-concern,2,214,True,214,,214,214,0,0,0,214,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KWTWDQCKEHXFFR-SMDDNHRTSA-N,tapentadol,no-dili-concern,0,2369,True,2369,,2369,2369,0,0,0,2369,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KXNPVXPOPUZYGB-IOVMHBDKSA-N,argatroban,no-dili-concern,0,524,True,524,,524,524,0,0,0,524,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:KYYIDSXMWOZKMP-UHFFFAOYSA-N,desvenlafaxine,less-dili-concern,2,12332,True,12332,,12332,12332,0,0,0,12332,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LENZDBCJOHFCAS-UHFFFAOYSA-N,tromethamine,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:LJVAJPDWBABPEJ-PNUFFHFMSA-N,telithromycin,most-dili-concern,2,2613,True,2613,,2613,2613,0,0,0,2613,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LKCWBDHBTVXHDL-RMDFUYIESA-N,amikacin,no-dili-concern,0,219,True,219,,219,219,0,0,0,219,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LKJPYSCBVHEWIU-UHFFFAOYSA-N,bicalutamide,most-dili-concern,2,1669,True,1669,,1669,1669,0,0,0,1669,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LMEKQMALGUDUQG-UHFFFAOYSA-N,azathioprine,most-dili-concern,2,2194,True,2194,,2194,2194,0,0,0,2194,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LMOINURANNBYCM-UHFFFAOYSA-N,orciprenaline,no-dili-concern,0,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:LNEPOXFFQSENCJ-UHFFFAOYSA-N,haloperidol,less-dili-concern,2,3228,True,3228,,3228,3228,0,0,0,3228,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LNPDTQAFDNKSHK-UHFFFAOYSA-N,valdecoxib,less-dili-concern,2,9137,True,9137,,9137,9137,0,0,0,9137,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LOUPRKONTZGTKE-LHHVKLHASA-N,quinidine,less-dili-concern,2,37,True,37,,37,37,0,0,0,37,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LOUPRKONTZGTKE-WZBLMQSHSA-N,quinine,less-dili-concern,2,496,True,496,,496,496,0,0,0,496,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LQOLIRLGBULYKD-JKIFEVAISA-N,cloxacillin,less-dili-concern,2,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:LSQZJLSUYDQPKJ-NJBDSQKTSA-N,amoxicillin,less-dili-concern,2,4837,True,4837,,4837,4837,0,0,0,4837,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LTINZAODLRIQIX-FBXRGJNPSA-N,cefpodoxime,ambiguous-dili-concern,1,38,True,38,,38,38,0,0,0,38,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LTMHDMANZUZIPE-PUGKRICDSA-N,digoxin,no-dili-concern,0,7545,True,7545,,7545,7545,0,0,0,7545,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LUBHDINQXIHVLS-UHFFFAOYSA-N,tolrestat,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:LUZRJRNZXALNLM-JGRZULCMSA-N,dihydroergotamine,no-dili-concern,0,104,True,104,,104,104,0,0,0,104,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LXMSZDCAJNLERA-ZHYRCANASA-N,spironolactone,less-dili-concern,2,2800,True,2800,,2800,2800,0,0,0,2800,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:LXNHXLLTXMVWPM-UHFFFAOYSA-N,pyridoxine,no-dili-concern,0,17,False,,17,17,17,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:LZCOQTDXKCNBEE-XJMZPCNVSA-N,methylscopolamine bromide,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:LZFZMUMEGBBDTC-QEJZJMRPSA-N,enalaprilat,ambiguous-dili-concern,1,15,False,,15,15,15,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:LZPZPHGJDAGEJZ-AKAIJSEGSA-N,regadenoson,no-dili-concern,0,2053,True,2053,,2053,2053,0,0,0,2053,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MAEIEVLCKWDQJH-UHFFFAOYSA-N,bumetanide,ambiguous-dili-concern,1,196,True,196,,196,196,0,0,0,196,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MAFMQEKGGFWBAB-UHFFFAOYSA-N,benzonatate,less-dili-concern,2,206,True,206,,206,206,0,0,0,206,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MBWXNTAXLNYFJB-NKFFZRIASA-N,phytonadione,no-dili-concern,0,131,True,131,,131,131,0,0,0,131,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MCGSCOLBFJQGHM-SCZZXKLOSA-N,abacavir,most-dili-concern,2,937,True,937,,937,937,0,0,0,937,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MECHNRXZTMCUDQ-RKHKHRCZSA-N,ergocalciferol,no-dili-concern,0,220,True,220,,220,220,0,0,0,220,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:METKIMKYRPQLGS-UHFFFAOYSA-N,atenolol,less-dili-concern,2,4997,True,4997,,4997,4997,0,0,0,4997,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MEUCPCLKGZSHTA-XYAYPHGZSA-N,degarelix,ambiguous-dili-concern,1,1110,True,1110,,1110,1110,0,0,0,1110,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MEZLKOACVSPNER-GFCCVEGCSA-N,selegiline,no-dili-concern,0,1017,True,1017,,1017,1017,0,0,0,1017,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MFFMDFFZMYYVKS-SECBINFHSA-N,sitagliptin,less-dili-concern,2,17867,True,17867,,17867,17867,0,0,0,17867,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MFOCDFTXLCYLKU-CMPLNLGQSA-N,phendimetrazine,no-dili-concern,0,30,True,30,,30,30,0,0,0,30,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MFWNKCLOYSRHCJ-AGUYFDCRSA-N,granisetron,ambiguous-dili-concern,1,324,True,324,,324,324,0,0,0,324,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MHWLWQUZZRMNGJ-UHFFFAOYSA-N,nalidixic acid,ambiguous-dili-concern,1,10,False,,10,10,10,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:MIQPIUSUKVNLNT-UHFFFAOYSA-N,tolcapone,most-dili-concern,2,70,True,70,,70,70,0,0,0,70,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MITFXPHMIHQXPI-UHFFFAOYSA-N,benoxaprofen,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:MJIHNNLFOKEZEW-RUZDIDTESA-N,dexlansoprazole,less-dili-concern,2,642,True,642,,642,642,0,0,0,642,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MJIHNNLFOKEZEW-UHFFFAOYSA-N,lansoprazole,less-dili-concern,2,3389,True,3389,,3389,3389,0,0,0,3389,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MKJIEFSOBYUXJB-HOCLYGCPSA-N,tetrabenazine,ambiguous-dili-concern,1,5170,True,5170,,5170,5170,0,0,0,5170,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MKUXAQIIEYXACX-UHFFFAOYSA-N,aciclovir,less-dili-concern,2,190,True,190,,190,190,0,0,0,190,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MKXKFYHWDHIYRV-UHFFFAOYSA-N,flutamide,most-dili-concern,2,120,True,120,,120,120,0,0,0,120,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MKXZASYAUGDDCJ-NJAFHUGGSA-N,dextromethorphan,no-dili-concern,0,1311,True,1311,,1311,1311,0,0,0,1311,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MLBVMOWEQCZNCC-OEMFJLHTSA-N,fosamprenavir,ambiguous-dili-concern,1,331,True,331,,331,331,0,0,0,331,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MLDQJTXFUGDVEO-UHFFFAOYSA-N,sorafenib,most-dili-concern,2,11711,True,11711,,11711,11711,0,0,0,11711,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MLKXDPUZXIRXEP-MFOYZWKCSA-N,sulindac,most-dili-concern,2,171,True,171,,171,171,0,0,0,171,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MLYYVTUWGNIJIB-BXKDBHETSA-N,cefazolin,less-dili-concern,2,796,True,796,,796,796,0,0,0,796,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MNIPYSSQXLZQLJ-UHFFFAOYSA-N,aceclofenac,less-dili-concern,2,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:MOYKHGMNXAOIAT-JGWLITMVSA-N,isosorbide dinitrate,no-dili-concern,0,156,True,156,,156,156,0,0,0,156,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MPBVHIBUJCELCL-UHFFFAOYSA-N,ibandronate,less-dili-concern,2,9848,True,9848,,9848,9848,0,0,0,9848,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MQJKPEGWNLWLTK-UHFFFAOYSA-N,dapsone,less-dili-concern,2,403,True,403,,403,403,0,0,0,403,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MQOBSOSZFYZQOK-UHFFFAOYSA-N,fenofibric acid,less-dili-concern,2,36,True,36,,36,36,0,0,0,36,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MQTOSJVFKKJCRP-BICOPXKESA-N,azithromycin,less-dili-concern,2,7475,True,7475,,7475,7475,0,0,0,7475,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MRBDMNSDAVCSSF-UHFFFAOYSA-N,phentolamine,no-dili-concern,0,29,True,29,,29,29,0,0,0,29,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MVWVFYHBGMAFLY-UHFFFAOYSA-N,ziprasidone,less-dili-concern,2,7015,True,7015,,7015,7015,0,0,0,7015,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MWLSOWXNZPKENC-UHFFFAOYSA-N,zileuton,most-dili-concern,2,103,True,103,,103,103,0,0,0,103,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MYPYJXKWCTUITO-LYRMYLQWSA-N,vancomycin,less-dili-concern,2,5197,True,5197,,5197,5197,0,0,0,5197,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MYSWGUAQZAJSOK-UHFFFAOYSA-N,ciprofloxacin,most-dili-concern,2,12699,True,12699,,12699,12699,0,0,0,12699,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:MYWUZJCMWCOHBA-VIFPVBQESA-N,methamphetamine,no-dili-concern,0,550,True,550,,550,550,0,0,0,550,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NAVMQTYZDKMPEU-UHFFFAOYSA-N,bexarotene,most-dili-concern,2,260,True,260,,260,260,0,0,0,260,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NCDNCNXCDXHOMX-XGKFQTDJSA-N,ritonavir,most-dili-concern,2,2845,True,2845,,2845,2845,0,0,0,2845,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NCEXYHBECQHGNR-QZQOTICOSA-N,sulfasalazine,most-dili-concern,2,2146,True,2146,,2146,2146,0,0,0,2146,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NDAUXUAQIAJITI-UHFFFAOYSA-N,salbutamol,no-dili-concern,0,742,True,742,,742,742,0,0,0,742,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NDDAHWYSQHTHNT-UHFFFAOYSA-N,indapamide,ambiguous-dili-concern,1,645,True,645,,645,645,0,0,0,645,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NETZHAKZCGBWSS-CEDHKZHLSA-N,nalbuphine,no-dili-concern,0,121,True,121,,121,121,0,0,0,121,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NEYNJQRKHLUJRU-DZUOILHNSA-N,pentagastrin,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:NFLWUMRGJYTJIN-PNIOQBSNSA-N,desmopressin,ambiguous-dili-concern,1,902,True,902,,902,902,0,0,0,902,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NGBFQHCMQULJNZ-UHFFFAOYSA-N,torasemide,ambiguous-dili-concern,1,33,True,33,,33,33,0,0,0,33,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NHTGHBARYWONDQ-JTQLQIEISA-N,metyrosine,no-dili-concern,0,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:NIJJYAXOARWZEE-UHFFFAOYSA-N,divalproex sodium|valproic acid,most-dili-concern,2,12392,True,12392,,12392,12392,0,0,0,12392,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NKANXQFJJICGDU-QPLCGJKRSA-N,tamoxifen,most-dili-concern,2,2274,True,2274,,2274,2274,0,0,0,2274,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NMTBSNPBIGRZBL-UHFFFAOYSA-N,nitrefazole,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:NMUSYJAQQFHJEW-KVTDHHQDSA-N,azacitidine,ambiguous-dili-concern,1,5506,True,5506,,5506,5506,0,0,0,5506,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NNJVILVZKWQKPM-UHFFFAOYSA-N,lidocaine,no-dili-concern,0,3377,True,3377,,3377,3377,0,0,0,3377,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NNULBSISHYWZJU-LLKWHZGFSA-N,ceftizoxime,ambiguous-dili-concern,1,10,False,,10,10,10,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:NNYBQONXHNTVIJ-UHFFFAOYSA-N,etodolac,most-dili-concern,2,442,True,442,,442,442,0,0,0,442,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NOIIUHRQUVNIDD-UHFFFAOYSA-N,nialamide,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:NOYPYLRCIDNJJB-UHFFFAOYSA-N,trimetrexate,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:NPPQSCRMBWNHMW-UHFFFAOYSA-N,meprobamate,no-dili-concern,0,72,True,72,,72,72,0,0,0,72,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NPUKDXXFDDZOKR-LLVKDONJSA-N,etomidate,no-dili-concern,0,175,True,175,,175,175,0,0,0,175,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NQDJXKOVJZTUJA-UHFFFAOYSA-N,nevirapine,most-dili-concern,2,3693,True,3693,,3693,3693,0,0,0,3693,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NRNCYVBFPDDJNE-UHFFFAOYSA-N,pemoline,most-dili-concern,2,27,True,27,,27,27,0,0,0,27,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NRUKOCRGYNPUPR-QBPJDGROSA-N,teniposide,less-dili-concern,2,28,True,28,,28,28,0,0,0,28,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NTYJJOPFIAHURM-UHFFFAOYSA-N,histamine diphosphate,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:NWIBSHFKIJFRCO-WUDYKRTCSA-N,mitomycin,less-dili-concern,2,554,True,554,,554,554,0,0,0,554,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NWIUTZDMDHAVTP-UHFFFAOYSA-N,betaxolol,ambiguous-dili-concern,1,110,True,110,,110,110,0,0,0,110,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NXFQHRVNIOXGAQ-YCRREMRBSA-N,nitrofurantoin,most-dili-concern,2,968,True,968,,968,968,0,0,0,968,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NYMGNSNKLVNMIA-UHFFFAOYSA-N,iproniazid,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:NZCRJKRKKOLAOJ-XRCRFVBUSA-N,rifaximin,ambiguous-dili-concern,1,719,True,719,,719,719,0,0,0,719,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NZLPWFTXPYJYSS-UHFFFAOYSA-N,gadofosveset trisodium,no-dili-concern,0,28,True,28,,28,28,0,0,0,28,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:NZUPCNDJBJXXRF-UHFFFAOYSA-O,bethanechol,no-dili-concern,0,17,False,,17,17,17,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:NZXKDOXHBHYTKP-UHFFFAOYSA-N,methohexital,ambiguous-dili-concern,1,44,True,44,,44,44,0,0,0,44,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OBKXEAXTFZPCHS-UHFFFAOYSA-N,4-phenylbutyric acid,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:OCJYIGYOJCODJL-UHFFFAOYSA-N,meclizine,no-dili-concern,0,296,True,296,,296,296,0,0,0,296,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ODKSFYDXXFIFQN-BYPYZUCNSA-N,l-arginine,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ODQWQRRAPPTVAG-GZTJUZNOSA-N,doxepin,less-dili-concern,2,740,True,740,,740,740,0,0,0,740,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OEANUJAFZLQYOD-CXAZCLJRSA-N,dermatan,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:OEHFRZLKGRKFAS-UHFFFAOYSA-N,droxicam,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:OEIYJWYTUDFZBH-UHFFFAOYSA-N,gadobenate dimeglumine,no-dili-concern,0,1924,True,1924,,1924,1924,0,0,0,1924,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OELFLUMRDSZNSF-BRWVUGGUSA-N,nateglinide,ambiguous-dili-concern,1,268,True,268,,268,268,0,0,0,268,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OFBIFZUFASYYRE-UHFFFAOYSA-N,flumazenil,no-dili-concern,0,60,True,60,,60,60,0,0,0,60,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OFCNXPDARWKPPY-UHFFFAOYSA-N,allopurinol,most-dili-concern,2,2304,True,2304,,2304,2304,0,0,0,2304,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OFPXSFXSNFPTHF-UHFFFAOYSA-N,oxaprozin,less-dili-concern,2,238,True,238,,238,238,0,0,0,238,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OFVLGDICTFRJMM-WESIUVDSSA-N,tetracycline,less-dili-concern,2,490,True,490,,490,490,0,0,0,490,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OFZCIYFFPZCNJE-UHFFFAOYSA-N,carisoprodol,no-dili-concern,0,945,True,945,,945,945,0,0,0,945,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OGBMKVWORPGQRR-UMXFMPSGSA-N,teriparatide,less-dili-concern,2,83336,True,83336,,83336,83336,0,0,0,83336,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OGHNVEJMJSYVRP-UHFFFAOYSA-N,carvedilol,less-dili-concern,2,6754,True,6754,,6754,6754,0,0,0,6754,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OGJPXUAPXNRGGI-UHFFFAOYSA-N,norfloxacin,less-dili-concern,2,300,True,300,,300,300,0,0,0,300,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OGSBUKJUDHAQEA-WMCAAGNKSA-N,pralatrexate,ambiguous-dili-concern,1,207,True,207,,207,207,0,0,0,207,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OGSPWJRAVKPPFI-UHFFFAOYSA-N,alendronate,less-dili-concern,2,23285,True,23285,,23285,23285,0,0,0,23285,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OGWKCGZFUXNPDA-XQKSVPLYSA-N,vincristine,less-dili-concern,2,1878,True,1878,,1878,1878,0,0,0,1878,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OHRURASPPZQGQM-GCCNXGTGSA-N,romidepsin,no-dili-concern,0,362,True,362,,362,362,0,0,0,362,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OIGNJSKKLXVSLS-VWUMJDOOSA-N,prednisolone,less-dili-concern,2,5471,True,5471,,5471,5471,0,0,0,5471,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OIPILFWXSMYKGL-UHFFFAOYSA-N,acetylcholine chloride,no-dili-concern,0,54,True,54,,54,54,0,0,0,54,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OIRCOABEOLEUMC-GEJPAHFPSA-N,bivalirudin,no-dili-concern,0,1322,True,1322,,1322,1322,0,0,0,1322,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OIRDTQYFTABQOQ-KQYNXXCUSA-N,adenosine,no-dili-concern,0,454,True,454,,454,454,0,0,0,454,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OJFSXZCBGQGRNV-UHFFFAOYSA-N,carbinoxamine,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:OJLOPKGSLYJEMD-URPKTTJQSA-N,misoprostol,ambiguous-dili-concern,1,574,True,574,,574,574,0,0,0,574,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OJMMVQQUTAEWLP-KIDUDLJLSA-N,lincomycin,ambiguous-dili-concern,1,62,True,62,,62,62,0,0,0,62,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OKBVVJOGVLARMR-QSWIMTSFSA-N,cefixime,less-dili-concern,2,90,True,90,,90,90,0,0,0,90,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OLBCVFGFOZPWHH-UHFFFAOYSA-N,propofol,less-dili-concern,2,3775,True,3775,,3775,3775,0,0,0,3775,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OLNTVTPDXPETLC-XPWALMASSA-N,ezetimibe,less-dili-concern,2,6618,True,6618,,6618,6618,0,0,0,6618,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OMHBPUNFVFNHJK-UHFFFAOYSA-P,ambenonium,no-dili-concern,0,27,True,27,,27,27,0,0,0,27,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ONNOFKFOZAJDHT-UHFFFAOYSA-N,amineptine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:OOGJQPCLVADCPB-HXUWFJFHSA-N,tolterodine,less-dili-concern,2,3705,True,3705,,3705,3705,0,0,0,3705,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OPXLLQIJSORQAM-UHFFFAOYSA-N,mebendazole,less-dili-concern,2,264,True,264,,264,264,0,0,0,264,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ORFOPKXBNMVMKC-DWVKKRMSSA-O,ceftazidime,less-dili-concern,2,379,True,379,,379,379,0,0,0,379,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OROAFUQRIXKEMV-LDADJPATSA-N,eprosartan,ambiguous-dili-concern,1,230,True,230,,230,230,0,0,0,230,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OROGSEYTTFOCAN-DNJOTXNNSA-N,codeine,no-dili-concern,0,1019,True,1019,,1019,1019,0,0,0,1019,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OSJJYEUEJRVVOD-UHFFFAOYSA-N,pipamazine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:OTBXOEAOVRKTNQ-UHFFFAOYSA-N,anagrelide,ambiguous-dili-concern,1,557,True,557,,557,557,0,0,0,557,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OUBCNLGXQFSTLU-UHFFFAOYSA-N,nitisinone,ambiguous-dili-concern,1,227,True,227,,227,227,0,0,0,227,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OUDSBRTVNLOZBN-UHFFFAOYSA-N,tolazamide,less-dili-concern,2,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:OUJTZYPIHDYQMC-LJQANCHMSA-N,ambrisentan,ambiguous-dili-concern,1,51438,True,51438,,51438,51438,0,0,0,51438,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OVBPIULPVIDEAO-LBPRGKRZSA-N,folic acid,no-dili-concern,0,130,True,130,,130,130,0,0,0,130,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OYPPVKRFBIWMSX-SXGWCWSVSA-N,zimelidine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:OYVAGSVQBOHSSS-UAPAGMARSA-O,bleomycin,ambiguous-dili-concern,1,671,True,671,,671,671,0,0,0,671,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OYYDSUSKLWTMMQ-AIZNXBIQSA-N,trospium,no-dili-concern,0,669,True,669,,669,669,0,0,0,669,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OZOMQRBLCMDCEG-VIZOYTHASA-N,dantrolene,most-dili-concern,2,221,True,221,,221,221,0,0,0,221,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OZVBMTJYIDMWIL-AYFBDAFISA-N,bromocriptine,less-dili-concern,2,724,True,724,,724,724,0,0,0,724,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:OZWKMVRBQXNZKK-UHFFFAOYSA-N,ketorolac,less-dili-concern,2,94,True,94,,94,94,0,0,0,94,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PBJUNZJWGZTSKL-MRXNPFEDSA-N,tiagabine,ambiguous-dili-concern,1,300,True,300,,300,300,0,0,0,300,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PCZOHLXUXFIOCF-BXMDZJJMSA-N,lovastatin,less-dili-concern,2,762,True,762,,762,762,0,0,0,762,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PEASPLKKXBYDKL-FXEVSJAOSA-N,enfuvirtide,ambiguous-dili-concern,1,1043,True,1043,,1043,1043,0,0,0,1043,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PGBHMTALBVVCIT-VCIWKGPPSA-N,neomycin,no-dili-concern,0,99,True,99,,99,99,0,0,0,99,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PHIQHXFUZVPYII-ZCFIWIBFSA-N,l-carnitine,no-dili-concern,0,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:PHLBKPHSAVXXEF-UHFFFAOYSA-N,trazodone,less-dili-concern,2,1884,True,1884,,1884,1884,0,0,0,1884,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PHVGLTMQBUFIQQ-UHFFFAOYSA-N,nortriptyline,most-dili-concern,2,557,True,557,,557,557,0,0,0,557,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PHWBOXQYWZNQIN-UHFFFAOYSA-N,ticlopidine,most-dili-concern,2,470,True,470,,470,470,0,0,0,470,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PHWXUGHIIBDVKD-UHFFFAOYSA-N,sitaxsentan,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:PIDSZXPFGCURGN-UHFFFAOYSA-N,pirprofen,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:PIEUQSKUWLMALL-YABMTYFHSA-N,micafungin,most-dili-concern,2,941,True,941,,941,941,0,0,0,941,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PIJVFDBKTWXHHD-HIFRSBDPSA-N,physostigmine,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:PJDFLNIOAUIZSL-UHFFFAOYSA-N,vigabatrin,ambiguous-dili-concern,1,5405,True,5405,,5405,5405,0,0,0,5405,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PJVWKTKQMONHTI-UHFFFAOYSA-N,warfarin,less-dili-concern,2,23137,True,23137,,23137,23137,0,0,0,23137,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PLDUPXSUYLZYBN-UHFFFAOYSA-N,fluphenazine,ambiguous-dili-concern,1,172,True,172,,172,172,0,0,0,172,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PMATZTZNYRCHOR-CGLBZJNRSA-N,cyclosporine,most-dili-concern,2,17238,True,17238,,17238,17238,0,0,0,17238,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PMRYVIKBURPHAH-UHFFFAOYSA-N,methimazole,most-dili-concern,2,622,True,622,,622,622,0,0,0,622,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PMXMIIMHBWHSKN-UHFFFAOYSA-N,paliperidone,less-dili-concern,2,4354,True,4354,,4354,4354,0,0,0,4354,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PNCPYILNMDWPEY-QGZVFWFLSA-N,silodosin,ambiguous-dili-concern,1,784,True,784,,784,784,0,0,0,784,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PNVNVHUZROJLTJ-UHFFFAOYSA-N,venlafaxine,less-dili-concern,2,18447,True,18447,,18447,18447,0,0,0,18447,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:POGQSBRIGCQNEG-UHFFFAOYSA-N,rufinamide,ambiguous-dili-concern,1,130,True,130,,130,130,0,0,0,130,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:POZRVZJJTULAOH-LHZXLZLDSA-N,danazol,most-dili-concern,2,59,True,59,,59,59,0,0,0,59,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PSGAAPLEWMOORI-PEINSRQWSA-N,medroxyprogesterone,ambiguous-dili-concern,1,18361,True,18361,,18361,18361,0,0,0,18361,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PSIFNNKUMBGKDQ-UHFFFAOYSA-N,losartan,less-dili-concern,2,4378,True,4378,,4378,4378,0,0,0,4378,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PTKSEFOSCHHMPD-UHFFFAOYSA-N,midodrine,no-dili-concern,0,193,True,193,,193,193,0,0,0,193,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PTOAARAWEBMLNO-KVQBGUIXSA-N,cladribine,less-dili-concern,2,438,True,438,,438,438,0,0,0,438,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PUDHBTGHUJUUFI-SCTWWAJVSA-N,lanreotide acetate,ambiguous-dili-concern,1,587,True,587,,587,587,0,0,0,587,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PVNIIMVLHYAWGP-UHFFFAOYSA-N,niacin,most-dili-concern,2,31956,True,31956,,31956,31956,0,0,0,31956,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PWKSKIMOESPYIA-BYPYZUCNSA-N,acetylcysteine,no-dili-concern,0,367,True,367,,367,367,0,0,0,367,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PWVXXGRKLHYWKM-LJQANCHMSA-N,eletriptan,ambiguous-dili-concern,1,1861,True,1861,,1861,1861,0,0,0,1861,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PWWVAXIEGOYWEE-UHFFFAOYSA-N,promethazine,less-dili-concern,2,748,True,748,,748,748,0,0,0,748,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PYGWGZALEOIKDF-UHFFFAOYSA-N,etravirine,most-dili-concern,2,525,True,525,,525,525,0,0,0,525,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PYZRQGJRPPTADH-UHFFFAOYSA-N,lamotrigine,most-dili-concern,2,28718,True,28718,,28718,28718,0,0,0,28718,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:PZRHRDRVRGEVNW-UHFFFAOYSA-N,milrinone,ambiguous-dili-concern,1,124,True,124,,124,124,0,0,0,124,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QAGYKUNXZHXKMR-HKWSIXNMSA-N,nelfinavir,less-dili-concern,2,525,True,525,,525,525,0,0,0,525,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QCHFTSOMWOSFHM-WPRPVWTQSA-N,pilocarpine,ambiguous-dili-concern,1,190,True,190,,190,190,0,0,0,190,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QDGZDCVAUDNJFG-FXQIFTODSA-N,entecavir,ambiguous-dili-concern,1,2154,True,2154,,2154,2154,0,0,0,2154,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QEEJLLNYQOBRRM-KSHGRFHLSA-N,corticorelin ovine triflutate,no-dili-concern,0,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:QEVHRUUCFGRFIF-MDEJGZGSSA-N,reserpine,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:QFJCIRLUMZQUOT-HPLJOQBZSA-N,sirolimus,less-dili-concern,2,3825,True,3825,,3825,3825,0,0,0,3825,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QGJUIPDUBHWZPV-SGTAVMJGSA-N,saxagliptin,less-dili-concern,2,2388,True,2388,,2388,2388,0,0,0,2388,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QIAFMBKCNZACKA-UHFFFAOYSA-N,methenamine hippurate,ambiguous-dili-concern,1,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QJJXYPPXXYFBGM-ZIUDIOLZSA-N,tacrolimus,less-dili-concern,2,15149,True,15149,,15149,15149,0,0,0,15149,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QNEXFJFTGQBXBJ-UHFFFAOYSA-N,phenoxypropazine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:QPCDCPDFJACHGM-UHFFFAOYSA-N,gadopentetate dimeglumine|pentetic acid,no-dili-concern,0,4757,True,4757,,4757,4757,0,0,0,4757,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QQBDLJCYGRGAKP-UHFFFAOYSA-N,olsalazine,less-dili-concern,2,30,True,30,,30,30,0,0,0,30,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QRXWMOHMRWLFEY-UHFFFAOYSA-N,isoniazid,most-dili-concern,2,813,True,813,,813,813,0,0,0,813,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QSLJIVKCVHQPLV-PEMPUTJUSA-N,oxandrolone,most-dili-concern,2,31,True,31,,31,31,0,0,0,31,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QSLMDECMDJKHMQ-UHFFFAOYSA-N,maprotiline,ambiguous-dili-concern,1,149,True,149,,149,149,0,0,0,149,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QTBSBXVTEAMEQO-UHFFFAOYSA-N,calcium acetate,no-dili-concern,0,82,True,82,,82,82,0,0,0,82,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QVNNONOFASOXQV-UHFFFAOYSA-N,fospropofol,less-dili-concern,2,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:QVYRGXJJSLMXQH-UHFFFAOYSA-N,orphenadrine,no-dili-concern,0,36,True,36,,36,36,0,0,0,36,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QWAXKHKRTORLEM-UGJKXSETSA-N,saquinavir,less-dili-concern,2,335,True,335,,335,335,0,0,0,335,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QWCRAEMEVRGPNT-UHFFFAOYSA-N,buspirone,ambiguous-dili-concern,1,783,True,783,,783,783,0,0,0,783,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QWGDMFLQWFTERH-UHFFFAOYSA-N,amoxapine,ambiguous-dili-concern,1,16,False,,16,16,16,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:QXKHYNVANLEOEG-UHFFFAOYSA-N,methoxsalen,less-dili-concern,2,60,True,60,,60,60,0,0,0,60,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QYIYFLOTGYLRGG-GPCCPHFNSA-N,cefaclor,less-dili-concern,2,230,True,230,,230,230,0,0,0,230,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QYSGYZVSCZSLHT-UHFFFAOYSA-N,perflutren,no-dili-concern,0,1785,True,1785,,1785,1785,0,0,0,1785,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QYSPLQLAKJAUJT-UHFFFAOYSA-N,piroxicam,less-dili-concern,2,682,True,682,,682,682,0,0,0,682,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QZUDBNBUXVUHMW-UHFFFAOYSA-N,clozapine,most-dili-concern,2,29042,True,29042,,29042,29042,0,0,0,29042,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:QZVCTJOXCFMACW-UHFFFAOYSA-N,phenoxybenzamine,no-dili-concern,0,12,False,,12,12,12,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:RAGOYPUPXAKGKH-XAKZXMRKSA-N,posaconazole,most-dili-concern,2,948,True,948,,948,948,0,0,0,948,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RAPZEAPATHNIPO-UHFFFAOYSA-N,risperidone,less-dili-concern,2,30153,True,30153,,30153,30153,0,0,0,30153,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RCINICONZNJXQF-MZXODVADSA-N,paclitaxel,less-dili-concern,2,11593,True,11593,,11593,11593,0,0,0,11593,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RDJGLLICXDHJDY-UHFFFAOYSA-N,fenoprofen,most-dili-concern,2,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:RDLPVSKMFDYCOR-UEKVPHQBSA-N,cephradine,ambiguous-dili-concern,1,28,True,28,,28,28,0,0,0,28,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RDOIQAHITMMDAJ-UHFFFAOYSA-N,loperamide,no-dili-concern,0,2822,True,2822,,2822,2822,0,0,0,2822,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:REQCZEXYDRLIBE-UHFFFAOYSA-N,procainamide,less-dili-concern,2,35,True,35,,35,35,0,0,0,35,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RFHAOTPXVQNOHP-UHFFFAOYSA-N,fluconazole,most-dili-concern,2,3469,True,3469,,3469,3469,0,0,0,3469,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RFRXIWQYSOIBDI-UHFFFAOYSA-N,benzarone,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:RGCVKNLCSQQDEP-UHFFFAOYSA-N,perphenazine,less-dili-concern,2,124,True,124,,124,124,0,0,0,124,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RHYVGCKRBKDRDX-RQJMMSBLSA-N,cyanocobalamin,no-dili-concern,0,143,True,143,,143,143,0,0,0,143,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RIKMMFOAQPJVMX-UHFFFAOYSA-N,fomepizole,ambiguous-dili-concern,1,16,False,,16,16,16,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:RJKFOVLPORLFTN-LEKSSAKUSA-N,progesterone,less-dili-concern,2,818,True,818,,818,818,0,0,0,818,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RJURFGZVJUQBHK-IIXSONLDSA-N,dactinomycin,most-dili-concern,2,341,True,341,,341,341,0,0,0,341,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RKUNBYITZUJHSG-SPUOUPEWSA-N,atropine,no-dili-concern,0,212,True,212,,212,212,0,0,0,212,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RKWGIWYCVPQPMF-UHFFFAOYSA-N,chlorpropamide,less-dili-concern,2,50,True,50,,50,50,0,0,0,50,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RLAWWYSOJDYHDC-BZSNNMDCSA-N,lisinopril,less-dili-concern,2,11501,True,11501,,11501,11501,0,0,0,11501,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RMEDXOLNCUSCGS-UHFFFAOYSA-N,droperidol,no-dili-concern,0,53,True,53,,53,53,0,0,0,53,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RMMXLENWKUUMAY-UHFFFAOYSA-N,telmisartan,less-dili-concern,2,3488,True,3488,,3488,3488,0,0,0,3488,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RMUCZJUITONUFY-UHFFFAOYSA-N,phenelzine,less-dili-concern,2,688,True,688,,688,688,0,0,0,688,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RNLQIBCLLYYYFJ-UHFFFAOYSA-N,amrinone,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:RONZAEMNMFQXRA-UHFFFAOYSA-N,mirtazapine,less-dili-concern,2,7219,True,7219,,7219,7219,0,0,0,7219,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RPABDKTXMKOGKI-OYTUFZPASA-N,colistimethate,no-dili-concern,0,101,True,101,,101,101,0,0,0,101,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RPTUSVTUFVMDQK-UHFFFAOYSA-N,hydralazine,less-dili-concern,2,692,True,692,,692,692,0,0,0,692,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RQZAXGRLVPAYTJ-GQFGMJRRSA-N,megestrol,ambiguous-dili-concern,1,880,True,880,,880,880,0,0,0,880,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RRGUKTPIGVIEKM-UHFFFAOYSA-N,cilostazol,ambiguous-dili-concern,1,1595,True,1595,,1595,1595,0,0,0,1595,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RRUDCFGSUDOHDG-UHFFFAOYSA-N,acetohydroxamic acid,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:RSEPBGGWRJCQGY-RBRWEJTLSA-N,estradiol,less-dili-concern,2,9953,True,9953,,9953,9953,0,0,0,9953,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RTGDFNSFWBGLEC-SYZQJQIISA-N,mycophenolate mofetil,less-dili-concern,2,7630,True,7630,,7630,7630,0,0,0,7630,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RTHCYVBBDHJXIQ-UHFFFAOYSA-N,fluoxetine,less-dili-concern,2,10947,True,10947,,10947,10947,0,0,0,10947,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RTXOFQZKPXMALH-GHXIOONMSA-N,cefdinir,less-dili-concern,2,1176,True,1176,,1176,1176,0,0,0,1176,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RUDATBOHQWOJDD-BSWAIDMHSA-N,chenodiol,ambiguous-dili-concern,1,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:RUDATBOHQWOJDD-UZVSRGJWSA-N,ursodeoxycholic acid,ambiguous-dili-concern,1,87,True,87,,87,87,0,0,0,87,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RUOKEQAAGRXIBM-GFCCVEGCSA-N,rasagiline,ambiguous-dili-concern,1,1242,True,1242,,1242,1242,0,0,0,1242,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RUZYUOTYCVRMRZ-UHFFFAOYSA-N,doxazosin,less-dili-concern,2,1773,True,1773,,1773,1773,0,0,0,1773,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RVOLLAQWKVFTGE-UHFFFAOYSA-N,pyridostigmine,less-dili-concern,2,244,True,244,,244,244,0,0,0,244,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RWTNPBWLLIMQHL-UHFFFAOYSA-N,fexofenadine,no-dili-concern,0,6813,True,6813,,6813,6813,0,0,0,6813,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RYMZZMVNJRMUDD-HGQWONQESA-N,simvastatin,less-dili-concern,2,17932,True,17932,,17932,17932,0,0,0,17932,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RYYVLZVUVIJVGH-UHFFFAOYSA-N,caffeine,no-dili-concern,0,97,True,97,,97,97,0,0,0,97,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RZEKVGVHFLEQIL-UHFFFAOYSA-N,celecoxib,less-dili-concern,2,28582,True,28582,,28582,28582,0,0,0,28582,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RZESKRXOCXWCFX-UHFFFAOYSA-N,gadodiamide,ambiguous-dili-concern,1,1895,True,1895,,1895,1895,0,0,0,1895,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RZTAMFZIAATZDJ-UHFFFAOYSA-N,felodipine,less-dili-concern,2,555,True,555,,555,555,0,0,0,555,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:RZVAJINKPMORJF-UHFFFAOYSA-N,acetaminophen,most-dili-concern,2,16338,True,16338,,16338,16338,0,0,0,16338,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SAADBVWGJQAEFS-UHFFFAOYSA-N,flurazepam,less-dili-concern,2,94,True,94,,94,94,0,0,0,94,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SBDNJUWAMKYJOX-UHFFFAOYSA-N,meclofenamic acid,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:SBNPWPIBESPSIF-MHWMIDJBSA-N,cetrorelix,ambiguous-dili-concern,1,89,True,89,,89,89,0,0,0,89,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SBUJHOSQTJFQJX-NOAMYHISSA-N,kanamycin,no-dili-concern,0,7,False,,7,7,7,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:SDUQYLNIPVEERB-QPPQHZFASA-N,gemcitabine,most-dili-concern,2,9261,True,9261,,9261,9261,0,0,0,9261,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SECKRCOLJRRGGV-UHFFFAOYSA-N,vardenafil,ambiguous-dili-concern,1,5296,True,5296,,5296,5296,0,0,0,5296,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SEEPANYCNGTZFQ-UHFFFAOYSA-N,sulfadiazine,less-dili-concern,2,44,True,44,,44,44,0,0,0,44,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SEQDDYPDSLOBDC-UHFFFAOYSA-N,temazepam,ambiguous-dili-concern,1,829,True,829,,829,829,0,0,0,829,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SFLSHLFXELFNJZ-QMMMGPOBSA-N,norepinephrine,no-dili-concern,0,140,True,140,,140,140,0,0,0,140,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SFOZKJGZNOBSHF-RGDJUOJXSA-N,auranofin,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:SGDBTWWWUNNDEQ-LBPRGKRZSA-N,melphalan,less-dili-concern,2,3025,True,3025,,3025,3025,0,0,0,3025,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SGTNSNPWRIOYBX-UHFFFAOYSA-N,verapamil,less-dili-concern,2,3165,True,3165,,3165,3165,0,0,0,3165,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SGUAFYQXFOLMHL-UHFFFAOYSA-N,labetalol,most-dili-concern,2,206,True,206,,206,206,0,0,0,206,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SGXXNSQHWDMGGP-UHFFFAOYSA-N,nizatidine,less-dili-concern,2,84,True,84,,84,84,0,0,0,84,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SHGAZHPCJJPHSC-XFYACQKRSA-N,isotretinoin,most-dili-concern,2,22180,True,22180,,22180,22180,0,0,0,22180,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SHGAZHPCJJPHSC-YCNIQYBTSA-N,tretinoin,less-dili-concern,2,854,True,854,,854,854,0,0,0,854,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SJDACOMXKWHBOW-UHFFFAOYSA-N,oxyphenisatin,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:SJZRECIVHVDYJC-UHFFFAOYSA-N,gamma hydroxybutyric acid,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:SKTFQHRVFFOHTQ-UHFFFAOYSA-N,pamabrom,no-dili-concern,0,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:SLVMESMUVMCQIY-UHFFFAOYSA-N,mesoridazine,ambiguous-dili-concern,1,14,False,,14,14,14,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:SLXKOJJOQWFEFD-UHFFFAOYSA-N,aminocaproic acid,no-dili-concern,0,47,True,47,,47,47,0,0,0,47,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SNIOPGDIGTZGOP-UHFFFAOYSA-N,nitroglycerin,no-dili-concern,0,1213,True,1213,,1213,1213,0,0,0,1213,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SNPLKNRPJHDVJA-ZETCQYMHSA-N,dexpanthenol,no-dili-concern,0,11,False,,11,11,11,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:SNPPWIUOZRMYNY-UHFFFAOYSA-N,bupropion,less-dili-concern,2,22039,True,22039,,22039,22039,0,0,0,22039,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SOYKEARSMXGVTM-HNNXBMFYSA-N,dexchlorpheniramine,no-dili-concern,0,13,False,,13,13,13,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:SOYKEARSMXGVTM-UHFFFAOYSA-N,chlorpheniramine,no-dili-concern,0,156,True,156,,156,156,0,0,0,156,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SPIUTQOUKAMGCX-UHFFFAOYSA-N,flavoxate,less-dili-concern,2,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:SRZNHPXWXCNNDU-RHBCBLIFSA-N,cefotetan,ambiguous-dili-concern,1,48,True,48,,48,48,0,0,0,48,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SSJXIUAHEKJCMH-PHDIDXHHSA-N,oxaliplatin,most-dili-concern,2,8030,True,8030,,8030,8030,0,0,0,8030,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:STECJAGHUSJQJN-VJQRDGCPSA-N,scopolamine,no-dili-concern,0,630,True,630,,630,630,0,0,0,630,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:STQGQHZAVUOBTE-VGBVRHCVSA-N,daunorubicin,no-dili-concern,0,630,True,630,,630,630,0,0,0,630,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SUBDBMMJDZJVOS-DEOSSOPVSA-N,esomeprazole Sodium,less-dili-concern,2,618,True,618,,618,618,0,0,0,618,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SUBDBMMJDZJVOS-UHFFFAOYSA-N,omeprazole,less-dili-concern,2,11384,True,11384,,11384,11384,0,0,0,11384,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SUJUHGSWHZTSEU-FYBSXPHGSA-N,tipranavir,most-dili-concern,2,194,True,194,,194,194,0,0,0,194,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SVOQIEJWJCQGDQ-UHFFFAOYSA-N,eltrombopag olamine,most-dili-concern,2,3226,True,3226,,3226,3226,0,0,0,3226,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SYTBZMRGLBWNTM-UHFFFAOYSA-N,flurbiprofen,less-dili-concern,2,82,True,82,,82,82,0,0,0,82,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SYWHXTATXSMDSB-GSLJADNHSA-N,fludrocortisone,no-dili-concern,0,98,True,98,,98,98,0,0,0,98,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:SZQIFWWUIBRPBZ-UHFFFAOYSA-N,ethotoin,ambiguous-dili-concern,1,2,False,,2,2,2,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:TTWJBBZEZQICBI-UHFFFAOYSA-N,metoclopramide,less-dili-concern,2,19512,True,19512,,19512,19512,0,0,0,19512,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TUZYXOIXSAXUGO-PZAWKZKUSA-N,pravastatin,less-dili-concern,2,2782,True,2782,,2782,2782,0,0,0,2782,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TVLSRXXIMLFWEO-UHFFFAOYSA-N,interferon alfa-2b,most-dili-concern,2,1632,True,1632,,1632,1632,0,0,0,1632,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TVURRHSHRRELCG-UHFFFAOYSA-N,fenoldopam,no-dili-concern,0,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:TVYLLZQTGLZFBW-ZBFHGGJFSA-N,tramadol,less-dili-concern,2,9141,True,9141,,9141,9141,0,0,0,9141,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TYQXKHPOXXXCTP-CSLYCKPJSA-N,erythromycin,most-dili-concern,2,1248,True,1248,,1248,1248,0,0,0,1248,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TYZROVQLWOKYKF-ZDUSSCGKSA-N,linezolid,less-dili-concern,2,4276,True,4276,,4276,4276,0,0,0,4276,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TZFNLOMSOLWIDK-JTQLQIEISA-N,carbidopa,ambiguous-dili-concern,1,10,False,,10,10,10,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:TZFWDZFKRBELIQ-UHFFFAOYSA-N,chlorzoxazone,most-dili-concern,2,53,True,53,,53,53,0,0,0,53,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:TZIRZGBAFTZREM-MKAGXXMWSA-N,pramlintide,no-dili-concern,0,2284,True,2284,,2284,2284,0,0,0,2284,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UBCHPRBFMUDMNC-UHFFFAOYSA-N,rimantadine,no-dili-concern,0,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:UBQNRHZMVUUOMG-UHFFFAOYSA-N,zonisamide,less-dili-concern,2,1365,True,1365,,1365,1365,0,0,0,1365,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UBQYURCVBFRUQT-UHFFFAOYSA-N,deferoxamine,less-dili-concern,2,492,True,492,,492,492,0,0,0,492,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UBWXUGDQUBIEIZ-QNTYDACNSA-N,nandrolone decanoate,most-dili-concern,2,68,True,68,,68,68,0,0,0,68,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UCFGDBYHRUNTLO-QHCPKHFHSA-N,topotecan,no-dili-concern,0,1677,True,1677,,1677,1677,0,0,0,1677,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UCHDWCPVSPXUMX-TZIWLTJVSA-N,montelukast,less-dili-concern,2,9205,True,9205,,9205,9205,0,0,0,9205,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UCSJYZPVAKXKNQ-HZYVHMACSA-N,streptomycin,no-dili-concern,0,57,True,57,,57,57,0,0,0,57,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UCTWMZQNUQWSLP-VIFPVBQESA-N,epinephrine,no-dili-concern,0,2914,True,2914,,2914,2914,0,0,0,2914,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UEJJHQNACJXSKW-UHFFFAOYSA-N,thalidomide,less-dili-concern,2,17986,True,17986,,17986,17986,0,0,0,17986,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UFUVLHLTWXBHGZ-MGZQPHGTSA-N,clindamycin-2-phosphate,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:UGJMXCAKCUNAIE-UHFFFAOYSA-N,gabapentin,less-dili-concern,2,23704,True,23704,,23704,23704,0,0,0,23704,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UHDGCWIWMRVCDJ-CCXZUQQUSA-N,cytarabine,most-dili-concern,2,3589,True,3589,,3589,3589,0,0,0,3589,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UHSKFQJFRQCDBE-UHFFFAOYSA-N,ropinirole,less-dili-concern,2,5936,True,5936,,5936,5936,0,0,0,5936,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UIAGMCDKSXEBJQ-UHFFFAOYSA-N,nimodipine,ambiguous-dili-concern,1,99,True,99,,99,99,0,0,0,99,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UKTAZPQNNNJVKR-AKJUYKBHSA-N,dolasetron,ambiguous-dili-concern,1,51,True,51,,51,51,0,0,0,51,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ULFRLSNUDGIQQP-UHFFFAOYSA-N,rizatriptan,less-dili-concern,2,808,True,808,,808,808,0,0,0,808,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ULSDMUVEXKOYBU-ZDUSSCGKSA-N,zolmitriptan,ambiguous-dili-concern,1,1267,True,1267,,1267,1267,0,0,0,1267,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UNAANXDKBXWMLN-UHFFFAOYSA-N,sibutramine,less-dili-concern,2,1044,True,1044,,1044,1044,0,0,0,1044,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UNBRKDKAWYKMIV-QWQRMKEZSA-N,methylergonovine,no-dili-concern,0,373,True,373,,373,373,0,0,0,373,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UNFWWIHTNXNPBV-WXKVUWSESA-N,spectinomycin,ambiguous-dili-concern,1,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:UNJFKXSSGBWRBZ-BJCIPQKHSA-N,ceftibuten,ambiguous-dili-concern,1,160,True,160,,160,160,0,0,0,160,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UOZODPSAJZTQNH-LSWIJEOBSA-N,paromomycin,no-dili-concern,0,8,False,,8,8,8,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:UPNUIXSCZBYVBB-JVFUWBCBSA-N,alvimopan,no-dili-concern,0,176,True,176,,176,176,0,0,0,176,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UPSPUYADGBWSHF-UHFFFAOYSA-N,tolmetin,less-dili-concern,2,16,False,,16,16,16,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:UQCNKQCJZOAFTQ-ISWURRPUSA-N,oxymorphone,no-dili-concern,0,2695,True,2695,,2695,2695,0,0,0,2695,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UQGKUQLKSCSZGY-UHFFFAOYSA-N,olmesartan,less-dili-concern,2,51,True,51,,51,51,0,0,0,51,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UQRORFVVSGFNRO-UTINFBMNSA-N,miglustat,no-dili-concern,0,452,True,452,,452,452,0,0,0,452,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UREBDLICKHMUKA-CXSFZGCWSA-N,dexamethasone,ambiguous-dili-concern,1,6106,True,6106,,6106,6106,0,0,0,6106,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:URKOMYMAXPYINW-UHFFFAOYSA-N,quetiapine,less-dili-concern,2,44240,True,44240,,44240,44240,0,0,0,44240,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:USSIQXCVUWKGNF-UHFFFAOYSA-N,methadone,ambiguous-dili-concern,1,5748,True,5748,,5748,5748,0,0,0,5748,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UUVWYPNAQBNQJQ-UHFFFAOYSA-N,altretamine,ambiguous-dili-concern,1,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:UUZPPAMZDFLUHD-LZGARRQBSA-N,alatrofloxacin mesylate,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:UVTNFZQICZKOEM-UHFFFAOYSA-N,disopyramide,less-dili-concern,2,295,True,295,,295,295,0,0,0,295,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UWKQSNNFCGGAFS-XIFFEERXSA-N,irinotecan,less-dili-concern,2,4273,True,4273,,4273,4273,0,0,0,4273,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UWWDHYUMIORJTA-HSQYWUDLSA-N,moexipril,ambiguous-dili-concern,1,31,True,31,,31,31,0,0,0,31,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UWYHMGVUTGAWSP-JKIFEVAISA-N,oxacillin,less-dili-concern,2,125,True,125,,125,125,0,0,0,125,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UXOWGYHJODZGMF-QORCZRPOSA-N,aliskiren,less-dili-concern,2,2823,True,2823,,2823,2823,0,0,0,2823,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:UZHSEJADLWPNLE-GRGSLBFTSA-N,naloxone,no-dili-concern,0,99,True,99,,99,99,0,0,0,99,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VAAUVRVFOQPIGI-SPQHTLEESA-N,ceftriaxone,less-dili-concern,2,4682,True,4682,,4682,4682,0,0,0,4682,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VACCAVUAMIDAGB-UHFFFAOYSA-N,sulfamethizole,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:VAOCPAMSLUNLGC-UHFFFAOYSA-N,metronidazole,less-dili-concern,2,5074,True,5074,,5074,5074,0,0,0,5074,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VBGWSQKGUZHFPS-VGMMZINCSA-N,ecallantide,no-dili-concern,0,548,True,548,,548,548,0,0,0,548,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VCKUSRYTPJJLNI-UHFFFAOYSA-N,terazosin,no-dili-concern,0,864,True,864,,864,864,0,0,0,864,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VDHAWDNDOKGFTD-MRXNPFEDSA-N,cinacalcet,no-dili-concern,0,11111,True,11111,,11111,11111,0,0,0,11111,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VGKDLMBJGBXTGI-SJCJKPOMSA-N,sertraline,less-dili-concern,2,20614,True,20614,,20614,20614,0,0,0,20614,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VGYFMXBACGZSIL-MCBHFWOFSA-N,pitavastatin,ambiguous-dili-concern,1,676,True,676,,676,676,0,0,0,676,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VHGCDTVCOLNTBX-QGZVFWFLSA-N,atomoxetine,most-dili-concern,2,15807,True,15807,,15807,15807,0,0,0,15807,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VHOGYURTWQBHIL-UHFFFAOYSA-N,leflunomide,most-dili-concern,2,4148,True,4148,,4148,4148,0,0,0,4148,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VHRSUDSXCMQTMA-PJHHCJLFSA-N,methylprednisolone,less-dili-concern,2,6938,True,6938,,6938,6938,0,0,0,6938,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VHVPQPYKVGDNFY-UHFFFAOYSA-N,itraconazole,most-dili-concern,2,1760,True,1760,,1760,1760,0,0,0,1760,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VHYCDWMUTMEGQY-UHFFFAOYSA-N,bisoprolol,ambiguous-dili-concern,1,1775,True,1775,,1775,1775,0,0,0,1775,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VIKNJXKGJWUCNN-XGXHKTLJSA-N,norethindrone,ambiguous-dili-concern,1,327,True,327,,327,327,0,0,0,327,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VILCJCGEZXAXTO-UHFFFAOYSA-N,trientine hydrochloride,no-dili-concern,0,19,False,,19,19,19,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:VJJPUSNTGOMMGY-MRVIYFEKSA-N,etoposide,less-dili-concern,2,3037,True,3037,,3037,3037,0,0,0,3037,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VKHAHZOOUSRJNA-GCNJZUOMSA-N,mifepristone,less-dili-concern,2,4111,True,4111,,4111,4111,0,0,0,4111,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VKQFCGNPDRICFG-UHFFFAOYSA-N,nisoldipine,ambiguous-dili-concern,1,106,True,106,,106,106,0,0,0,106,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VLPIATFUUWWMKC-UHFFFAOYSA-N,mexiletine,most-dili-concern,2,130,True,130,,130,130,0,0,0,130,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VMWNQDUVQKEIOC-CYBMUJFWSA-N,apomorphine,no-dili-concern,0,461,True,461,,461,461,0,0,0,461,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VMXUWOKSQNHOCA-UKTHLTGXSA-N,ranitidine,less-dili-concern,2,8105,True,8105,,8105,8105,0,0,0,8105,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VNFPBHJOKIVQEB-UHFFFAOYSA-N,clotrimazole,less-dili-concern,2,504,True,504,,504,504,0,0,0,504,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VOBHXZCDAVEXEY-JSGCOSHPSA-N,lisdexamfetamine,ambiguous-dili-concern,1,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:VOCBWIIFXDYGNZ-IXKNJLPQSA-N,testosterone,most-dili-concern,2,15585,True,15585,,15585,15585,0,0,0,15585,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VOKSWYLNZZRQPF-GDIGMMSISA-N,pentazocine,no-dili-concern,0,88,True,88,,88,88,0,0,0,88,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VOVIALXJUBGFJZ-KWVAZRHASA-N,budesonide,no-dili-concern,0,7060,True,7060,,7060,7060,0,0,0,7060,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VPPJLAIAVCUEMN-GFCCVEGCSA-N,lacosamide,ambiguous-dili-concern,1,4133,True,4133,,4133,4133,0,0,0,4133,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VQOXZBDYSJBXMA-NQTDYLQESA-N,nystatin,no-dili-concern,0,260,True,260,,260,260,0,0,0,260,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VRBKIVRKKCLPHA-UHFFFAOYSA-N,nefazodone,most-dili-concern,2,948,True,948,,948,948,0,0,0,948,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VREFGVBLTWBCJP-UHFFFAOYSA-N,alprazolam,less-dili-concern,2,12560,True,12560,,12560,12560,0,0,0,12560,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VRYMTAVOXVTQEF-UHFFFAOYSA-N,moxisylyte,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:VSNHCAURESNICA-UHFFFAOYSA-N,hydroxyurea,most-dili-concern,2,1235,True,1235,,1235,1235,0,0,0,1235,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VSZGPKBBMSAYNT-RRFJBIMHSA-N,oseltamivir,less-dili-concern,2,7309,True,7309,,7309,7309,0,0,0,7309,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VVIAGPKUTFNRDU-ABLWVSNPSA-N,leucovorin,no-dili-concern,0,1423,True,1423,,1423,1423,0,0,0,1423,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VVIAGPKUTFNRDU-STQMWFEESA-N,Levoleucovorin,no-dili-concern,0,33,True,33,,33,33,0,0,0,33,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VVNCNSJFMMFHPL-VKHMYHEASA-N,penicillamine,less-dili-concern,2,99,True,99,,99,99,0,0,0,99,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VVWYOYDLCMFIEM-UHFFFAOYSA-N,propantheline,no-dili-concern,0,6,False,,6,6,6,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:VWFCHDSQECPREK-LURJTMIESA-N,cidofovir,ambiguous-dili-concern,1,167,True,167,,167,167,0,0,0,167,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VWLHWLSRQJQWRG-UHFFFAOYSA-O,edrophonium,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:VWPOSFSPZNDTMJ-UHFFFAOYSA-N,nadolol,ambiguous-dili-concern,1,363,True,363,,363,363,0,0,0,363,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VWUXBMIQPBEWFH-WCCTWKNTSA-N,fulvestrant,ambiguous-dili-concern,1,1656,True,1656,,1656,1656,0,0,0,1656,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VXFJYXUZANRPDJ-WTNASJBWSA-N,trandolapril,less-dili-concern,2,374,True,374,,374,374,0,0,0,374,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VXKHXGOKWPXYNA-PGBVPBMZSA-N,triptorelin pamoate,less-dili-concern,2,219,True,219,,219,219,0,0,0,219,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VYFYYTLLBUKUHU-UHFFFAOYSA-N,dopamine,no-dili-concern,0,116,True,116,,116,116,0,0,0,116,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:VYGQUTWHTHXGQB-FFHKNEKCSA-N,vitamin a,less-dili-concern,2,10,False,,10,10,10,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WAEXFXRVDQXREF-UHFFFAOYSA-N,vorinostat,no-dili-concern,0,916,True,916,,916,916,0,0,0,916,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WBXPDJSOTKVWSJ-ZDUSSCGKSA-N,pemetrexed,ambiguous-dili-concern,1,6380,True,6380,,6380,6380,0,0,0,6380,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WDDPHFBMKLOVOX-AYQXTPAHSA-N,clofarabine,ambiguous-dili-concern,1,1365,True,1365,,1365,1365,0,0,0,1365,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WDLWHQDACQUCJR-ZAMMOSSLSA-N,cefprozil,less-dili-concern,2,225,True,225,,225,225,0,0,0,225,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WDTAYDBPNYFWDR-WOJBJXKFSA-N,fiduxosin,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:WDZCUPBHRAEYDL-LYDPARFQSA-N,rifapentine,ambiguous-dili-concern,1,39,True,39,,39,39,0,0,0,39,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WEQAYVWKMWHEJO-UHFFFAOYSA-N,chlormezanone,most-dili-concern,2,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WEXRUCMBJFQVBZ-UHFFFAOYSA-N,pentobarbital,ambiguous-dili-concern,1,95,True,95,,95,95,0,0,0,95,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WFNAKBGANONZEQ-UHFFFAOYSA-N,chlorcyclizine,less-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:WGFOBBZOWHGYQH-MXHNKVEKSA-N,lubiprostone,no-dili-concern,0,820,True,820,,820,820,0,0,0,820,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WHBIGIKBNXZKFE-UHFFFAOYSA-N,delavirdine,ambiguous-dili-concern,1,13,False,,13,13,13,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WHQCHUCQKNIQEC-UHFFFAOYSA-N,benzbromarone,most-dili-concern,2,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WHTVZRBIWZFKQO-UHFFFAOYSA-N,chloroquine,less-dili-concern,2,242,True,242,,242,242,0,0,0,242,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WIGIZIANZCJQQY-RUCARUNLSA-N,glimepiride,less-dili-concern,2,1468,True,1468,,1468,1468,0,0,0,1468,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WIIZWVCIJKGZOK-RKDXNWHRSA-N,chloramphenicol,no-dili-concern,0,97,True,97,,97,97,0,0,0,97,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WIKYUJGCLQQFNW-UHFFFAOYSA-N,prochlorperazine,less-dili-concern,2,279,True,279,,279,279,0,0,0,279,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WINHZLLDWRZWRT-ATVHPVEESA-N,sunitinib,most-dili-concern,2,195,True,195,,195,195,0,0,0,195,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WJBLNOPPDWQMCH-MBPVOVBZSA-N,nalmefene hydrochloride,ambiguous-dili-concern,1,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WJCNZQLZVWNLKY-UHFFFAOYSA-N,thiabendazole,most-dili-concern,2,16,False,,16,16,16,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WKEMJKQOLOHJLZ-UHFFFAOYSA-N,almotriptan,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WKGXYQFOCVYPAC-UHFFFAOYSA-N,felbamate,most-dili-concern,2,145,True,145,,145,145,0,0,0,145,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WKSAUQYGYAYLPV-UHFFFAOYSA-N,pyrimethamine,less-dili-concern,2,85,True,85,,85,85,0,0,0,85,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WLJNZVDCPSBLRP-UHFFFAOYSA-N,pyrantel,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:WNMJYKCGWZFFKR-UHFFFAOYSA-N,alfuzosin,less-dili-concern,2,1011,True,1011,,1011,1011,0,0,0,1011,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WOXKDUGGOYFFRN-IIBYNOLFSA-N,tadalafil,less-dili-concern,2,13155,True,13155,,13155,13155,0,0,0,13155,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WOZSCQDILHKSGG-UHFFFAOYSA-N,adefovir,less-dili-concern,2,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WPVFJKSGQUFQAP-GKAPJAKFSA-N,valganciclovir,ambiguous-dili-concern,1,816,True,816,,816,816,0,0,0,816,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WQABCVAJNWAXTE-UHFFFAOYSA-N,dimercaprol,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:WQZGKKKJIJFFOK-GASJEMHNSA-N,dextrose,no-dili-concern,0,289,True,289,,289,289,0,0,0,289,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WRUUGTRCQOWXEG-UHFFFAOYSA-N,pamidronate,ambiguous-dili-concern,1,3417,True,3417,,3417,3417,0,0,0,3417,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WSEQXVZVJXJVFP-FQEVSTJZSA-N,escitalopram,less-dili-concern,2,2631,True,2631,,2631,2631,0,0,0,2631,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WSEQXVZVJXJVFP-UHFFFAOYSA-N,citalopram,less-dili-concern,2,12089,True,12089,,12089,12089,0,0,0,12089,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WUBBRNOQWQTFEX-UHFFFAOYSA-N,4-aminosalicylic acid,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:WUTYZMFRCNBCHQ-WPRPVWTQSA-N,cevimeline,ambiguous-dili-concern,1,95,True,95,,95,95,0,0,0,95,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WVAKABMNNSMCDK-UHFFFAOYSA-N,sulfacarbamide,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:WVLOADHCBXTIJK-YNHQPCIGSA-N,hydromorphone,ambiguous-dili-concern,1,3103,True,3103,,3103,3103,0,0,0,3103,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WVPSKSLAZQPAKQ-SOSAQKQKSA-N,trovafloxacin,most-dili-concern,2,9,False,,9,9,9,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:WVYADZUPLLSGPU-UHFFFAOYSA-N,salsalate,less-dili-concern,2,40,True,40,,40,40,0,0,0,40,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WWYNJERNGUHSAO-XUDSTZEESA-N,levonorgestrel,no-dili-concern,0,99210,True,99210,,99210,99210,0,0,0,99210,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WYDUSKDSKCASEF-UHFFFAOYSA-N,procyclidine,no-dili-concern,0,38,True,38,,38,38,0,0,0,38,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WYWHKKSPHMUBEB-UHFFFAOYSA-N,thioguanine,less-dili-concern,2,87,True,87,,87,87,0,0,0,87,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WZOZEZRFJCJXNZ-ZBFHGGJFSA-N,cefoxitin,ambiguous-dili-concern,1,50,True,50,,50,50,0,0,0,50,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:WZPBZJONDBGPKJ-VEHQQRBSSA-N,aztreonam,ambiguous-dili-concern,1,710,True,710,,710,710,0,0,0,710,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XADCESSVHJOZHK-UHFFFAOYSA-N,meperidine,no-dili-concern,0,683,True,683,,683,683,0,0,0,683,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XAUDJQYHKZQPEU-KVQBGUIXSA-N,decitabine,ambiguous-dili-concern,1,894,True,894,,894,894,0,0,0,894,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XDDJGVMJFWAHJX-UHFFFAOYSA-N,clorazepate,ambiguous-dili-concern,1,130,True,130,,130,130,0,0,0,130,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XDRYMKDFEDOLFX-UHFFFAOYSA-N,pentamidine,less-dili-concern,2,17,False,,17,17,17,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:XDXDZDZNSLXDNA-TZNDIEGXSA-N,idarubicin,ambiguous-dili-concern,1,330,True,330,,330,330,0,0,0,330,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XEDWWPGWIXPVRQ-UHFFFAOYSA-N,exifone,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:XEEQGYMUWCZPDN-DOMZBBRYSA-N,mefloquine,less-dili-concern,2,1032,True,1032,,1032,1032,0,0,0,1032,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XFCLJVABOIYOMF-QPLCGJKRSA-N,toremifene,ambiguous-dili-concern,1,172,True,172,,172,172,0,0,0,172,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XFDJYSQDBULQSI-UHFFFAOYSA-N,doxapram,no-dili-concern,0,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:XFYDIVBRZNQMJC-UHFFFAOYSA-N,tizanidine,most-dili-concern,2,780,True,780,,780,780,0,0,0,780,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XGALLCVXEZPNRQ-UHFFFAOYSA-N,gefitinib,most-dili-concern,2,3637,True,3637,,3637,3637,0,0,0,3637,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XIMXJQOPHNZJDD-MCYQGSFHSA-N,hydroxocobalamin,ambiguous-dili-concern,1,54,True,54,,54,54,0,0,0,54,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XIQVNETUBQGFHX-UHFFFAOYSA-N,oxybutynin,less-dili-concern,2,6844,True,6844,,6844,6844,0,0,0,6844,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XJGVXQDUIWGIRW-UHFFFAOYSA-N,loxapine,ambiguous-dili-concern,1,47,True,47,,47,47,0,0,0,47,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XKFPYPQQHFEXRZ-UHFFFAOYSA-N,isocarboxazid,ambiguous-dili-concern,1,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:XKLMZUWKNUAPSZ-UHFFFAOYSA-N,ranolazine,no-dili-concern,0,4289,True,4289,,4289,4289,0,0,0,4289,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XLMALTXPSGQGBX-GCJKJVERSA-N,propoxyphene,less-dili-concern,2,143,True,143,,143,143,0,0,0,143,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XMAYWYJOQHXEEK-UHFFFAOYSA-N,ketoconazole,most-dili-concern,2,1717,True,1717,,1717,1717,0,0,0,1717,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XMXHEBAFVSFQEX-UHFFFAOYSA-N,iloperidone,ambiguous-dili-concern,1,685,True,685,,685,685,0,0,0,685,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XNKLLVCARDGLGL-JGVFFNPUSA-N,stavudine,most-dili-concern,2,876,True,876,,876,876,0,0,0,876,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XNOPRXBHLZRZKH-DSZYJQQASA-N,oxytocin,no-dili-concern,0,515,True,515,,515,515,0,0,0,515,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XNSAINXGIQZQOO-SRVKXCTJSA-N,protirelin,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:XOFYZVNMUHMLCC-ZPOLXVRWSA-N,prednisone,less-dili-concern,2,4979,True,4979,,4979,4979,0,0,0,4979,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XPCFTKFZXHTYIP-PMACEKPBSA-N,benazepril,less-dili-concern,2,555,True,555,,555,555,0,0,0,555,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XPOQHMRABVBWPR-ZDUSSCGKSA-N,efavirenz,most-dili-concern,2,2426,True,2426,,2426,2426,0,0,0,2426,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XPSQPHWEGNHMSK-SECBINFHSA-N,frovatriptan,no-dili-concern,0,147,True,147,,147,147,0,0,0,147,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XQSPYNMVSIKCOC-NTSWFWBYSA-N,emtricitabine,ambiguous-dili-concern,1,250,True,250,,250,250,0,0,0,250,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XQYZDYMELSJDRZ-UHFFFAOYSA-N,papaverine,most-dili-concern,2,5,False,,5,5,5,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:XRASPMIURGNCCH-UHFFFAOYSA-N,zoledronate,less-dili-concern,2,484,True,484,,484,484,0,0,0,484,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XRECTZIEBJDKEO-UHFFFAOYSA-N,flucytosine,ambiguous-dili-concern,1,28,True,28,,28,28,0,0,0,28,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XSDQTOBWRPYKKA-UHFFFAOYSA-N,amiloride,less-dili-concern,2,46,True,46,,46,46,0,0,0,46,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XSVMFMHYUFZWBK-NSHDSACASA-N,rivastigmine,less-dili-concern,2,8812,True,8812,,8812,8812,0,0,0,8812,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XUFQPHANEAPEMJ-UHFFFAOYSA-N,famotidine,less-dili-concern,2,2009,True,2009,,2009,2009,0,0,0,2009,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XUFXOAAUWZOOIT-UGEKTDRHSA-N,acarbose,most-dili-concern,2,279,True,279,,279,279,0,0,0,279,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XUIIKFGFIJCVMT-LBPRGKRZSA-N,levothyroxine,less-dili-concern,2,14340,True,14340,,14340,14340,0,0,0,14340,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XUJNEKJLAYXESH-REOHCLBHSA-N,l-cysteine,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:XUKUURHRXDUEBC-KAYWLYCHSA-N,atorvastatin,most-dili-concern,2,45362,True,45362,,45362,45362,0,0,0,45362,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XWLUWCNOOVRFPX-UHFFFAOYSA-N,fosphenytoin,most-dili-concern,2,386,True,386,,386,386,0,0,0,386,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XWTYSIMOBUGWOL-UHFFFAOYSA-N,terbutaline,less-dili-concern,2,129,True,129,,129,129,0,0,0,129,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XWXYUMMDTVBTOU-UHFFFAOYSA-N,nilutamide,most-dili-concern,2,22,True,22,,22,22,0,0,0,22,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XXEPPPIWZFICOJ-UHFFFAOYSA-N,diethylpropion,no-dili-concern,0,19,False,,19,19,19,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:XXPANQJNYNUNES-UHFFFAOYSA-N,nomifensine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:XXSMGPRMXLTPCZ-UHFFFAOYSA-N,hydroxychloroquine,less-dili-concern,2,1802,True,1802,,1802,1802,0,0,0,1802,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:XZWYZXLIPXDOLR-UHFFFAOYSA-N,metformin,less-dili-concern,2,19602,True,19602,,19602,19602,0,0,0,19602,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YASAKCUCGLMORW-UHFFFAOYSA-N,rosiglitazone,less-dili-concern,2,88427,True,88427,,88427,88427,0,0,0,88427,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YBBLVLTVTVSKRW-UHFFFAOYSA-N,anastrozole,less-dili-concern,2,8591,True,8591,,8591,8591,0,0,0,8591,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YEEZWCHGZNKEEK-UHFFFAOYSA-N,zafirlukast,most-dili-concern,2,267,True,267,,267,267,0,0,0,267,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YEHCICAEULNIGD-MZMPZRCHSA-N,pergolide,ambiguous-dili-concern,1,292,True,292,,292,292,0,0,0,292,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YFAGHNZHGGCZAX-JKIFEVAISA-N,dicloxacillin,less-dili-concern,2,61,True,61,,61,61,0,0,0,61,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YFGHCGITMMYXAQ-LJQANCHMSA-N,armodafinil,ambiguous-dili-concern,1,3802,True,3802,,3802,3802,0,0,0,3802,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YFGHCGITMMYXAQ-UHFFFAOYSA-N,modafinil,less-dili-concern,2,1894,True,1894,,1894,1894,0,0,0,1894,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YIQPUIGJQJDJOS-UHFFFAOYSA-N,plerixafor,no-dili-concern,0,327,True,327,,327,327,0,0,0,327,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YKGGGCXBWXHKIZ-UHFFFAOYSA-N,fluorescein,no-dili-concern,0,220,True,220,,220,220,0,0,0,220,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YLRFCQOZQXIBAB-RBZZARIASA-N,fluoxymesterone,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:YLXDSYKOBKBWJQ-LBPRGKRZSA-N,ramelteon,no-dili-concern,0,2555,True,2555,,2555,2555,0,0,0,2555,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YMARZQAQMVYCKC-OEMFJLHTSA-N,amprenavir,ambiguous-dili-concern,1,26,True,26,,26,26,0,0,0,26,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YMTINGFKWWXKFG-UHFFFAOYSA-N,fenofibrate,less-dili-concern,2,3246,True,3246,,3246,3246,0,0,0,3246,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YNNUSGIPVFPVBX-NHCUHLMSSA-N,clemastine,no-dili-concern,0,53,True,53,,53,53,0,0,0,53,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YOSHYTLCDANDAN-UHFFFAOYSA-N,irbesartan,less-dili-concern,2,2931,True,2931,,2931,2931,0,0,0,2931,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YQEZLKZALYSWHR-UHFFFAOYSA-N,ketamine,less-dili-concern,2,618,True,618,,618,618,0,0,0,618,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YQNQNVDNTFHQSW-UHFFFAOYSA-N,nitazoxanide,no-dili-concern,0,21,True,21,,21,21,0,0,0,21,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YREYEVIYCVEVJK-UHFFFAOYSA-N,rabeprazole,less-dili-concern,2,1235,True,1235,,1235,1235,0,0,0,1235,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YSXKPIUOCJLQIE-UHFFFAOYSA-N,biperiden,no-dili-concern,0,249,True,249,,249,249,0,0,0,249,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YTGJWQPHMWSCST-UHFFFAOYSA-N,tiopronin,ambiguous-dili-concern,1,160,True,160,,160,160,0,0,0,160,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YTKUWDBFDASYHO-UHFFFAOYSA-N,bendamustine,no-dili-concern,0,4544,True,4544,,4544,4544,0,0,0,4544,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YTRMTPPVNRALON-UHFFFAOYSA-N,cinchophen,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:YVPYQUNUQOZFHG-UHFFFAOYSA-N,diatrizoate,no-dili-concern,0,14,False,,14,14,14,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:YVUQSNJEYSNKRX-UHFFFAOYSA-N,pimozide,no-dili-concern,0,159,True,159,,159,159,0,0,0,159,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YWXYYJSYQOXTPL-SLPGGIOYSA-N,isorbide mononitrate,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:YXKTVDFXDRQTKV-HNNXBMFYSA-N,benzphetamine,no-dili-concern,0,25,True,25,,25,25,0,0,0,25,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YXRDKMPIGHSVRX-OOJCLDBCSA-N,rocuronium,no-dili-concern,0,894,True,894,,894,894,0,0,0,894,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YXSLJKQTIDHPOT-LJCJQEJUSA-N,cisatracurium besylate,no-dili-concern,0,147,True,147,,147,147,0,0,0,147,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:YXSLJKQTIDHPOT-UHFFFAOYSA-N,atracurium,no-dili-concern,0,175,True,175,,175,175,0,0,0,175,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZAFYATHCZYHLPB-UHFFFAOYSA-N,zolpidem,ambiguous-dili-concern,1,8240,True,8240,,8240,8240,0,0,0,8240,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZAIPMKNFIOOWCQ-UEKVPHQBSA-N,cephalexin,less-dili-concern,2,1214,True,1214,,1214,1214,0,0,0,1214,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZBBHBTPTTSWHBA-UHFFFAOYSA-N,nicardipine,ambiguous-dili-concern,1,395,True,395,,395,395,0,0,0,395,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZBMZVLHSJCTVON-UHFFFAOYSA-N,sotalol,ambiguous-dili-concern,1,941,True,941,,941,941,0,0,0,941,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZBNZXTGUTAYRHI-UHFFFAOYSA-N,dasatinib,less-dili-concern,2,8327,True,8327,,8327,8327,0,0,0,8327,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZBPLOVFIXSTCRZ-UHFFFAOYSA-N,bromfenac,most-dili-concern,2,122,True,122,,122,122,0,0,0,122,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZDIGNSYAACHWNL-HNNXBMFYSA-N,dexbrompheniramine,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ZDIGNSYAACHWNL-UHFFFAOYSA-N,brompheniramine,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZDRRIRUAESZNIH-JLSAMJFVSA-N,urofollitropin,no-dili-concern,0,27,True,27,,27,27,0,0,0,27,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZDXPYRJPNDTMRX-VKHMYHEASA-N,l-glutamine,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZDZOTLJHXYCWBA-VCVYQWHSSA-N,docetaxel,less-dili-concern,2,7918,True,7918,,7918,7918,0,0,0,7918,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZEKZLJVOYLTDKK-UHFFFAOYSA-N,lomefloxacin,ambiguous-dili-concern,1,13,False,,13,13,13,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZEUITGRIYCTCEM-KRWDZBQOSA-N,duloxetine,most-dili-concern,2,36899,True,36899,,36899,36899,0,0,0,36899,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZEWQUBUPAILYHI-UHFFFAOYSA-N,trifluoperazine,less-dili-concern,2,73,True,73,,73,73,0,0,0,73,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZFMITUMMTDLWHR-UHFFFAOYSA-N,minoxidil,no-dili-concern,0,6350,True,6350,,6350,6350,0,0,0,6350,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZFXYFBGIUFBOJW-UHFFFAOYSA-N,aminophylline|theophylline,no-dili-concern,0,631,True,631,,631,631,0,0,0,631,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZJAOAACCNHFJAH-UHFFFAOYSA-N,foscarnet,ambiguous-dili-concern,1,211,True,211,,211,211,0,0,0,211,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZJJXGWJIGJFDTL-UHFFFAOYSA-N,glipizide,less-dili-concern,2,2056,True,2056,,2056,2056,0,0,0,2056,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZKLPARSLTMPFCP-OAQYLSRUSA-N,levocetirizine dihydrochloride,less-dili-concern,2,579,True,579,,579,579,0,0,0,579,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZKLPARSLTMPFCP-UHFFFAOYSA-N,cetirizine,less-dili-concern,2,7139,True,7139,,7139,7139,0,0,0,7139,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZNEWHQLOPFWXOF-UHFFFAOYSA-N,mesna,ambiguous-dili-concern,1,127,True,127,,127,127,0,0,0,127,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZNNLBTZKUZBEKO-UHFFFAOYSA-N,glibenclamide,less-dili-concern,2,245,True,245,,245,245,0,0,0,245,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZNOVTXRBGFNYRX-STQMWFEESA-N,levomefolate calcium,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZOEFCCMDUURGSE-CQVUSSRSSA-N,cosyntropin,no-dili-concern,0,19,False,,19,19,19,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZPEIMTDSQAKGNT-UHFFFAOYSA-N,chlorpromazine,less-dili-concern,2,366,True,366,,366,366,0,0,0,366,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZPNFWUPYTFPOJU-LPYSRVMUSA-N,aprotinin,ambiguous-dili-concern,1,3574,True,3574,,3574,3574,0,0,0,3574,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZQDWXGKKHFNSQK-UHFFFAOYSA-N,hydroxyzine,no-dili-concern,0,1570,True,1570,,1570,1570,0,0,0,1570,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZQHFZHPUZXNPMF-UHFFFAOYSA-N,ebrotidine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ZQPPMHVWECSIRJ-KTKRTIGZSA-N,ethanolamine oleate,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZQTNQVWKHCQYLQ-UHFFFAOYSA-N,dronedarone,most-dili-concern,2,4051,True,4051,,4051,4051,0,0,0,4051,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZRALSGWEFCBTJO-UHFFFAOYSA-N,guanidine,ambiguous-dili-concern,1,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZRCVYEYHRGVLOC-HYARGMPZSA-N,gemifloxacin,less-dili-concern,2,1203,True,1203,,1203,1203,0,0,0,1203,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZRIHAIZYIMGOAB-UHFFFAOYSA-N,butabarbital,ambiguous-dili-concern,1,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ZRVUJXDFFKFLMG-UHFFFAOYSA-N,meloxicam,less-dili-concern,2,2502,True,2502,,2502,2502,0,0,0,2502,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZSCDBOWYZJWBIY-UHFFFAOYSA-N,trimipramine,ambiguous-dili-concern,1,13,False,,13,13,13,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZSJLQEPLLKMAKR-YDEIVXIUSA-N,streptozocin,ambiguous-dili-concern,1,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,PARENT:ZTVQQQVZCWLTDF-UHFFFAOYSA-N,remifentanil,less-dili-concern,2,242,True,242,,242,242,0,0,0,242,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZXIBCJHYVWYIKI-PZJWPPBQSA-N,ximelagatran,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,PARENT:ZZUFCTLCJUWOSV-UHFFFAOYSA-N,furosemide,ambiguous-dili-concern,1,5293,True,5293,,5293,5293,0,0,0,5293,0,0,0,,0,0,unchanged,unchanged
+source,PARENT:ZZVUWRFHKOJYTH-UHFFFAOYSA-N,dimenhydrinate|diphenhydramine,no-dili-concern,0,4726,True,4726,,4726,4726,0,0,0,4726,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_014D230A1C6A,palivizumab,no-dili-concern,0,4298,True,4298,,4298,4298,0,0,0,4298,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_01809527BB5F,sargramostim,no-dili-concern,0,599,True,599,,599,599,0,0,0,599,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_042870E6206C,benzylpenicilloyl polylysine,no-dili-concern,0,17,False,,17,17,17,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_04863C90599F,iothalamate sodium,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_08787C0C96A5,follitropin alfa/beta,ambiguous-dili-concern,1,442,True,442,,442,442,0,0,0,442,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_0C6DA295599D,alglucosidase alfa,no-dili-concern,0,1851,True,1851,,1851,1851,0,0,0,1851,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_0D19AE7EDD90,nitroprusside,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_0FB94B74CDC6,trastuzumab,less-dili-concern,2,9439,True,9439,,9439,9439,0,0,0,9439,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_1228C5832D87,hyaluronidase,no-dili-concern,0,26,True,26,,26,26,0,0,0,26,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_14761E6779D4,choriogonadotropin alfa,ambiguous-dili-concern,1,181,True,181,,181,181,0,0,0,181,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_16978D6BBD57,sterile water,no-dili-concern,0,19,False,,19,19,19,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_16CB58E90EDB,rasburicase,no-dili-concern,0,130,True,130,,130,130,0,0,0,130,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_17C755CC398E,cupric chloride,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_18B6F90D16FB,interferon alfacon-1,most-dili-concern,2,134,True,134,,134,134,0,0,0,134,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_1D248445EE05,alemtuzumab,less-dili-concern,2,2816,True,2816,,2816,2816,0,0,0,2816,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_1D803AA1C8E6,pegfilgrastim,no-dili-concern,0,7728,True,7728,,7728,7728,0,0,0,7728,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_1F499E3208BA,asparaginase,most-dili-concern,2,1095,True,1095,,1095,1095,0,0,0,1095,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_2117E78E796F,colesevelam,ambiguous-dili-concern,1,1474,True,1474,,1474,1474,0,0,0,1474,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_2296FF630074,somatropin recombinant,no-dili-concern,0,11,False,,11,11,11,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_2630732C7D13,rubidium chloride rb-82,no-dili-concern,0,34,True,34,,34,34,0,0,0,34,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_28643F1BD177,imiglucerase,no-dili-concern,0,2423,True,2423,,2423,2423,0,0,0,2423,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_2C171692EAF6,anakinra,less-dili-concern,2,1167,True,1167,,1167,1167,0,0,0,1167,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_2FFF052CD1C7,polymyxin b sulfate,no-dili-concern,0,31,True,31,,31,31,0,0,0,31,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_31F783851051,laronidase,ambiguous-dili-concern,1,1073,True,1073,,1073,1073,0,0,0,1073,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_39800213E7BF,denileukin diftitox,ambiguous-dili-concern,1,175,True,175,,175,175,0,0,0,175,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_3ECEA2D03ADF,botulinum toxin type a,no-dili-concern,0,818,True,818,,818,818,0,0,0,818,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_429027C61834,pegaspargase,less-dili-concern,2,579,True,579,,579,579,0,0,0,579,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_42C5C41805F2,filgrastim,less-dili-concern,2,3039,True,3039,,3039,3039,0,0,0,3039,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_44882B29CA20,sevelamer,no-dili-concern,0,5728,True,5728,,5728,5728,0,0,0,5728,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_473D87A40E10,gallium nitrate,ambiguous-dili-concern,1,7,False,,7,7,7,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_4871090923B9,idursulfase,no-dili-concern,0,1087,True,1087,,1087,1087,0,0,0,1087,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_4B34807F2738,hyaluronidase recombinant human,no-dili-concern,0,15,False,,15,15,15,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_4CB90BCD1180,verteporfin,ambiguous-dili-concern,1,660,True,660,,660,660,0,0,0,660,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_4F48E8AF829A,natalizumab,most-dili-concern,2,120247,True,120247,,120247,120247,0,0,0,120247,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_597BACB96348,interferon beta-1b,most-dili-concern,2,12337,True,12337,,12337,12337,0,0,0,12337,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_5B8C39F923B6,infliximab,most-dili-concern,2,72240,True,72240,,72240,72240,0,0,0,72240,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_5BCAE68C3A19,ferumoxytol,no-dili-concern,0,518,True,518,,518,518,0,0,0,518,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_5EF5FE0C090E,secretin,no-dili-concern,0,1,False,,1,1,1,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_5F75F8F435E8,mecasermin,ambiguous-dili-concern,1,36,True,36,,36,36,0,0,0,36,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_614C0CE48F83,muromonab-cd3,ambiguous-dili-concern,1,4,False,,4,4,4,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_661260857AB6,antithymocyte globulin,ambiguous-dili-concern,1,16,False,,16,16,16,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_6A0C3372912C,exametazime,no-dili-concern,0,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_6A7C1BEC3391,fosfomycin,less-dili-concern,2,139,True,139,,139,139,0,0,0,139,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_6C210C360B0A,"interferon alfa-2a, recombinant",most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_72AC8DFFD580,aldesleukin,ambiguous-dili-concern,1,342,True,342,,342,342,0,0,0,342,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_738A95B8FA48,abatacept,less-dili-concern,2,12724,True,12724,,12724,12724,0,0,0,12724,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_75BDC9A54D92,peginterferon alfa-2b,most-dili-concern,2,6257,True,6257,,6257,6257,0,0,0,6257,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_77C08A9A8E81,ustekinumab,less-dili-concern,2,10274,True,10274,,10274,10274,0,0,0,10274,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_786EE530BAA7,canakinumab,less-dili-concern,2,1046,True,1046,,1046,1046,0,0,0,1046,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_7EBD04174041,tenecteplase,no-dili-concern,0,258,True,258,,258,258,0,0,0,258,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_8282D6686588,sacrosidase,ambiguous-dili-concern,1,7,False,,7,7,7,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_838D2886EF5B,ferumoxsil,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_8439AF4DA5F8,rilonacept,no-dili-concern,0,29,True,29,,29,29,0,0,0,29,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_854269B634B6,botulinum toxin type b,no-dili-concern,0,93,True,93,,93,93,0,0,0,93,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_866F42D6800D,pegademase bovine,no-dili-concern,0,68,True,68,,68,68,0,0,0,68,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_8681084AF0C3,ibritumomab tiuxetan,no-dili-concern,0,741,True,741,,741,741,0,0,0,741,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_8ABD1933BBF6,ferumoxides,no-dili-concern,0,9,False,,9,9,9,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_92FA166E53B9,golimumab,ambiguous-dili-concern,1,10675,True,10675,,10675,10675,0,0,0,10675,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_959BF968F8B0,Sodium polystyrene sulfonate,no-dili-concern,0,144,True,144,,144,144,0,0,0,144,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_97D74F302740,pentosan polysulfate,ambiguous-dili-concern,1,752,True,752,,752,752,0,0,0,752,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_982450BB8534,basiliximab,no-dili-concern,0,775,True,775,,775,775,0,0,0,775,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_983658C84B48,reteplase,no-dili-concern,0,439,True,439,,439,439,0,0,0,439,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_98F8136BD71B,darbepoetin alfa,less-dili-concern,2,15099,True,15099,,15099,15099,0,0,0,15099,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_9A17A9094316,interferon gamma-1b,ambiguous-dili-concern,1,700,True,700,,700,700,0,0,0,700,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_9DE10DE47C89,cholestyramine,ambiguous-dili-concern,1,420,True,420,,420,420,0,0,0,420,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_A068BAFF20D9,sodium thiosulfate,no-dili-concern,0,24,True,24,,24,24,0,0,0,24,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_A09D2DC44731,pancrelipase,no-dili-concern,0,153,True,153,,153,153,0,0,0,153,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_A4F1B5AE7BE4,thyrotropin alfa,no-dili-concern,0,311,True,311,,311,311,0,0,0,311,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_A97CFCDC332F,adalimumab,less-dili-concern,2,237964,True,237964,,237964,237964,0,0,0,237964,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_AABD2AD437C0,etanercept,less-dili-concern,2,290842,True,290842,,290842,290842,0,0,0,290842,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_ABDAEC431479,simethicone,no-dili-concern,0,18,False,,18,18,18,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_ACE0A041D5A1,cetuximab,no-dili-concern,0,13014,True,13014,,13014,13014,0,0,0,13014,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_AD55F28AC884,abciximab,no-dili-concern,0,1247,True,1247,,1247,1247,0,0,0,1247,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_B494FF6C8146,galsulfase,no-dili-concern,0,1297,True,1297,,1297,1297,0,0,0,1297,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_B4D7507CCDC5,palifermin,no-dili-concern,0,190,True,190,,190,190,0,0,0,190,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_B772BB6141E7,alteplase,no-dili-concern,0,3352,True,3352,,3352,3352,0,0,0,3352,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_C17DCE56EA35,dalteparin sodium,less-dili-concern,2,1182,True,1182,,1182,1182,0,0,0,1182,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_C360DEE5E6BC,glatiramer acetate,less-dili-concern,2,14924,True,14924,,14924,14924,0,0,0,14924,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_C74A4D45DD00,tinzaparin,ambiguous-dili-concern,1,989,True,989,,989,989,0,0,0,989,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_C811441090D0,ammonium chloride,no-dili-concern,0,72,True,72,,72,72,0,0,0,72,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_CA4EC58C9794,cisplatin,less-dili-concern,2,8174,True,8174,,8174,8174,0,0,0,8174,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_CAB81A97F62D,omalizumab,no-dili-concern,0,12393,True,12393,,12393,12393,0,0,0,12393,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_D5D648265B4A,Hetastarch,no-dili-concern,0,3,False,,3,3,3,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_D830EBA7A689,pafuraidine,most-dili-concern,2,0,False,,,0,0,0,0,0,,,0,,,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_D8C9B1D6480E,gemtuzumab ozogamicin,most-dili-concern,2,1303,True,1303,,1303,1303,0,0,0,1303,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_D92503DF1B92,certolizumab pegol,less-dili-concern,2,17651,True,17651,,17651,17651,0,0,0,17651,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_DC5E76926760,porfimer,no-dili-concern,0,250,True,250,,250,250,0,0,0,250,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_DCF30DA58266,urokinase,no-dili-concern,0,7,False,,7,7,7,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix
+source,REGISTRY:DRUGTMP_E108606BBAD8,polyethylene glycol 3350,no-dili-concern,0,11290,True,11290,,11290,11290,0,0,0,11290,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_E121DE9AD133,ivermectin,less-dili-concern,2,1481,True,1481,,1481,1481,0,0,0,1481,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_E4659A337E24,panitumumab,no-dili-concern,0,3862,True,3862,,3862,3862,0,0,0,3862,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_E6ABCA8316C4,arsenic trioxide,ambiguous-dili-concern,1,836,True,836,,836,836,0,0,0,836,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_E8EC409C47C1,ofatumumab,no-dili-concern,0,1528,True,1528,,1528,1528,0,0,0,1528,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_EA2CB9B39A69,protamine sulfate,no-dili-concern,0,214,True,214,,214,214,0,0,0,214,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_EBCB3FBB8865,eculizumab,less-dili-concern,2,16252,True,16252,,16252,16252,0,0,0,16252,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_EDA2AA6EC7F4,bevacizumab,no-dili-concern,0,30612,True,30612,,30612,30612,0,0,0,30612,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F0296C6F9134,agalsidase beta,no-dili-concern,0,3505,True,3505,,3505,3505,0,0,0,3505,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F0E0C5011F91,pegvisomant,ambiguous-dili-concern,1,822,True,822,,822,822,0,0,0,822,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F2185904633A,interferon beta-1a,most-dili-concern,2,110937,True,110937,,110937,110937,0,0,0,110937,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F316DCCAE3ED,peginterferon alfa-2a,ambiguous-dili-concern,1,26726,True,26726,,26726,26726,0,0,0,26726,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F74FDCCFD485,sucralfate,no-dili-concern,0,247,True,247,,247,247,0,0,0,247,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F8D1DD0973DB,romiplostim,no-dili-concern,0,6960,True,6960,,6960,6960,0,0,0,6960,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_F96F9A8F8542,enoxaparin,less-dili-concern,2,6741,True,6741,,6741,6741,0,0,0,6741,0,0,0,,0,0,unchanged,unchanged
+source,REGISTRY:DRUGTMP_FE1F2B6FCD42,oprelvekin,no-dili-concern,0,9,False,,9,9,9,0,0,0,,,0,,0,0,,unchanged,not_in_final_matrix

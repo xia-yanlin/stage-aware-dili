@@ -1,0 +1,28 @@
+model,metric,metric_key,direction,value
+Locked model,RPS,ranked_probability_score,lower,0.1709543344885125
+Locked model,"Any
+AUROC",any_auc,higher,0.7519670518809933
+Locked model,"Any
+AUPRC",any_ap,higher,0.8460444415198449
+Locked model,"Established
+AUROC",definite_conditional_auc,higher,0.8329802259887006
+Locked model,"Established
+AUPRC",definite_conditional_ap,higher,0.7183276210556442
+DILI count,RPS,ranked_probability_score,lower,0.219183787174296
+DILI count,"Any
+AUROC",any_auc,higher,0.7101364642242439
+DILI count,"Any
+AUPRC",any_ap,higher,0.7929819597470859
+DILI count,"Established
+AUROC",definite_conditional_auc,higher,0.807026836158192
+DILI count,"Established
+AUPRC",definite_conditional_ap,higher,0.614189142539027
+IC025,RPS,ranked_probability_score,lower,0.1927767058404118
+IC025,"Any
+AUROC",any_auc,higher,0.7780304893041554
+IC025,"Any
+AUPRC",any_ap,higher,0.833743966945562
+IC025,"Established
+AUROC",definite_conditional_auc,higher,0.6467161016949152
+IC025,"Established
+AUPRC",definite_conditional_ap,higher,0.3880973519110559

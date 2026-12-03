@@ -1,0 +1,5 @@
+source_order,source,role,task,evaluable_n,state_0_n,state_1_n,state_2_n,coverage_note,excluded_n
+1,LiverTox,Independent clinical-knowledge grades,Any concern,125,80,28,17,125 standard A-E grades,0
+2,Canada,National suspect-report evidence,Established given concern,264,98,118,48,162 report-covered; 67 hepatic,0
+3,JADER,JAN-mapped Japanese reports,Established given concern,184,62,80,42,184 authoritative JAN identities,80
+4,Australia,Name-mapped hepatobiliary cases,Established given concern,82,16,33,33,82 uniquely name-mapped drugs,0

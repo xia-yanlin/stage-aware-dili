@@ -1,0 +1,7 @@
+{
+  "F1_rps": 0.1620630306045044,
+  "archived_full_no_phenotype_rps": 0.1618187632310279,
+  "difference": 0.0002442673734764922,
+  "close_within_0_003": true,
+  "explanation": "Identical CV partitions and hyperparameters; common F0 model seeds used for all new sets, archived ablation used set-specific seeds."
+}

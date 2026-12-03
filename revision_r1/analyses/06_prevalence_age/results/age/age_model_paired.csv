@@ -1,0 +1,5 @@
+comparison,metric,estimate,lo,hi,draws,delong_p
+base_plus_age_minus_locked,rps,-0.0005942253897154026,-0.00986609550089966,0.008035795701298545,2000,
+base_plus_age_minus_locked,conditional_auroc,-0.019420903954802227,-0.05774187853107343,0.01712570621468934,2000,0.2965117144557319
+base_plus_age_minus_locked,hits40,-3.0,-8.0,2.0,5000,
+base_plus_age_minus_locked,k50,5.0,-4.0,14.0,5000,

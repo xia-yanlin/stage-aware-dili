@@ -1,0 +1,380 @@
+{
+  "baseline": {
+    "rps": 0.17095433448851247,
+    "conditional_auroc": 0.8329802259887006,
+    "conditional_auprc": 0.7183276210556442,
+    "conditional_ece": 0.30761691235673927,
+    "any_ece": 0.026154528913788968,
+    "top10": 9,
+    "top20": 16,
+    "top40": 27,
+    "k50": 35,
+    "mean_p0": 0.36274731780068054,
+    "mean_p1": 0.25401431289574783,
+    "mean_p2": 0.3832383693035716
+  },
+  "source_counts": [
+    209,
+    175,
+    428
+  ],
+  "target_counts": [
+    98,
+    118,
+    48
+  ],
+  "source_prior": [
+    0.25738916256157635,
+    0.21551724137931033,
+    0.5270935960591133
+  ],
+  "target_prior": [
+    0.3712121212121212,
+    0.44696969696969696,
+    0.18181818181818182
+  ],
+  "temperature_common": 1.0076190048456968,
+  "em_checkpoint_max_gap": 6.106226635438361e-16,
+  "em_diagnostics": {
+    "F0": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.4676258935558828,
+          0.24796672152736865,
+          0.28440738491674855
+        ],
+        "iterations": 77,
+        "convergence_delta": 9.86052073326249e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.46824992839788554,
+          0.24564878969810025,
+          0.2861012819040142
+        ],
+        "iterations": 77,
+        "convergence_delta": 8.408881924104605e-11
+      }
+    },
+    "F1": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.5102165892105347,
+          0.2474439178247317,
+          0.24233949296473345
+        ],
+        "iterations": 72,
+        "convergence_delta": 8.852230060085731e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.5106753132874636,
+          0.2455145007362911,
+          0.24381018597624513
+        ],
+        "iterations": 72,
+        "convergence_delta": 8.217385105702135e-11
+      }
+    },
+    "F2": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.498636249008715,
+          0.25809373345607967,
+          0.24327001753520536
+        ],
+        "iterations": 68,
+        "convergence_delta": 7.905470722491259e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.49909369920715785,
+          0.25618478421459595,
+          0.2447215165782462
+        ],
+        "iterations": 68,
+        "convergence_delta": 8.067863044303181e-11
+      }
+    },
+    "F3": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.4832043210951806,
+          0.21880948642908707,
+          0.29798619247573216
+        ],
+        "iterations": 72,
+        "convergence_delta": 8.548128871410654e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.48361873310856335,
+          0.2167010028089542,
+          0.29968026408248233
+        ],
+        "iterations": 72,
+        "convergence_delta": 8.078065993899486e-11
+      }
+    },
+    "F4": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.5117207953362958,
+          0.20452178508762747,
+          0.2837574195760767
+        ],
+        "iterations": 66,
+        "convergence_delta": 9.851469640054233e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.5119222594431069,
+          0.2027246289105498,
+          0.28535311164634336
+        ],
+        "iterations": 66,
+        "convergence_delta": 9.293360525575167e-11
+      }
+    },
+    "F5": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.5296738371142745,
+          0.23345155318098584,
+          0.2368746097047396
+        ],
+        "iterations": 63,
+        "convergence_delta": 8.587255906356006e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.5300071439137822,
+          0.23174803404399663,
+          0.23824482204222103
+        ],
+        "iterations": 63,
+        "convergence_delta": 8.079967250829156e-11
+      }
+    },
+    "base": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.42841513969904516,
+          0.15983986529508942,
+          0.41174499500586564
+        ],
+        "iterations": 74,
+        "convergence_delta": 9.960382518769961e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.4285323240640649,
+          0.15768154543559382,
+          0.4137861305003412
+        ],
+        "iterations": 74,
+        "convergence_delta": 8.172207355272576e-11
+      }
+    },
+    "two_stage": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.5351790589411173,
+          0.18199468895675366,
+          0.282826252102129
+        ],
+        "iterations": 66,
+        "convergence_delta": 8.367712078793943e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.5342971223354926,
+          0.18103072768730188,
+          0.2846721499772054
+        ],
+        "iterations": 65,
+        "convergence_delta": 9.973616377223493e-11
+      }
+    },
+    "phenotype_base": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.45335796185159494,
+          0.19485271998826872,
+          0.35178931816013626
+        ],
+        "iterations": 70,
+        "convergence_delta": 8.806078088952063e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.4537976453179954,
+          0.19371242291094223,
+          0.35248993177106247
+        ],
+        "iterations": 70,
+        "convergence_delta": 7.676281832402765e-11
+      }
+    },
+    "case_count": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.3038485141545711,
+          0.22310625521566374,
+          0.47304523062976517
+        ],
+        "iterations": 100,
+        "convergence_delta": 9.462536310067549e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.30489306012427053,
+          0.21946799007649243,
+          0.4756389497992371
+        ],
+        "iterations": 101,
+        "convergence_delta": 8.7806428794579e-11
+      }
+    },
+    "IC025": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.46670361486480494,
+          0.22283761446681863,
+          0.31045877066837635
+        ],
+        "iterations": 79,
+        "convergence_delta": 8.639003401533785e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.4671815855733281,
+          0.21971074307514088,
+          0.3131076713515309
+        ],
+        "iterations": 80,
+        "convergence_delta": 8.194883660550545e-11
+      }
+    },
+    "base_plus_age": {
+      "EM_WP5": {
+        "estimated_prior": [
+          0.1593961720946628,
+          0.6337543152673256,
+          0.20684951263801157
+        ],
+        "iterations": 48,
+        "convergence_delta": 8.841327669983912e-11
+      },
+      "EM_T1": {
+        "estimated_prior": [
+          0.159180401728904,
+          0.6329389504639079,
+          0.20788064780718815
+        ],
+        "iterations": 48,
+        "convergence_delta": 8.485034896921206e-11
+      }
+    }
+  },
+  "models": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "base",
+    "two_stage",
+    "phenotype_base",
+    "case_count",
+    "IC025",
+    "base_plus_age"
+  ],
+  "bootstrap": {
+    "n": 2000,
+    "seed": 20261201,
+    "strata": "observed 0/1/2",
+    "fitted_probabilities_fixed": true,
+    "p": "two-sided null-centered bootstrap with +1 correction; unadjusted"
+  },
+  "murphy": {
+    "max_exact_identity_error": 3.469446951953614e-17,
+    "max_standard_10bin_raw_identity_gap": 0.0025777976641719186,
+    "caveat": "Standard 10-bin REL-RES+UNC equals bin-mean forecast score, not continuous raw RPS. Exact adjusted resolution = RES - within_variance + 2 within_covariance."
+  },
+  "burst_feature": "recent12_total_zshift",
+  "remdesivir_reference": {
+    "dataset": "target_frozen_ensemble",
+    "analysis_active_moiety_id": "PARENT:RWWYLEGWBNMMLJ-YSOARWBDSA-N",
+    "feature": "recent12_total_zshift",
+    "feature_value": 595.5833333333334,
+    "shap_state_0_logit": 0.003253841147877,
+    "shap_state_1_logit": 0.0223793433113789,
+    "shap_state_2_logit": -0.0256331844592559,
+    "drug": "remdesivir",
+    "target_percentile": 99.62121212121212,
+    "group": "dynamic",
+    "state": 2,
+    "rank_full_model": 46,
+    "rank_case_count": 28,
+    "rank_ic025": 15,
+    "model_p2": 0.7605176295869558,
+    "selected_direction": "negative"
+  },
+  "burst_groups": [
+    {
+      "group": "top15",
+      "n": 15,
+      "state2_n": 2,
+      "dynamic_abs_share_pooled": 0.3042371184775195,
+      "dynamic_abs_share_drug_mean": 0.3061150934952391,
+      "dynamic_abs_share_drug_median": 0.30391892345705757,
+      "dynamic_abs_sum_mean": 0.6804100136977058,
+      "dynamic_net_mean": -0.45518956941365984,
+      "dynamic_net_median": -0.44939311949772254,
+      "dynamic_net_negative_n": 15
+    },
+    {
+      "group": "rest249",
+      "n": 249,
+      "state2_n": 46,
+      "dynamic_abs_share_pooled": 0.25016924701118903,
+      "dynamic_abs_share_drug_mean": 0.2505174254407918,
+      "dynamic_abs_share_drug_median": 0.24547377968481968,
+      "dynamic_abs_sum_mean": 0.5283114926058483,
+      "dynamic_net_mean": -0.21853341674055837,
+      "dynamic_net_median": -0.26466798171526423,
+      "dynamic_net_negative_n": 200
+    }
+  ],
+  "burst_tests": [
+    {
+      "metric": "dynamic_abs_shap_share",
+      "U": 3053.0,
+      "p_two_sided": 3.689518905670649e-05,
+      "rank_biserial_top15_minus_rest": 0.634805890227577
+    },
+    {
+      "metric": "dynamic_state2_net_shap",
+      "U": 705.0,
+      "p_two_sided": 5.209477738230507e-05,
+      "rank_biserial_top15_minus_rest": -0.6224899598393574
+    },
+    {
+      "metric": "dynamic_abs_shap_sum",
+      "U": 3309.0,
+      "p_two_sided": 5.235140331405626e-07,
+      "rank_biserial_top15_minus_rest": 0.7718875502008031
+    }
+  ],
+  "model_prediction_count": 12672,
+  "python": "3.13.8 (tags/v3.13.8:a15ae61, Oct  7 2025, 12:34:25) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.0",
+    "pyarrow": "25.0.1"
+  }
+}

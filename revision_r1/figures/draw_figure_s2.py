@@ -87,8 +87,8 @@ def ptext(p):
 panel(.031,.962,"A","Paired differences in ranked probability score")
 panel(.525,.962,"B","Murphy decomposition of RPS")
 methods = ["raw","EM_WP5","EM_T1","oracle_prior"]
-styles = [("Raw (uncalibrated)",gray,"o","white"), ("EM prior-shift",blue,"o",blue),
-          ("EM prior-shift (T = 1)",teal,"D",teal), ("Oracle prior",amber,"s",amber)]
+styles = [("Raw",gray,"o","white"), ("EM prior-shift",blue,"o",blue),
+          ("EM (T = 1)",teal,"D",teal), ("Oracle prior",amber,"s",amber)]
 legend(.042,.937,styles,4)
 legend(.543,.937,[("Raw",gray,"o","white"),styles[1]],2)
 ax = fig.add_axes([.049,.558,.297,.324])
@@ -141,7 +141,7 @@ for k,(col,title,limits,ticks) in enumerate([
         bx.plot(raw,i,"o",mfc="white",mec=gray,ms=6)
         bx.plot(cal,i,"o",color=blue,ms=6)
         if i==0:
-            bx.annotate(minus(cal,5),(cal,i),xytext=(0,-14),textcoords="offset points",
+            bx.annotate(minus(cal,5),(cal,i),xytext=(10,-17),textcoords="offset points",
                         ha="center",fontsize=9,color=blue,weight="bold")
     axes_b.append(bx)
 for m in models:
@@ -205,6 +205,23 @@ for k,(metric,title) in enumerate(zip(metrics,["Dynamic-feature |SHAP| share (%)
     sig=mant+" × 10"+str(int(exp)).translate(str.maketrans("-0123456789","⁻⁰¹²³⁴⁵⁶⁷⁸⁹"))
     cx.text(.99,1.015,"Mann–Whitney p = "+sig,transform=cx.transAxes,ha="right",va="bottom",fontsize=9)
     crows.append([metric,u,p,sig])
+
+# Preserve data and panel geometry; enlarge small labels for the final A4 page.
+from matplotlib.text import Text
+for artist in fig.findobj(match=Text):
+    size = artist.get_fontsize()
+    if artist.get_text().strip() and size < 12:
+        artist.set_fontsize(max(11.3, size * 1.20))
+fig.canvas.draw()
+_renderer = fig.canvas.get_renderer()
+_outside = []
+for artist in fig.findobj(match=Text):
+    if not artist.get_visible() or not artist.get_text().strip():
+        continue
+    bounds = artist.get_window_extent(_renderer)
+    if bounds.x0 < -1 or bounds.y0 < -1 or bounds.x1 > fig.bbox.width + 1 or bounds.y1 > fig.bbox.height + 1:
+        _outside.append(artist.get_text())
+assert not _outside, ("Text outside figure canvas", _outside)
 
 pdf, png = OUT/"Figure_S2.pdf", OUT/"Figure_S2.png"
 fig.savefig(pdf,metadata={"Title":"Supplementary Figure S2"})

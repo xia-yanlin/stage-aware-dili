@@ -54,7 +54,7 @@ methods=['full_report_F0','serious_retrained_196','non_serious_retrained_196','s
 ar=[select(ak,method=m) for m in methods]
 labels=['Full-report F0','Serious-only retrained','Non-serious-only retrained','Serious hepatic count','Non-serious hepatic count']
 colors=[blue,red,teal,'#9aa3ac','#9aa3ac']
-txt(.066,.920,'Top-40 hits (n = 231):  '+ ' / '.join(f'{int(r.top40)}' for r in ar[:3])+'  (F0 / serious / non-serious)',fontsize=9.2,weight='bold')
+txt(.066,.925,'Top-40 hits (n = 231):  '+ ' / '.join(f'{int(r.top40)}' for r in ar[:3])+'\nF0 / serious / non-serious',fontsize=9.2,weight='bold')
 for j,(metric,title,lim) in enumerate([('rps_EM_T1','EM prior-shift (T = 1) RPS  ↓',(.13,.32)),('any_auroc','Any-concern AUROC  ↑',(.58,.9)),('conditional_auroc','Established | any AUROC  ↑',(.58,.94))]):
     a=axis([.208,.792-j*.124,.274,.082]);a.set_xlim(lim);a.set_ylim(-.6,4.7)
     for i,r in enumerate(ar):
@@ -68,7 +68,7 @@ for j,(sev,title) in enumerate([('death_fraction_all','All-report death fraction
     for i,(score,c) in enumerate(zip(['F0_p2','F4_p2','hepatic_case_count','ic025'],[blue,amber,gray,teal])):
         r=select(bk,score=score,severity=sev);br.append(r);point(a,r.rho,r.ci95_low,r.ci95_high,3-i,c)
         a.text(1.02,3-i,f'{r.rho:.3f}',transform=a.get_yaxis_transform(),va='center',fontsize=8.2,color=c)
-    a.set_yticks(range(4),['IC025','Hepatic case count','F4: 24 severity features removed','F0: 24 severity features retained'],fontsize=8.3)
+    a.set_yticks(range(4),['IC025','Hepatic case count','F4: 24 markers removed','F0: 24 markers retained'],fontsize=8.3)
     a.set_title(title,loc='left',fontsize=10,weight='bold',pad=6)
     a.set_xlabel('Spearman ρ',fontsize=8.8,labelpad=3)
 delta=select(bk,score='F0_minus_F4_rho',severity='death_fraction_all')
@@ -121,6 +121,23 @@ for i,sys in enumerate(['LiverTox_fine','FAERS_SOC_fine']):
         if i==1:a.set_xlabel('Top-40 established hits' if j==0 else 'Conditional AUROC',fontsize=8.6,labelpad=5)
         if j==0:
             txt(.566,.442-i*.216,f"{'LiverTox' if i==0 else 'FAERS SOC'} · {int(r.fine_mapped_classes)} fine classes · {int(r.B):,} draws",fontsize=9.3,weight='bold',color=c)
+
+# Preserve data and panel geometry; enlarge small labels for the final A4 page.
+from matplotlib.text import Text
+for artist in fig.findobj(match=Text):
+    size = artist.get_fontsize()
+    if artist.get_text().strip() and size < 12:
+        artist.set_fontsize(max(11.3, size * 1.20))
+fig.canvas.draw()
+_renderer = fig.canvas.get_renderer()
+_outside = []
+for artist in fig.findobj(match=Text):
+    if not artist.get_visible() or not artist.get_text().strip():
+        continue
+    bounds = artist.get_window_extent(_renderer)
+    if bounds.x0 < -1 or bounds.y0 < -1 or bounds.x1 > fig.bbox.width + 1 or bounds.y1 > fig.bbox.height + 1:
+        _outside.append(artist.get_text())
+assert not _outside, ("Text outside figure canvas", _outside)
 
 fig.savefig(OUT/'Figure_S3.pdf')
 fig.savefig(OUT/'Figure_S3.png',dpi=600)

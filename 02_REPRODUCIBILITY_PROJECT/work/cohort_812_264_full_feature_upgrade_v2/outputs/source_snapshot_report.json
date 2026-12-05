@@ -40,10 +40,10 @@
   "drug_case_rows": 4089276,
   "elapsed_seconds": 308.822111,
   "outputs": {
-    "panel": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_strict_snapshot_quarter_panel.parquet",
-    "analysis": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_strict_snapshot_analysis.parquet",
-    "disproportionality": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_strict_disproportionality.parquet",
-    "phenotype_composition": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\outputs\\source_hepatic_phenotype_composition.parquet",
-    "cache": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\work\\cohort_812_264_full_feature_upgrade_v2\\cache\\source_asof_2015q4.sqlite"
+    "panel": "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs/source_strict_snapshot_quarter_panel.parquet",
+    "analysis": "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs/source_strict_snapshot_analysis.parquet",
+    "disproportionality": "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs/source_strict_disproportionality.parquet",
+    "phenotype_composition": "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs/source_hepatic_phenotype_composition.parquet",
+    "cache": "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/cache/source_asof_2015q4.sqlite"
   }
 }

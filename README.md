@@ -49,7 +49,7 @@ Bundled aggregate snapshot and context panels allow all 196 features to be rebui
 
 Raw rebuilding requires separately obtained official quarterly FAERS archives, the normalized FAERS SQLite database and the source/target mapping databases; these large report-level databases are not bundled. Source manifests and ingestion/helper scripts are provided. Snapshot rebuilding uses `build_snapshot_panels.py --snapshot all`, `repair_target_reactions.py`, `extract_report_context.py`, then `build_feature_matrices.py`, in that order, after raw dependencies have been recreated at the documented project paths. The reaction repair requires full quarterly REAC files. This raw route was not rerun as part of packaging. Consult `docs/raw_inputs.md` for paths and scope.
 
-Distribution terms are recorded in `LICENSE_STATUS.md`; third-party data and software retain their original terms.
+Original code in this repository is open source under the [MIT License](LICENSE). Third-party public or restricted raw data and software remain subject to the original providers' terms; see [LICENSE_STATUS.md](LICENSE_STATUS.md).
 
 ## Peer-review revision (R1) analyses and figures
 

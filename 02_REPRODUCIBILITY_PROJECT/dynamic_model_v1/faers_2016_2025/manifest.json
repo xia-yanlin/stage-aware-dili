@@ -10,7 +10,7 @@
       "period": "2016Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2016q1.zip",
       "advertised_mb": 46.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2016Q1\\faers_ascii_2016q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2016Q1/faers_ascii_2016q1.zip",
       "size_bytes": 47555838,
       "sha256": "1df9f39e415fea6aa578946950265e535088ab7ef80523dfe6a6ec9f402ac129",
       "zip_members": [
@@ -39,7 +39,7 @@
       "period": "2016Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2016q2.zip",
       "advertised_mb": 44.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2016Q2\\faers_ascii_2016q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2016Q2/faers_ascii_2016q2.zip",
       "size_bytes": 45807096,
       "sha256": "7ee2937a94dda400eba9e411c8d95aa4731e020ff080774ba2a5aaf413458494",
       "zip_members": [
@@ -68,7 +68,7 @@
       "period": "2016Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2016q3.zip",
       "advertised_mb": 46.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2016Q3\\faers_ascii_2016q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2016Q3/faers_ascii_2016q3.zip",
       "size_bytes": 47245256,
       "sha256": "cc1548f46763945f228d91aeceb90f24239a20faa51ffec9abddf32a886d7c7d",
       "zip_members": [
@@ -97,7 +97,7 @@
       "period": "2016Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2016q4.zip",
       "advertised_mb": 44.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2016Q4\\faers_ascii_2016q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2016Q4/faers_ascii_2016q4.zip",
       "size_bytes": 45607862,
       "sha256": "203a04739b272a0fa7b0ba55b1a932d3825e13156f18cc121f2bae7efc062928",
       "zip_members": [
@@ -126,7 +126,7 @@
       "period": "2017Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2017q1.zip",
       "advertised_mb": 48.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2017Q1\\faers_ascii_2017q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2017Q1/faers_ascii_2017q1.zip",
       "size_bytes": 49741685,
       "sha256": "8b347d55faae822a896c106681f9af40a9b5d858fef78b8023ae20d49f36c044",
       "zip_members": [
@@ -155,7 +155,7 @@
       "period": "2017Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2017q2.zip",
       "advertised_mb": 46.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2017Q2\\faers_ascii_2017q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2017Q2/faers_ascii_2017q2.zip",
       "size_bytes": 47988295,
       "sha256": "e61cff7a813c413a1b074b21dd82db926dc34eb285478d8a7b12f1171ba4b8f6",
       "zip_members": [
@@ -184,7 +184,7 @@
       "period": "2017Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2017q3.zip",
       "advertised_mb": 48.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2017Q3\\faers_ascii_2017q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2017Q3/faers_ascii_2017q3.zip",
       "size_bytes": 49374579,
       "sha256": "eb03aa80d900b9168b8807ed72c94992de2e601a514aab2ba7995b912f9a916a",
       "zip_members": [
@@ -213,7 +213,7 @@
       "period": "2017Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2017q4.zip",
       "advertised_mb": 41.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2017Q4\\faers_ascii_2017q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2017Q4/faers_ascii_2017q4.zip",
       "size_bytes": 42758520,
       "sha256": "586976e775598f1261cea863703b24a6236c7a16645f4764aec67138d6bce885",
       "zip_members": [
@@ -242,7 +242,7 @@
       "period": "2018Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2018q1.zip",
       "advertised_mb": 52.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2018Q1\\faers_ascii_2018q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2018Q1/faers_ascii_2018q1.zip",
       "size_bytes": 53654213,
       "sha256": "021761361fa3acebe517cf2d941e96a2a03ce6597fd03dda205b0c94a573395c",
       "zip_members": [
@@ -271,7 +271,7 @@
       "period": "2018Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2018q2.zip",
       "advertised_mb": 60.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2018Q2\\faers_ascii_2018q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2018Q2/faers_ascii_2018q2.zip",
       "size_bytes": 61975665,
       "sha256": "cde475975ae7342a841c7a04c10618b94bc65555cee93c0215661ed0d65449b5",
       "zip_members": [
@@ -300,7 +300,7 @@
       "period": "2018Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2018q3.zip",
       "advertised_mb": 60.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2018Q3\\faers_ascii_2018q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2018Q3/faers_ascii_2018q3.zip",
       "size_bytes": 58388423,
       "sha256": "b974e77d35a47e3e5f2d999f57c61037243a89c07f3826f242e20dc8f6063ba7",
       "zip_members": [
@@ -329,7 +329,7 @@
       "period": "2018Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2018q4.zip",
       "advertised_mb": 60.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2018Q4\\faers_ascii_2018q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2018Q4/faers_ascii_2018q4.zip",
       "size_bytes": 63004616,
       "sha256": "8f659d11b94f04618e1f2202e18779399c3e47e272c03e0bcd023bdceea2e322",
       "zip_members": [
@@ -357,7 +357,7 @@
       "period": "2019Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2019Q1.zip",
       "advertised_mb": 56.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2019Q1\\faers_ascii_2019Q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2019Q1/faers_ascii_2019Q1.zip",
       "size_bytes": 58205417,
       "sha256": "51229f0e421b49c022ffbaccba696426e0787ca378d8c7b73bd89006f3f5e9e9",
       "zip_members": [
@@ -389,7 +389,7 @@
       "period": "2019Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2019Q2.zip",
       "advertised_mb": 62.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2019Q2\\faers_ascii_2019Q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2019Q2/faers_ascii_2019Q2.zip",
       "size_bytes": 63065908,
       "sha256": "1910995dfb006f0b97d610716440aa453de6b2d9ff7381fc05f64d442425e5c7",
       "zip_members": [
@@ -420,7 +420,7 @@
       "period": "2019Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2019Q3.zip",
       "advertised_mb": 62.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2019Q3\\faers_ascii_2019Q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2019Q3/faers_ascii_2019Q3.zip",
       "size_bytes": 68286386,
       "sha256": "7f02a06088a73cbf910f1cd065a685f8d262f34e6c534deedc1b8fa0de155b84",
       "zip_members": [
@@ -451,7 +451,7 @@
       "period": "2019Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2019Q4.zip",
       "advertised_mb": 60.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2019Q4\\faers_ascii_2019Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2019Q4/faers_ascii_2019Q4.zip",
       "size_bytes": 62714294,
       "sha256": "ddbac5a8eb09739c968c77c6370de3ceed388c722197574d0a550f3c680a16fc",
       "zip_members": [
@@ -482,7 +482,7 @@
       "period": "2020Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2020Q1.zip",
       "advertised_mb": 65.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2020Q1\\faers_ascii_2020Q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2020Q1/faers_ascii_2020Q1.zip",
       "size_bytes": 68320375,
       "sha256": "3d5d38ca7aa7b254b472164a47c93f59a7103c0d6201e3b743559b4179db4a5d",
       "zip_members": [
@@ -513,7 +513,7 @@
       "period": "2020Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2020Q2.zip",
       "advertised_mb": 66.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2020Q2\\faers_ascii_2020Q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2020Q2/faers_ascii_2020Q2.zip",
       "size_bytes": 68828475,
       "sha256": "f9fe8e8b6d285a11018e399f4c3927440a0d8bfb52c7ad1025622388ad05de6a",
       "zip_members": [
@@ -542,7 +542,7 @@
       "period": "2020Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2020Q3.zip",
       "advertised_mb": 64.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2020Q3\\faers_ascii_2020Q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2020Q3/faers_ascii_2020Q3.zip",
       "size_bytes": 66442726,
       "sha256": "4ed47f09faaf8ea6f52bb1f5c19ca1fce1959d0a7d16a08360071a4a5a623b40",
       "zip_members": [
@@ -573,7 +573,7 @@
       "period": "2020Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2020Q4.zip",
       "advertised_mb": 71.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2020Q4\\faers_ascii_2020Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2020Q4/faers_ascii_2020Q4.zip",
       "size_bytes": 74056668,
       "sha256": "22ed5117ddbd4f66577eb07a0d1e28dbfcbe66176400fbfbbda8ff23aa69a27d",
       "zip_members": [
@@ -602,7 +602,7 @@
       "period": "2021Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2021Q1.zip",
       "advertised_mb": 69.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2021Q1\\faers_ascii_2021Q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2021Q1/faers_ascii_2021Q1.zip",
       "size_bytes": 70771182,
       "sha256": "3432dc656ec0a4700a86f4865676417062ab0fc69067d8505355dca2fb43d563",
       "zip_members": [
@@ -633,7 +633,7 @@
       "period": "2021Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2021Q2.zip",
       "advertised_mb": 66.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2021Q2\\faers_ascii_2021Q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2021Q2/faers_ascii_2021Q2.zip",
       "size_bytes": 72294497,
       "sha256": "33d90c7ee20aebece837a981705ec6d84839d0ff14b0b0563ed0bc45e189ca6a",
       "zip_members": [
@@ -664,7 +664,7 @@
       "period": "2021Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2021Q3.zip",
       "advertised_mb": 70.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2021Q3\\faers_ascii_2021Q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2021Q3/faers_ascii_2021Q3.zip",
       "size_bytes": 73758770,
       "sha256": "32db043748af1fedcf03bf2635dcf1aa4dbd5cc4f8440f67ea81c5670f713b36",
       "zip_members": [
@@ -695,7 +695,7 @@
       "period": "2021Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2021Q4.zip",
       "advertised_mb": 59.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2021Q4\\faers_ascii_2021Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2021Q4/faers_ascii_2021Q4.zip",
       "size_bytes": 62327755,
       "sha256": "8d41ec8d36aad4de3450840517bd52b8b21271ac936b52cb851f0654ea13a15b",
       "zip_members": [
@@ -726,7 +726,7 @@
       "period": "2022Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2022q1.zip",
       "advertised_mb": 64.7,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2022Q1\\faers_ascii_2022q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2022Q1/faers_ascii_2022q1.zip",
       "size_bytes": 67926472,
       "sha256": "76cb17f81e49b145aefb108c7d6d486a8d39a86159e91de2e09f9ad9954c7291",
       "zip_members": [
@@ -757,7 +757,7 @@
       "period": "2022Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2022q2.zip",
       "advertised_mb": 63.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2022Q2\\faers_ascii_2022q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2022Q2/faers_ascii_2022q2.zip",
       "size_bytes": 65860637,
       "sha256": "3cc5a4fa96ff1ec58da4669e1e415cbf50812beef582244720cfa87a8df70d4f",
       "zip_members": [
@@ -788,7 +788,7 @@
       "period": "2022Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2022Q3.zip",
       "advertised_mb": 63.2,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2022Q3\\faers_ascii_2022Q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2022Q3/faers_ascii_2022Q3.zip",
       "size_bytes": 66272962,
       "sha256": "810689d34c0f1a81599996f8d59619a2efa887ffda68850f9c2ab941c075986c",
       "zip_members": [
@@ -819,7 +819,7 @@
       "period": "2022Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2022Q4.zip",
       "advertised_mb": 69.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2022Q4\\faers_ascii_2022Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2022Q4/faers_ascii_2022Q4.zip",
       "size_bytes": 72367913,
       "sha256": "1bbf1b50724ff4048d8113ceced08b53707b19c4d6fd5cf47add01329ea7c534",
       "zip_members": [
@@ -850,7 +850,7 @@
       "period": "2023Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2023q1.zip",
       "advertised_mb": 64.3,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2023Q1\\faers_ascii_2023q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2023Q1/faers_ascii_2023q1.zip",
       "size_bytes": 67476029,
       "sha256": "3b5d7ee3fc78990bdde16db9e4a43f448344f2cecb835bfc6b7cbcecf726d8e6",
       "zip_members": [
@@ -881,7 +881,7 @@
       "period": "2023Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2023q2.zip",
       "advertised_mb": 64.5,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2023Q2\\faers_ascii_2023q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2023Q2/faers_ascii_2023q2.zip",
       "size_bytes": 67650543,
       "sha256": "e7f2f051317adf1561063d8241a64a015bc1694d64586386160eb60045f822fa",
       "zip_members": [
@@ -912,7 +912,7 @@
       "period": "2023Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2023Q3.zip",
       "advertised_mb": 60.1,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2023Q3\\faers_ascii_2023Q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2023Q3/faers_ascii_2023Q3.zip",
       "size_bytes": 63036207,
       "sha256": "86120ac44667eaeed9551a53ea8af20ef33fe1fbdf835a52662e52fb7077dbb6",
       "zip_members": [
@@ -943,7 +943,7 @@
       "period": "2023Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2023Q4.zip",
       "advertised_mb": 69.1,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2023Q4\\faers_ascii_2023Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2023Q4/faers_ascii_2023Q4.zip",
       "size_bytes": 72554591,
       "sha256": "7e6b72848ed670900eaf78d24983c845f077091f71ffa7b9c310d590faebac62",
       "zip_members": [
@@ -972,7 +972,7 @@
       "period": "2024Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2024q1.zip",
       "advertised_mb": 63.1,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2024Q1\\faers_ascii_2024q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2024Q1/faers_ascii_2024q1.zip",
       "size_bytes": 67446377,
       "sha256": "12a086c473666c2c323c13ae82e0cf333ac2c8e63538ec5488054fcad5d5ae18",
       "zip_members": [
@@ -1003,7 +1003,7 @@
       "period": "2024Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2024q2.zip",
       "advertised_mb": 63.9,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2024Q2\\faers_ascii_2024q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2024Q2/faers_ascii_2024q2.zip",
       "size_bytes": 67008112,
       "sha256": "5d4d58828916a3823ae12c97d64d2849723d964793e4d1e436d98833f72ff05b",
       "zip_members": [
@@ -1034,7 +1034,7 @@
       "period": "2024Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2024q3.zip",
       "advertised_mb": 63.6,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2024Q3\\faers_ascii_2024q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2024Q3/faers_ascii_2024q3.zip",
       "size_bytes": 66785004,
       "sha256": "c13ce123e26e12d1533ebf494e482e7ae697d18b7169b9627f8b576a75111030",
       "zip_members": [
@@ -1065,7 +1065,7 @@
       "period": "2024Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2024Q4.zip",
       "advertised_mb": 65.6,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2024Q4\\faers_ascii_2024Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2024Q4/faers_ascii_2024Q4.zip",
       "size_bytes": 68830688,
       "sha256": "3866a1ccc5b08fcbc35c333239efd651ca08fa861244ac90f73d46ca5b17ab59",
       "zip_members": [
@@ -1096,7 +1096,7 @@
       "period": "2025Q1",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q1.zip",
       "advertised_mb": 64.3,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2025Q1\\faers_ascii_2025q1.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2025Q1/faers_ascii_2025q1.zip",
       "size_bytes": 67465250,
       "sha256": "51c1dc440733fbbb0b6913b5382ce5b9a3510642a0c6bfd6239d26aa18346b69",
       "zip_members": [
@@ -1127,7 +1127,7 @@
       "period": "2025Q2",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q2.zip",
       "advertised_mb": 61.5,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2025Q2\\faers_ascii_2025q2.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2025Q2/faers_ascii_2025q2.zip",
       "size_bytes": 64494817,
       "sha256": "e731a72f1c85b79c5d86706d9f8708cc2f4cef75c0a9caac7c28074da02a9074",
       "zip_members": [
@@ -1158,7 +1158,7 @@
       "period": "2025Q3",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q3.zip",
       "advertised_mb": 73.1,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2025Q3\\faers_ascii_2025q3.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2025Q3/faers_ascii_2025q3.zip",
       "size_bytes": 76715577,
       "sha256": "a02b89ba6bc56e7c8c197f44389f1d3a816fe1bc2c1374b70a50dacf3d7012c3",
       "zip_members": [
@@ -1189,7 +1189,7 @@
       "period": "2025Q4",
       "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025Q4.zip",
       "advertised_mb": 64.0,
-      "path": "D:\\JTM\\02_REPRODUCIBILITY_PROJECT\\dynamic_model_v1\\faers_2016_2025\\packages\\2025Q4\\faers_ascii_2025Q4.zip",
+      "path": "02_REPRODUCIBILITY_PROJECT/dynamic_model_v1/faers_2016_2025/packages/2025Q4/faers_ascii_2025Q4.zip",
       "size_bytes": 67144585,
       "sha256": "1a31e6fdedd7442ffb0cd9d0dc8d2d27ee738e5ee2da34e629d82e47f8d418b6",
       "zip_members": [

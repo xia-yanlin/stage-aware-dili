@@ -22,7 +22,7 @@ Each directory in `analyses/` contains code in `scripts/` and estimates in `resu
 | 01_comparators | Table 3, Table S9, Fig. 2 | Minimal two-stage and vigiRank-style comparators; target and development OOF metrics. `paired_differences.csv` records the 34-test Holm family. |
 | 02_endpoint_sensitivity | Table S10 | Less vs Most, DILIrank 1.0/2.0 crosswalk, four-class and order-free metrics, review composition. |
 | 03_ablation_circularity | Table S11, Figs. 4 and 7 | F0–F5 feature sets, ablation metrics and paired differences; early-cutoff sensitivity. |
-| 04_lowcount_mapping | Table 2, Tables S6 and S12, Fig. 1 | Cohort eligibility, 5–19 cases, report-volume strata and combination exclusions. The eligibility subdirectory gives strict and legacy counts and expanded-target sensitivity. |
+| 04_lowcount_mapping | Table 2, Tables S6 and S12, Fig. 1 | Cohort eligibility, 1–19 cases, report-volume strata and combination exclusions. The eligibility subdirectory gives strict and legacy counts and expanded-target sensitivity. |
 | 05_external_calibration | Table 4, Tables S3 and S5, Figs. 5, 8 and S1 | LiverTox, Canada, Japan and Australia estimates and paired intervals. Unlabeled EM and local-label recalibration include 500 split-level metric draws per budget. |
 | 06_prevalence_age | Table S13 | Prevalence resampling, enrichment, approval-era strata and market-age models in `age/`. |
 | 07_explanation_selection | Table S14, Figs. 3, 4 and 7 | Single-feature and grouped permutations (30 repeats), reduced models, case explanations and selection regret (2,000 bootstrap samples). |

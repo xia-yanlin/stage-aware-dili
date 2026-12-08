@@ -62,7 +62,7 @@ SNAPSHOTS = {
 
 HCP_CODES = frozenset({"MD", "PH", "HP", "RN"})
 CONSUMER_CODES = frozenset({"CN", "CS"})
-SERIOUS_CODES = frozenset({"DE", "LT", "HO", "DS", "CA", "RI"})
+SERIOUS_CODES = frozenset({"CA", "DE", "DS", "HO", "LT", "OT", "RI"})
 AGE_FACTORS = {
     "YR": 1.0,
     "YEAR": 1.0,

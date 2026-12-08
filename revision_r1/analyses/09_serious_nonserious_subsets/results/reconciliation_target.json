@@ -1,23 +1,19 @@
 {
-  "excluded_noncohort_replay": {
-    "drugs": 18,
-    "drug_case_pairs": 207,
-    "hepatic_drug_case_pairs": 1
-  },
+  "cohort_rows": 264,
   "background_expected": {
     "N": 16009793,
     "E": 253600
   },
   "background_by_subset": {
     "serious": {
-      "N": 5152854,
-      "E": 146959
+      "N": 9358155,
+      "E": 243593
     },
     "non_serious": {
-      "N": 10856939,
-      "E": 106641
+      "N": 6651638,
+      "E": 10007
     },
-    "non_serious_coded": {
+    "serious_ot_only": {
       "N": 4205301,
       "E": 96634
     }
@@ -28,7 +24,7 @@
   },
   "max_per_drug_total_abs_delta": 0,
   "max_per_drug_hepatic_abs_delta": 0,
-  "max_quarterly_context_abs_delta": {
+  "max_recombined_old_context_abs_delta": {
     "n_cases": 0.0,
     "n_dili": 0.0,
     "serious": 0.0,
@@ -69,9 +65,9 @@
     "dili_completeness_sum": 0.0
   },
   "subset_counts": {
-    "serious": 235,
-    "non_serious": 259,
-    "non_serious_coded": 222
+    "serious": 250,
+    "non_serious": 249,
+    "serious_ot_only": 222
   },
-  "both_ge20": 231
+  "raw_rebuilt_mapped_context_quarters": []
 }

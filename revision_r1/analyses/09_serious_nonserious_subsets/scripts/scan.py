@@ -28,14 +28,14 @@ WP = MODULE
 REV = WP.parents[1]
 PROJECT = raw_data_dir("dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.sqlite")
 OUT = RESULTS
-CACHE = WP / "cache"
+CACHE = WP / "cache" / "seven_code"
 WP3 = ANALYSES / '03_ablation_circularity'
 UP = json.loads((WP3 / "scripts/spec.json").read_text(encoding="utf-8"))
 DATA = FROZEN_DATA
 REPO = REPO_ROOT
 ID = "analysis_active_moiety_id"
 COHORTS = {"source": 47, "target": 75}
-SUBSETS = ("serious", "non_serious", "non_serious_coded")
+SUBSETS = ("serious", "non_serious", "serious_ot_only")
 DB = PROJECT / "dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.sqlite"
 sys.path[:0] = [str(DATA.parent / "scripts"), str(ANALYSES / '09_serious_nonserious_subsets' / 'scripts/severity')]
 import audit_serious_subset as prior_audit
@@ -127,7 +127,7 @@ def read_outcomes(archive, schema, by_report, audit):
 
 
 def subset_code(codes):
-    return 1 if codes & context.SERIOUS_CODES else 2 if codes else 0
+    return 1 if codes & (context.SERIOUS_CODES - {"OT"}) else 2 if "OT" in codes else 0
 
 
 def historical_reactions(db, quarter, mapped_pairs, terms):
@@ -227,8 +227,8 @@ def scan_quarter(job):
             backgrounds[cohort] = counts.tolist()
             mapping = mappings[cohort].merge(details, on=["report_id", "case_id"], validate="many_to_one")
             assert len(mapping) == len(mappings[cohort])
-            mapping["subset_code"] = np.where(mapping.serious.eq(1), 1,
-                                              np.where(mapping.outcome_known.eq(1), 2, 0))
+            mapping["subset_code"] = [outcome_membership.get(pair, 0) for pair in
+                                      mapping[["report_id", "case_id"]].itertuples(index=False, name=None)]
             mapping["is_dili"] = mapping.report_id.isin(mapped_terms).astype(int)
             short = mapping[[ID, "case_id", "first_source_ordinal", "version_source_ordinal",
                              "subset_code", "is_dili"]].copy()
@@ -239,9 +239,9 @@ def scan_quarter(job):
             pd.DataFrame(pts, columns=["case_id", "pt"]).to_parquet(
                 CACHE / f"{cohort}_{quarter}_pt.parquet", index=False)
             axes = []
-            for subset, keep in (("serious", mapping.subset_code.eq(1)),
-                                 ("non_serious", mapping.subset_code.ne(1)),
-                                 ("non_serious_coded", mapping.subset_code.eq(2))):
+            for subset, keep in (("serious", mapping.subset_code.ne(0)),
+                                 ("non_serious", mapping.subset_code.eq(0)),
+                                 ("serious_ot_only", mapping.subset_code.eq(2))):
                 for axis, tag in (("first_source_ordinal", "first_case_visibility"),
                                   ("version_source_ordinal", "selected_version_arrival")):
                     axes.append(context.aggregate_axis(mapping.loc[keep], axis).assign(time_axis=tag, subset=subset))
@@ -252,7 +252,7 @@ def scan_quarter(job):
 
 
 def main():
-    CACHE.mkdir(exist_ok=True)
+    CACHE.mkdir(parents=True, exist_ok=True)
     baseline, _ = prior_audit.verify_baseline()
     save_json(OUT / "baseline.json", baseline)
     for cohort in COHORTS:

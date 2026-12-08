@@ -19,7 +19,7 @@ Each directory in `analyses/` contains code in `scripts/` and estimates in `resu
 
 | Directory | Manuscript location | Results |
 |---|---|---|
-| 01_comparators | Table 3, Table S9, Fig. 2 | Minimal two-stage and vigiRank-style comparators; target and development OOF metrics. `paired_differences.csv` records the 34-test Holm family. |
+| 01_comparators | Table 3, Table S9, Fig. 2 | Minimal two-stage and vigiRank-style comparators; target and development OOF metrics. `paired_differences.csv` records the 34-test Holm family. All target intervals use 200,000 draws (seed 20261207). Adjusted p-values are 0.0668 for legacy RPS, 0.0483 for legacy K0.5 and 0.0478 for supervised vigiRank conditional AUROC. |
 | 02_endpoint_sensitivity | Table S10 | Less vs Most, DILIrank 1.0/2.0 crosswalk, four-class and order-free metrics, review composition. |
 | 03_ablation_circularity | Table S11, Figs. 4 and 7 | F0–F5 feature sets, ablation metrics and paired differences; early-cutoff sensitivity. |
 | 04_lowcount_mapping | Table 2, Tables S6 and S12, Fig. 1 | Cohort eligibility, 1–19 cases, report-volume strata and combination exclusions. The eligibility subdirectory gives strict and legacy counts and expanded-target sensitivity. |
@@ -27,7 +27,7 @@ Each directory in `analyses/` contains code in `scripts/` and estimates in `resu
 | 06_prevalence_age | Table S13 | Prevalence resampling, enrichment, approval-era strata and market-age models in `age/`. |
 | 07_explanation_selection | Table S14, Figs. 3, 4 and 7 | Single-feature and grouped permutations (30 repeats), reduced models, case explanations and selection regret (2,000 bootstrap samples). |
 | 08_rps_calibration_burst | Table S15, Fig. S2 | Twelve models under four prior treatments; ten-bin Murphy decomposition with within-bin correction; dynamic SHAP in burst-reporting drugs. |
-| 09_serious_nonserious_subsets | Table S16, Fig. S3A–B | Subset-specific retraining and evaluation on 231 common drugs. `severity/` gives outcome-fraction correlations for all 264. |
+| 09_serious_nonserious_subsets | Table S16, Fig. S3A–B | Subset-specific retraining and evaluation on 236 drugs with at least 20 serious and 20 non-serious cases (47 State-2). `severity/` gives outcome-fraction correlations for all 264. |
 | 10_therapeutic_class_permutations | Table S17, Fig. S3C–D | LiverTox and FAERS SOC assignments, adjusted regressions and 5,000 within-class permutations per system and scope. `permutation_draws.csv` contains individual draws. |
 
 Table 2 gives cohort and data-source denominators. Table 3 gives accuracy and review yield; the top-level replay reproduces the locked ranking. Table 4 gives external evaluation against the four benchmarks. The [figure guide](figures/README.md) identifies every main and supplementary figure.
@@ -46,6 +46,8 @@ For comparators, run `01_comparators/scripts/run_comparators.py`. Endpoint analy
 ## External data boundary
 
 Pass `--raw-data-dir PATH` or set `DILI_RAW_DATA_DIR` to the original analysis-project snapshot. Preserve its layout, including `data/raw/`, `data/processed/`, `configs/` and `dynamic_model_v1/faers_2016_2025/`. Full reconstruction depends on cutoff-specific case databases, quarter manifests, FAERS ASCII packages, original identity resources, DILIrank workbooks, Drugs@FDA products, LiverTox and national reference inputs. Obtain restricted sources from their providers. The public release contains drug-level and aggregate results.
+
+Current S16 definitions use CA/DE/DS/HO/LT/OT/RI for serious cases. Non-serious cases have none of these codes. The OT-only sensitivity includes OT without any of the other six codes. On common236, full-report F0, serious and non-serious fits have EM RPS 0.1572, 0.1506 and 0.1620 and Top-40 yields 27, 26 and 25. Across all 264 target drugs, the death-fraction correlation difference is −0.068. The seven-code primary sensitivity has Spearman ρ = 0.999 against the locked target ranking. Analysis 09 includes the sensitivity result and its replay script, `primary_sensitivity.py`.
 
 For example, after setting `DILI_RAW_DATA_DIR` to the external project root:
 

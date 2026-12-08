@@ -55,16 +55,37 @@ def verify_tables():
     require((drugs.loc[drugs.top15, "dynamic_state2_net_shap"] < 0).sum() == 15, "Burst net attribution")
     print(f"S15: 48 Murphy identities; maximum residual {error.abs().max():.3g}; "
           "delta RPS -0.0288/-0.0102/-0.0049; burst shares 30.4%/25.0%, 15/15 negative")
-    subset = table(9, "subset_metrics_common231.csv").set_index("method")
-    for method, rps, hits in [("full_report_F0", "0.1604", 27), ("serious_retrained_196", "0.1742", 24),
-                              ("non_serious_retrained_196", "0.1698", 26)]:
+    metrics = table(1, "comparator_metrics_target.csv")
+    comparisons = table(1, "paired_differences.csv")
+    for data, count in ((metrics, 176), (comparisons, 75)):
+        require(len(data) == count and data.bootstrap_replicates.eq(200000).all(), "S9 target draws")
+    spec = json.loads((ANALYSES / "01_comparators/scripts/spec.json").read_text())
+    require(spec["bootstrap"]["seed"] == 20261207, "S9 target seed")
+    family = comparisons.loc[comparisons.in_holm_family].set_index(["comparator", "metric"])
+    require(len(family) == 34 and family.index.is_unique, "S9 Holm family")
+    for comparator, metric, expected in (("legacy_rate_then_count", "rps", "0.0668"),
+                                         ("legacy_rate_then_count", "k50", "0.0483"),
+                                         ("vigirank_supervised", "conditional_auroc", "0.0478")):
+        equal_display(family.at[(comparator, metric), "p_holm"], expected, 4)
+    print("S9: 200,000 target draws, seed 20261207, Holm p 0.0668/0.0483/0.0478")
+    subset = table(9, "subset_metrics_common236.csv").set_index("method")
+    membership = table(9, "reconciliation_target.csv")
+    common = membership.loc[(membership.serious_size >= 20) & (membership.non_serious_size >= 20)]
+    require(len(membership) == 264 and len(common) == 236 and common.state.eq(2).sum() == 47,
+            "S16 threshold membership")
+    require(subset.population.eq("common236").all(), "S16 common population")
+    for method, rps, hits in [("full_report_F0", "0.1572", 27), ("serious_retrained_196", "0.1506", 26),
+                              ("non_serious_retrained_196", "0.1620", 25)]:
         row = subset.loc[method]
-        require(row.n == 231 and row.n_state_2 == 48 and row.top40 == hits, method)
+        require(row.n == 236 and row.n_state_2 == 47 and row.top40 == hits, method)
         equal_display(row.rps_EM_T1, rps, 4)
     skew = table(9, "severity/severity_skew_metrics.csv").query(
         "score == 'F0_minus_F4_rho' and severity == 'death_fraction_all' and n == 264")
     equal_display(skew.rho.item(), "-0.068", 3)
-    print("S16: n=231; RPS 0.1604/0.1742/0.1698; Top-40 27/24/26; n=264 death-fraction delta rho -0.068")
+    sensitivity = ANALYSES / "09_serious_nonserious_subsets/results/primary_7code_ot_sensitivity.json"
+    equal_display(json.loads(sensitivity.read_text())["target_full_fit"]["spearman_p2_vs_locked_F0"], "0.999", 3)
+    print("S16: common236, 47 State-2, EM RPS 0.1572/0.1506/0.1620, Top-40 27/26/25, "
+          "all-264 death-fraction delta rho -0.068, primary sensitivity rho 0.999")
     regressions = table(10, "adjusted_regressions.csv").query(
         "endpoint == 'conditional' and method == 'MLE' and term == 'F0_logit'").set_index(["system","model"])
     draws = table(10, "permutation_draws.csv").query("scope == 'all_unmapped_fixed'")
@@ -95,14 +116,18 @@ def hygiene():
     # A numeric account token must be distinguished from digits inside scientific measurements.
     account = "13" + "006"
     forbidden = re.compile(r"(?:[a-z]:[/\\](?:jtm|users)(?:[/\\]|\b)|(?<![0-9])" + account + r"(?![0-9]))", re.I)
+    drive_path = re.compile(r"(?<![a-z0-9])[a-z]:[/\\](?![/\\])", re.I)
     files.update(p for p in REVISION.rglob("*") if p.is_file())
     for p in sorted(files):
         rel = p.relative_to(REPO_ROOT)
         require(p.stat().st_size <= 50_000_000, f"Oversized file: {rel}")
         require(not {x.lower() for x in rel.parts} & {"__pycache__","mplconfig",".mplconfig"}
                 and p.suffix.lower() not in {".log",".pyc"}, f"Runtime artifact: {rel}")
-        if p.is_relative_to(REVISION) and p.suffix.lower() in {".py",".csv",".json",".md",".txt"}:
-            require(not forbidden.search(p.read_text(encoding="utf-8-sig")), f"Local identifier: {rel}")
+        if p.is_relative_to(REVISION):
+            data = p.read_bytes()
+            require(not forbidden.search(data.decode("latin1")), f"Local identifier: {rel}")
+            if p.suffix.lower() in {".py", ".csv", ".json", ".md", ".txt"}:
+                require(not drive_path.search(data.decode("utf-8-sig")), f"Local drive path: {rel}")
     print(f"Hygiene: {len(files)} release files; zero prohibited paths, account identifiers, oversized files or runtime artifacts")
 
 
@@ -117,9 +142,11 @@ def main():
         require(out.parent == REPO_ROOT and not out.name.startswith("."), "Use a fresh top-level output directory or a directory outside the repository")
     hygiene()
     expected = json.loads((REVISION / "checksums.json").read_text())
+    files = {p.relative_to(REVISION).as_posix() for p in REVISION.rglob("*") if p.is_file()}
+    require(set(expected) == files - {"checksums.json"}, "Incomplete revision checksum manifest")
     for name, digest in expected.items():
         require(hashlib.sha256((REVISION / name).read_bytes()).hexdigest() == digest, "Checksum mismatch: " + name)
-    print(f"SHA-256 verified for {len(expected)} result, specification and figure-input files")
+    print(f"SHA-256 verified for {len(expected)} revision files")
     verify_tables()
     figures = out / "figures"
     for tag in ("S2", "S3"):

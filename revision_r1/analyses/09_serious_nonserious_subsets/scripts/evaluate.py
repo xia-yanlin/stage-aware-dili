@@ -30,8 +30,6 @@ F4 = UP["feature_sets"]["F4"]["included"]
 PROB = [f"p{i}" for i in range(3)]
 THRESHOLD = np.log1p(20)
 BASELINES = {"case_count": "log_observed_dili", "IC025": "ic025"}
-DATASETS = {"common231": 231, "serious_ge20": 235, "non_serious_ge20": 259,
-            "non_serious_coded_ge20": 222}
 METRIC_DRAWS = SPEC["bootstrap"]["metric_draws"]
 RANK_DRAWS = SPEC["bootstrap"]["ranking_draws"]
 RANK_METRICS = ("top10", "top20", "top40", "k50")
@@ -98,11 +96,6 @@ def fit_subset(subset, source, target_x, frozen_models):
         started = perf_counter()
         dest_target = OUT / f"{subset}_target_{name}.parquet"
         dest_oof = OUT / f"{subset}_source_oof_{name}.parquet"
-        if dest_target.is_file() and dest_oof.is_file():
-            preds[name] = pd.read_parquet(dest_target)
-            dev_preds[name] = pd.read_parquet(dest_oof)
-            print(subset, name, "resumed", flush=True)
-            continue
         x = source[cols].to_numpy(float)
         xt = target_x[cols].to_numpy(float)
         is_baseline = name in BASELINES
@@ -234,39 +227,6 @@ def evaluate_population(name, y, predictions, priors, keep_draws=False):
     return rows, estimates, score_data, em_audit
 
 
-def comparisons():
-    pairs = []
-    for size in (196, 172):
-        model = f"retrained_{size}"
-        pairs.append((f"serious_{model}", f"non_serious_{model}"))
-        for subset in SUBSETS[:2]:
-            retrained = f"{subset}_{model}"
-            pairs.extend((retrained, f"{subset}_{b}") for b in BASELINES)
-            pairs.append(("full_report_F0", retrained))
-    for subset in SUBSETS[:2]:
-        pairs.append((f"{subset}_retrained_196", f"{subset}_retrained_172"))
-        pairs.append(("full_report_F0", f"{subset}_locked_F0"))
-    pairs.append(("serious_locked_F0", "non_serious_locked_F0"))
-    return pairs
-
-
-def paired_differences(y, estimates, scores):
-    rows = []
-    for a, b in comparisons():
-        for metric in estimates[a]:
-            point, lo, hi = interval(estimates[a][metric] - estimates[b][metric])
-            p_value = None
-            if metric == "any_auroc":
-                p_value = delong((y >= 1).astype(int), scores[a]["any"], scores[b]["any"])
-            if metric == "conditional_auroc":
-                mask = y >= 1
-                p_value = delong((y[mask] == 2).astype(int),
-                                 scores[a]["conditional"][mask], scores[b]["conditional"][mask])
-            rows.append(dict(a=a, b=b, metric=metric, difference_a_minus_b=point, lo=lo, hi=hi,
-                             delong_p=p_value, bootstrap_draws=RANK_DRAWS if metric in RANK_METRICS else METRIC_DRAWS))
-    return rows
-
-
 def row_correlation(a, b):
     ac = a - a.mean(axis=1, keepdims=True)
     bc = b - b.mean(axis=1, keepdims=True)
@@ -274,40 +234,58 @@ def row_correlation(a, b):
     return np.divide((ac*bc).sum(axis=1), denom, out=np.full(len(denom), np.nan), where=denom > 0)
 
 
-def severity_audit(y, ids, frozen_target, predictions):
-    """Compare marker inclusion with observed full-report severity fractions."""
-    rng = np.random.default_rng(SPEC["bootstrap"]["seed"])
-    samples = [np.arange(len(y))[None, :]]
-    samples.append(np.sort(np.concatenate(
-        [rng.choice(ix, size=(RANK_DRAWS, len(ix)), replace=True)
-         for state in range(3) if len(ix := np.flatnonzero(y == state))], axis=1), axis=1))
-    draws = np.concatenate(samples)
-    pair_names = [(f"{s}_retrained_196", f"{s}_retrained_172") for s in SUBSETS[:2]]
-    pair_names.insert(0, ("full_report_F0", "full_report_F4"))
-    rows = []
-    for a, b in pair_names:
-        p, q = (predictions[x].loc[ids, "p2"].to_numpy() for x in (a, b))
-        r_p, r_q = rankdata(-p[draws], axis=1), rankdata(-q[draws], axis=1)
-        for marker in ("serious", "death", "hospital", "life_threat"):
-            severity = frozen_target.loc[ids, f"{marker}_fraction_all"].to_numpy()
-            r_sev = rankdata(severity[draws], axis=1)
-            rho_a = row_correlation(-r_p, r_sev)
-            rho_b = row_correlation(-r_q, r_sev)
-            rho_rank_delta = row_correlation(rankdata(r_p-r_q, axis=1), r_sev)
-            for quantity, v in (("rho_196", rho_a), ("rho_172", rho_b),
-                                ("rho_196_minus_172", rho_a-rho_b), ("rho_rank_delta", rho_rank_delta)):
-                valid = v[1:][np.isfinite(v[1:])]
-                pnt, lo, hi = interval(np.r_[v[0], valid]) if np.isfinite(v[0]) else (None, None, None)
-                rows.append(dict(a=a, b=b, marker=marker, statistic=quantity, value=pnt, lo=lo, hi=hi,
-                                 valid_bootstrap_draws=len(valid),
-                                 status="defined" if np.isfinite(v[0]) else "constant rank input"))
-    pd.DataFrame(rows).to_csv(OUT / "severity_skew_common231.csv", index=False)
-
-
 def indexed(file):
     frame = pd.read_parquet(file).set_index(ID).sort_index()
     assert frame.index.is_unique
     return frame
+
+
+def paired(y, estimates, scores):
+    rows = []
+    any_mask = y >= 1
+    for a, b in combinations(estimates, 2):
+        for metric in estimates[a]:
+            point, lo, hi = interval(estimates[a][metric] - estimates[b][metric])
+            p = None
+            if metric == "any_auroc":
+                p = delong(any_mask.astype(int), scores[a]["any"], scores[b]["any"])
+            if metric == "conditional_auroc":
+                p = delong((y[any_mask] == 2).astype(int), scores[a]["conditional"][any_mask],
+                                    scores[b]["conditional"][any_mask])
+            rows.append(dict(a=a, b=b, metric=metric, difference_a_minus_b=point, lo=lo, hi=hi, delong_p=p,
+                             bootstrap_draws=RANK_DRAWS if metric in RANK_METRICS else METRIC_DRAWS))
+    return rows
+
+
+def severity(population, ids, target, predictions):
+    y = target.loc[ids, "state"].to_numpy(int)
+    rng = np.random.default_rng(SPEC["bootstrap"]["seed"])
+    resamples = [rng.choice(ix, size=(RANK_DRAWS, len(ix)), replace=True)
+                 for state in range(3) if len(ix := np.flatnonzero(y == state))]
+    draws = np.concatenate([np.arange(len(y))[None, :], np.sort(np.concatenate(resamples, axis=1), axis=1)])
+    markers = ("serious_fraction_all", "outcome_known_fraction_all", "death_fraction_all",
+               "hospital_fraction_all", "life_threat_fraction_all")
+    marker_ranks = {m: rankdata(target.loc[ids, m].to_numpy()[draws], axis=1) for m in markers}
+    pairs = [("full_report_F0", "full_report_F4")] + [
+        (f"{s}_retrained_196", f"{s}_retrained_172") for s in SUBSETS
+    ]
+    rows = []
+    for a, b in pairs:
+        p, q = (predictions[name].loc[ids, "p2"].to_numpy() for name in (a, b))
+        p_rank, q_rank = rankdata(-p[draws], axis=1), rankdata(-q[draws], axis=1)
+        rank_delta = rankdata(p_rank - q_rank, axis=1)
+        for marker, ranks in marker_ranks.items():
+            rho_a = row_correlation(-p_rank, ranks)
+            rho_b = row_correlation(-q_rank, ranks)
+            for statistic, v in (("rho_196", rho_a), ("rho_172", rho_b), ("rho_196_minus_172", rho_a - rho_b),
+                                 ("rho_rank_delta", row_correlation(rank_delta, ranks))):
+                valid = v[1:][np.isfinite(v[1:])]
+                defined = bool(np.isfinite(v[0]))
+                point, lo, hi = interval(np.r_[v[0], valid]) if defined else (None, None, None)
+                rows.append(dict(population=population, n=len(ids), a=a, b=b, marker=marker, statistic=statistic,
+                                 value=point, lo=lo, hi=hi, valid_bootstrap_draws=len(valid),
+                                 status="defined" if defined else "constant rank input"))
+    return pd.DataFrame(rows)
 
 
 def main():
@@ -317,76 +295,87 @@ def main():
         assert check["max_per_drug_total_abs_delta"] == check["max_per_drug_hepatic_abs_delta"] == 0
     assert len(F0) == 196 and len(F4) == 172 and [c for c in F0 if c in F4] == F4
     frozen_models = native_models()
-    source_full = indexed(DATA / "source_feature_matrix.parquet")
-    target_full = indexed(DATA / "target_feature_matrix.parquet")
-    prior_full = state_prior(source_full.state.to_numpy(int))
-    fit_priors = {"full_report_F0": prior_full}
-    frozen_predictions = indexed(DATA / "target_evaluated_predictions.parquet")
-    assert target_full.index.equals(frozen_predictions.index)
-    predictions = {"full_report_F0": frozen_predictions[
-        [f"raw_probability_state_{i}" for i in range(3)]].set_axis(PROB, axis=1)}
-    subsets = {}
-    cv_rows = []
+    source = indexed(DATA / "source_feature_matrix.parquet")
+    target = indexed(DATA / "target_feature_matrix.parquet")
+    assert (len(source), len(target)) == (812, 264) and source.index.intersection(target.index).empty
+    full_prior = state_prior(source.state.to_numpy(int))
+    locked = indexed(DATA / "target_evaluated_predictions.parquet")
+    assert target.index.equals(locked.index)
+    full = locked[[f"raw_probability_state_{i}" for i in range(3)]].set_axis(PROB, axis=1)
+    native = np.mean([model.predict_proba(target[F0].to_numpy(float), thread_count=4)
+                      for model in frozen_models], axis=0)
+    np.testing.assert_allclose(native, full.to_numpy(), rtol=0, atol=1e-12)
+    point, _ = metrics(target.state.to_numpy(int), full, np.ones((1, len(target)), dtype=int))
+    assert abs(point["rps_raw"][0] - SPEC["preflight"]["rps"]) <= SPEC["preflight"]["rps_atol"]
+    assert point["top40"][0] == SPEC["preflight"]["top40"]
+    baseline = dict(rps_raw=float(point["rps_raw"][0]), top40=int(point["top40"][0]),
+                    max_abs_native_probability_delta=float(np.max(np.abs(native - full.to_numpy()))))
+    predictions = {"full_report_F0": full}
+    priors = {"full_report_F0": full_prior}
+    source_subsets, target_xs, eligible, cv = {}, {}, {}, []
     for subset in SUBSETS:
-        source = indexed(OUT / f"{subset}_source_feature_matrix.parquet").query("log_total_cases >= @THRESHOLD")
-        target_x = indexed(OUT / f"{subset}_target_feature_matrix.parquet").drop(columns="state").query(
+        source_subsets[subset] = indexed(OUT / f"{subset}_source_feature_matrix.parquet").query(
             "log_total_cases >= @THRESHOLD")
-        assert set(source.index).isdisjoint(target_x.index)
-        subsets[subset] = target_x.index
-        pred, oof = fit_subset(subset, source, target_x, frozen_models)
-        y_source = source.state.to_numpy(int)
-        prior_sub = state_prior(y_source)
-        for m, p in pred.items():
-            key = f"{subset}_{m}"
-            predictions[key] = p
-            fit_priors[key] = prior_full if m == "locked_F0" else prior_sub
-        for m, p in oof.items():
-            point, _ = metrics(y_source, p, np.ones((1, len(y_source)), dtype=int))
-            cv_rows.append(dict(subset=subset, method=m, n=len(y_source), folds=SPEC["cv"]["folds"],
-                                **{k: float(v[0]) for k, v in point.items()}))
-    pd.DataFrame(cv_rows).to_csv(OUT / "development_oof_metrics.csv", index=False)
-    common = subsets["serious"].intersection(subsets["non_serious"])
-    groups = {"common231": common, **{s+"_ge20": idx for s, idx in subsets.items()}}
-    assert len(common) == DATASETS["common231"] and int(target_full.loc[common, "state"].eq(2).sum()) == 48
-    assert all(len(idx) == DATASETS[name] for name, idx in groups.items())
-    full_rows = []
-    em_details = {}
-    for population, ids in groups.items():
-        y = target_full.loc[ids, "state"].to_numpy(int)
-        dataset_subsets = SUBSETS[:2] if population == "common231" else (population.removesuffix("_ge20"),)
-        names = ["full_report_F0"] + [
-            f"{subset}_{method}" for subset in dataset_subsets
-            for method in ("locked_F0", "retrained_196", "retrained_172", *BASELINES)
-        ]
-        methods = {name: predictions[name].loc[ids] for name in names}
-        assert len(methods) == (11 if population == "common231" else 6), list(methods)
-        rows, draws, scores, em_info = evaluate_population(population, y, methods, fit_priors,
-                                                          keep_draws=population == "common231")
-        em_details[population] = em_info
-        if population == "common231":
-            pd.DataFrame(rows).to_csv(OUT / "subset_metrics_common231.csv", index=False)
-            pd.DataFrame(paired_differences(y, draws, scores)).to_csv(
-                OUT / "subset_paired_diffs_common231.csv", index=False)
-            f4_probs = indexed(WP3 / "results/target_F4_predictions.parquet")
-            predictions["full_report_F4"] = f4_probs[
-                [f"probability_state_{i}" for i in range(3)]].set_axis(PROB, axis=1)
-            severity_audit(y, ids, target_full, predictions)
-            del predictions["full_report_F4"]
-        else:
-            full_rows.extend(rows)
-        print(population, "complete", flush=True)
-    pd.DataFrame(full_rows).to_csv(OUT / "subset_metrics_full_threshold.csv", index=False)
+        target_xs[subset] = indexed(OUT / f"{subset}_target_feature_matrix.parquet").drop(columns="state")
+        eligible[subset] = target_xs[subset].index[target_xs[subset].log_total_cases.ge(THRESHOLD)]
+    common = eligible["serious"].intersection(eligible["non_serious"])
+    common_name = f"common{len(common)}"
+    common_state2 = int(target.loc[common, "state"].eq(2).sum())
+    assert (len(common), common_state2) == (236, 47)
+    print(f"{common_name}, State 2 = {common_state2}, expected (236, 47)", flush=True)
+    populations = {common_name: common, **{f"{s}_ge20": ids for s, ids in eligible.items()}}
+    membership = pd.DataFrame({"state": target.state,
+                               **{name: target.index.isin(ids) for name, ids in populations.items()}})
+    membership.to_csv(OUT / "target_population_membership.csv")
+    for subset in SUBSETS:
+        development = source_subsets[subset]
+        pr, oof = fit_subset(subset, development, target_xs[subset], frozen_models)
+        y = development.state.to_numpy(int)
+        for method, frame in pr.items():
+            key = f"{subset}_{method}"
+            predictions[key] = frame
+            priors[key] = full_prior if method == "locked_F0" else state_prior(y)
+        for method, frame in oof.items():
+            point, _ = metrics(y, frame, np.ones((1, len(y)), dtype=int))
+            cv.append(dict(subset=subset, method=method, n=len(y), folds=SPEC["cv"]["folds"],
+                           **{key: float(value[0]) for key, value in point.items()}))
+    pd.DataFrame(cv).to_csv(OUT / "development_oof_metrics.csv", index=False)
+    metric_rows, diffs, em_detail = [], [], {}
+    for name, ids in populations.items():
+        y = target.loc[ids, "state"].to_numpy(int)
+        subsets = SUBSETS if name == common_name else (name.removesuffix("_ge20"),)
+        methods = {"full_report_F0": full.loc[ids]}
+        for subset in subsets:
+            for method in ("locked_F0", "retrained_196", "retrained_172", *BASELINES):
+                key = f"{subset}_{method}"
+                methods[key] = predictions[key].loc[ids]
+        rows, est, scores, em_detail[name] = evaluate_population(name, y, methods, priors, keep_draws=True)
+        differences = [dict(population=name, **row) for row in paired(y, est, scores)]
+        metric_rows.extend(rows)
+        diffs.extend(differences)
+        if name == common_name:
+            pd.DataFrame(rows).to_csv(OUT / f"subset_metrics_{name}.csv", index=False)
+            pd.DataFrame(differences).to_csv(OUT / f"subset_paired_diffs_{name}.csv", index=False)
+        print(name, "evaluation complete", flush=True)
+    pd.DataFrame(metric_rows).query("population != @common_name").to_csv(OUT / "subset_metrics_full_threshold.csv", index=False)
+    pd.DataFrame(diffs).to_csv(OUT / "subset_paired_diffs_all_populations.csv", index=False)
+    f4 = indexed(REPO / "revision_r1/analyses/03_ablation_circularity/results/target_F4_predictions.parquet")
+    assert target.index.equals(f4.index)
+    predictions["full_report_F4"] = f4[[f"probability_state_{i}" for i in range(3)]].set_axis(PROB, axis=1)
+    severity("target264", target.index, target, predictions).to_csv(OUT / "severity_skew_metrics.csv", index=False)
+    severity(common_name, common, target, predictions).to_csv(OUT / "severity_skew_common236.csv", index=False)
     save_json(OUT / "summary.json", dict(
-        baseline=read_json(OUT / "baseline.json"), **rebuilt, EM_T1=em_details,
-        counts={k: dict(n=len(v), states=target_full.loc[v, "state"].value_counts().sort_index().tolist())
-                for k, v in groups.items()},
-        protocol=dict(cv=SPEC["cv"], bootstrap=SPEC["bootstrap"],
-                      raw_baselines="One scaled multinomial logit per score for RPS (log1p count or IC025); raw scores for discrimination and ranking",
-                      ranked_utility="Expected hits under uniform tie breaking within tied score groups; K0.5 uses the first integer K with expected hits reaching half of State 2, rounded up",
-                      paired_auc="Unadjusted two-sided DeLong p-values",
-                      bootstrap_em="Conditional intervals with EM prior held fixed at the unlabeled population estimate",
-                      coded_sensitivity="Complete matrices, retraining, OOF, frozen transfer and baselines")))
-    print("Evaluation outputs ready", flush=True)
+        baseline=baseline, counts={name: dict(n=len(ids), states=[int(target.loc[ids, "state"].eq(s).sum())
+                                                               for s in range(3)])
+                                   for name, ids in populations.items()},
+        common_expected=dict(n=236, state2=47), common_matches_expected=(len(common), common_state2) == (236, 47),
+        common_ot_only_ge20=len(common.intersection(eligible["serious_ot_only"])),
+        common_ot_only_below20=len(common.difference(eligible["serious_ot_only"])),
+        bootstrap=SPEC["bootstrap"], EM_T1=em_detail, cv=SPEC["cv"], model=SPEC["model"],
+        full_fit_seeds=SPEC["full_fit_seeds"],
+        procedure="WP12D metrics, EM, stratified paired draws, expected tie ranks, and two-sided DeLong. "
+                  "Full-target scoring supports severity correlations. The common population is defined by serious "
+                  "and non-serious eligibility; its OT-only results include drugs below the OT-only threshold."))
 
 
 if __name__ == "__main__":

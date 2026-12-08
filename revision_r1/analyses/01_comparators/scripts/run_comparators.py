@@ -16,6 +16,7 @@ from dataclasses import dataclass
 
 import numpy as np
 import pandas as pd
+from threadpoolctl import threadpool_limits
 from scipy.special import xlogy
 from scipy.stats import norm
 from sklearn.linear_model import LogisticRegression
@@ -152,6 +153,7 @@ def check_target_baseline(ids, y, predictions):
             "ece_bins": SPEC["metrics"]["ece"]["bins"],
             "ranking_k": TOP_K,
             "bootstrap": BOOTSTRAP,
+            "development_bootstrap": SPEC["development_bootstrap"],
             "holm_family_size": SPEC["paired_comparisons"]["holm_family_size"],
             "phenotype_feature_count": len(next(
                 model["features"] for model in SPEC["comparators"] if model["id"] == "multinomial_phenotype"
@@ -305,17 +307,18 @@ def check_dev_baseline(record, y, predictions):
     require(record["pass"], "Frozen development RPS did not reproduce; see outputs/reproduction_checks.json")
 
 
-def drug_weights(y):
+def drug_weights(y, settings=BOOTSTRAP):
     """Observed sample followed by stratified bootstrap multiplicities per drug."""
-    rng = np.random.default_rng(BOOTSTRAP["seed"])
-    replicates = BOOTSTRAP["ranking_replicates"]
+    rng = np.random.default_rng(settings["seed"])
+    replicates = settings["ranking_replicates"]
     weights = np.zeros((replicates + 1, len(y)), dtype=np.int32)
     weights[0] = 1
-    rows = np.arange(1, len(weights))[:, None]
     for state in range(3):
         stratum = np.flatnonzero(y == state)
-        draws = rng.choice(stratum, size=(replicates, len(stratum)), replace=True)
-        np.add.at(weights, (rows, draws), 1)
+        for start in range(1, replicates + 1, 1024):
+            end = min(start + 1024, replicates + 1)
+            draws = rng.choice(stratum, size=(end - start, len(stratum)), replace=True)
+            np.add.at(weights, (np.arange(start, end)[:, None], draws), 1)
     return weights
 
 
@@ -358,9 +361,9 @@ def discrimination_inputs(y, prediction):
     }
 
 
-def metric_draws(y, ids, prediction, weights):
+def metric_draws(y, ids, prediction, weights, metric_count=None):
     result = review_metrics(y, ids, prediction.ranking_score, weights)
-    weights = weights[:BOOTSTRAP["metric_replicates"] + 1]
+    weights = weights[:metric_count]
     p = prediction.probabilities
     if p is not None:
         losses = np.column_stack([
@@ -406,12 +409,25 @@ def ci95(draws):
     return np.quantile(draws[1:], BOOTSTRAP["percentiles"])
 
 
-def method_metrics(ids, y, predictions):
-    weights = drug_weights(y)
-    by_method = {
-        name: metric_draws(y, ids, predictions[name], weights)
-        for name in ["final", *(model["id"] for model in SPEC["comparators"])]
-    }
+def method_metrics(ids, y, predictions, settings=BOOTSTRAP):
+    weights = drug_weights(y, settings)
+    by_method = {}
+    for name in ["final", *(model["id"] for model in SPEC["comparators"])]:
+        prediction = predictions[name]
+        if settings is not BOOTSTRAP:
+            by_method[name] = metric_draws(y, ids, prediction, weights, settings["metric_replicates"] + 1)
+            continue
+        # Use the scalar RPS dot product from the Holm audit to preserve tail ties.
+        parts = {}
+        with threadpool_limits(1):
+            for start in range(0, len(weights), 512):
+                chunk = weights[start:start + 512]
+                values = metric_draws(y, ids, prediction, chunk)
+                if prediction.probabilities is not None:
+                    values["rps"] = chunk @ rps_losses(y, prediction.probabilities) / len(y)
+                for metric, draws in values.items():
+                    parts.setdefault(metric, []).append(draws)
+        by_method[name] = {metric: np.concatenate(chunks) for metric, chunks in parts.items()}
     records = []
     for method, metrics in by_method.items():
         for metric, draws in metrics.items():
@@ -488,7 +504,7 @@ def main():
     check_dev_baseline(record, source_y, source_predictions)
     print("Development repeated OOF reproduction passed.", flush=True)
     target_metrics, target_draws = method_metrics(target_ids, target_y, target_predictions)
-    source_metrics, _ = method_metrics(source_ids, source_y, source_predictions)
+    source_metrics, _ = method_metrics(source_ids, source_y, source_predictions, SPEC["development_bootstrap"])
     paired = paired_metrics(target_y, target_predictions, target_draws)
     target_metrics.to_csv(OUT / "comparator_metrics_target.csv", index=False)
     source_metrics.to_csv(OUT / "comparator_metrics_dev_oof.csv", index=False)

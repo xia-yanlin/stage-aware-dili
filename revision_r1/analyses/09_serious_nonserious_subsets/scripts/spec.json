@@ -1,14 +1,15 @@
 {
   "subsets": {
-    "serious": "Selected-version OUTC contains any of CA/DE/DS/HO/LT/RI",
-    "non_serious": "Complement over all deduplicated cases, including missing OUTC",
-    "non_serious_coded": "At least one nonempty selected-version OUTC code and no serious code"
+    "serious": "Selected-version OUTC contains any of CA/DE/DS/HO/LT/OT/RI",
+    "non_serious": "No FDA serious code, including missing OUTC",
+    "serious_ot_only": "OT without CA/DE/DS/HO/LT/RI"
   },
   "cohorts": {
     "source": "2015Q4",
     "target": "2022Q4",
     "threshold": 20,
-    "common_target": 231
+    "common_target": 236,
+    "common_target_state2": 47
   },
   "preflight": {
     "rps": 0.1709543344885125,
@@ -72,7 +73,7 @@
     "auc_inference": "Two-sided paired DeLong p-values without multiplicity adjustment",
     "baselines": "Raw liver case count and IC025 for discrimination and ranks; development-only standardized univariate multinomial logistic C=0.3 for RPS, using log1p for count",
     "em_bootstrap": "Fixed corrected predictions and unlabeled prior within resampling",
-    "severity_skew": "Compare Spearman association with full-report outcome fractions for matched 196- and 172-column fits on common231",
-    "coded_sensitivity": "Use its own development threshold, background, features, and target threshold"
+    "severity_skew": "Compare Spearman association with full-report outcome fractions for matched 196- and 172-column fits on common236",
+    "serious_ot_only": "Evaluate on common236 and on its own target population with at least 20 OT-only cases."
   }
 }

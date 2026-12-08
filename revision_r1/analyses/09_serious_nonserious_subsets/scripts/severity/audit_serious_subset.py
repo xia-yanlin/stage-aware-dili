@@ -102,63 +102,6 @@ def verify_baseline():
     return result, scores
 
 
-def case_counts(cohort):
-    start = perf_counter()
-    n, cutoff = COHORTS[cohort]
-    matrix = read_frame(DATA / f"{cohort}_feature_matrix.parquet")
-    strict = read_frame(DATA / f"{cohort}_strict_snapshot_analysis.parquet")
-    context = read_frame(DATA / f"{cohort}_report_context_features.parquet")
-    panel_path = DATA / f"{cohort}_report_context_quarter_panel.parquet"
-    panel = pd.read_parquet(panel_path)
-    fields = ["n_cases", "n_dili", "outcome_known", "dili_outcome_known", *OUTCOMES,
-              *(f"dili_{outcome}" for outcome in OUTCOMES)]
-    axes = {name: rows.groupby(ID)[fields].sum().sort_index() for name, rows in panel.groupby("time_axis")}
-    counts = axes["first_case_visibility"]
-    pd.testing.assert_frame_equal(counts, axes["selected_version_arrival"])
-    for frame in (counts, strict, context):
-        pd.testing.assert_index_equal(matrix.index, frame.index)
-    assert len(matrix) == n and matrix.quarter.eq(cutoff).all()
-    np.testing.assert_array_equal(matrix.state, strict.state)
-    for total, strict_col, log_col in [("n_cases", "cumulative_total_ps_cases", "log_total_cases"),
-                                      ("n_dili", "cumulative_dili_ps_cases", "log_observed_dili")]:
-        np.testing.assert_array_equal(counts[total], strict[strict_col])
-        np.testing.assert_array_equal(counts[total], context[total])
-        np.testing.assert_allclose(np.log1p(counts[total]), matrix[log_col], rtol=0, atol=1e-12)
-    np.testing.assert_array_equal(counts.n_dili, matrix.total_dili_cases)
-    for denominator, suffix, prefix in [("n_cases", "all", ""), ("n_dili", "dili", "dili_")]:
-        for outcome in OUTCOMES + ["outcome_known"]:
-            column = f"{outcome}_fraction_{suffix}"
-            np.testing.assert_allclose(counts[f"{prefix}{outcome}"] / (counts[denominator] + 1e-12),
-                                       matrix[column], rtol=0, atol=1e-12)
-    membership = pd.read_csv(WP4B / f"results/eligibility/count_comparison_{cohort}.csv").set_index(ID)
-    np.testing.assert_array_equal(counts.n_cases, membership.loc[matrix.index, "s6_snapshot_replay_cases"])
-    counts = counts.assign(state=matrix.state, serious_cases=counts.serious, serious_hepatic_cases=counts.dili_serious,
-                           non_serious_cases=counts.n_cases-counts.serious,
-                           non_serious_hepatic_cases=counts.n_dili-counts.dili_serious,
-                           known_non_serious_cases=counts.outcome_known-counts.serious,
-                           known_non_serious_hepatic_cases=counts.dili_outcome_known-counts.dili_serious)
-    rows = []
-    for subset in ("serious", "non_serious", "known_non_serious"):
-        total, hepatic = counts[f"{subset}_cases"], counts[f"{subset}_hepatic_cases"]
-        assert total.ge(hepatic).all() and hepatic.ge(0).all()
-        for basis, values in (("all_reports", total), ("hepatic_reports", hepatic)):
-            for threshold in THRESHOLDS:
-                eligible = values.ge(threshold)
-                states = counts.loc[eligible, "state"].value_counts()
-                rows.append(dict(cohort=cohort, cutoff=cutoff, subset=subset, threshold_basis=basis,
-                                 min_cases=threshold, drugs=int(eligible.sum()),
-                                 **{f"state_{state}": int(states.get(state, 0)) for state in range(3)},
-                                 all_case_drug_pairs=int(total[eligible].sum()),
-                                 hepatic_case_drug_pairs=int(hepatic[eligible].sum()),
-                                 drugs_with_hepatic_reports=int(hepatic[eligible].gt(0).sum())))
-    flow = dict(n=n, cutoff=cutoff, states={str(k): int(v) for k, v in counts.state.value_counts().items()},
-                exact_count_seconds=perf_counter()-start, panel_rows=len(panel),
-                sum_pairs={field: int(counts[field].sum()) for field in [*fields, *counts.columns[-6:]]},
-                zero_hepatic_drugs=int(counts.n_dili.eq(0).sum()),
-                both_ge20=int((counts.serious_cases.ge(20) & counts.non_serious_cases.ge(20)).sum()))
-    return counts, rows, flow
-
-
 def rowwise_correlation(a, b):
     a = a - a.mean(axis=1, keepdims=True)
     b = b - b.mean(axis=1, keepdims=True)
@@ -170,7 +113,7 @@ def severity_audit(scores, counts):
     scores = scores.assign(total_case_count=counts.n_cases, hepatic_case_count=counts.n_dili)
     features = ["F0_p2", "F4_p2", "total_case_count", "hepatic_case_count", "ic025", "rank_delta"]
     metrics = []
-    for outcome in [*ALL_RATES, *DILI_RATES]:
+    for outcome in [*ALL_RATES, "outcome_known_fraction_all"]:
         eligible = np.ones(len(scores), dtype=bool) if outcome.endswith("_all") else counts.n_dili.gt(0).to_numpy()
         x = scores.loc[eligible, [*features, outcome]].to_numpy(float)
         assert np.isfinite(x).all()
@@ -207,30 +150,6 @@ def severity_audit(scores, counts):
     return metrics, top
 
 
-def simple_baselines(counts):
-    start = perf_counter()
-    shared = counts.serious_cases.ge(20) & counts.non_serious_cases.ge(20)
-    rows = []
-    for subset in ("serious", "non_serious", "known_non_serious"):
-        total, hepatic = counts[f"{subset}_cases"], counts[f"{subset}_hepatic_cases"]
-        for population, included in [("all_fixed", counts.state.notna()), ("shared_ge20", shared)]:
-            for name, score in [("all_case_count", total), ("hepatic_case_count", hepatic),
-                                ("hepatic_proportion", hepatic / total.replace(0, np.nan))]:
-                s = score.loc[included].dropna()
-                positive = counts.loc[s.index, "state"].eq(2).to_numpy()
-                npos, nneg = int(positive.sum()), int((~positive).sum())
-                auc = (rankdata(s)[positive].sum() - npos*(npos+1)/2)/(npos*nneg)
-                order = np.argsort(-s.to_numpy(), kind="stable")
-                # Fractional hit count averages over all permutations of the boundary tie.
-                boundary = s.iloc[order[K-1]]
-                above, equal = s.gt(boundary).to_numpy(), s.eq(boundary).to_numpy()
-                hits = (positive & above).sum() + (K-above.sum())*(positive & equal).sum()/equal.sum()
-                rows.append(dict(subset=subset, population=population, score=name, n=len(s), state2=npos,
-                                 auc_state2_vs_rest=float(auc), top40_state2_stable=int(positive[order[:K]].sum()),
-                                 top40_state2_tie_average=float(hits), top40_boundary_tied_drugs=int(equal.sum())))
-    return dict(seconds=perf_counter()-start, rows=rows)
-
-
 def sqlite_readonly(path):
     wal = path.with_name(path.name + "-wal")
     if wal.exists() and wal.stat().st_size:
@@ -239,23 +158,15 @@ def sqlite_readonly(path):
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
-    os.environ.update(TMP=str(OUT), TEMP=str(OUT), SQLITE_TMPDIR=str(OUT))
-    baseline, scores = verify_baseline()
-    result = dict(baseline=baseline, bootstrap=dict(seed=SEED, draws=DRAWS, unit="drug", ci="percentile"),
-                  cohort_counts={}, simple_baselines={})
-    rows = []
-    for cohort in COHORTS:
-        counts, cohort_rows, flow = case_counts(cohort)
-        result["cohort_counts"][cohort] = flow
-        result["simple_baselines"][cohort] = simple_baselines(counts)
-        rows.extend(cohort_rows)
-        if cohort == "target":
-            metrics, result["top40"] = severity_audit(scores, counts)
-    pd.DataFrame(rows).to_csv(OUT / "subset_counts.csv", index=False)
+    _, scores = verify_baseline()
+    counts = pd.read_csv(MODULE / "results/reconciliation_target.csv").set_index(ID).loc[scores.index]
+    counts = counts.rename(columns={"frozen_size": "n_cases", "frozen_sum": "n_dili"})
+    matrix = read_frame(DATA / "target_feature_matrix.parquet")
+    scores["outcome_known_fraction_all"] = matrix.outcome_known_fraction_all
+    np.testing.assert_allclose(scores.outcome_known_fraction_all, counts.serious_size / (counts.n_cases + 1e-12))
+    metrics, _ = severity_audit(scores, counts)
     pd.DataFrame(metrics).to_csv(OUT / "severity_skew_metrics.csv", index=False)
-
-    (OUT / "summary.json").write_text(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+    (OUT / "subset_counts.csv").write_bytes((MODULE / "results/subset_counts.csv").read_bytes())
 
 
 if __name__ == "__main__":

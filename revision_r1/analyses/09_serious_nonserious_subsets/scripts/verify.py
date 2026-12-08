@@ -31,8 +31,8 @@ def independent_metrics(frame, y):
 
 def main():
     summary = read_json(OUT / "summary.json")
-    assert summary["baseline"]["top40_state2"] == 27
-    assert abs(summary["baseline"]["rps"]-0.1709543344885125) <= 1e-9
+    assert summary["baseline"]["top40"] == 27
+    assert abs(summary["baseline"]["rps_raw"]-0.1709543344885125) <= 1e-9
     target = indexed(DATA / "target_feature_matrix.parquet")
     frozen = indexed(DATA / "target_evaluated_predictions.parquet")
     predictions = {"full_report_F0": frozen[
@@ -65,7 +65,7 @@ def main():
                                        rtol=0, atol=1e-12)
             np.testing.assert_array_equal(frame.total_dili_cases, counts.loc[frame.index, f"{s}_sum"])
             selected = frame.index[frame.log_total_cases.ge(np.log1p(20))]
-            number = summary["reconciliation"][c]["subset_counts"][s]
+            number = read_json(OUT / "feature_rebuild.json")["reconciliation"][c]["subset_counts"][s]
             assert len(selected) == number
             matrices.append(dict(subset=s, cohort=c, matrix_drugs=len(frame), threshold_drugs=len(selected)))
             if c == "target":
@@ -77,16 +77,16 @@ def main():
         for m in ("retrained_196", "retrained_172", "locked_F0", *BASELINES):
             k = f"{s}_{m}"
             p = pd.read_parquet(OUT / f"{s}_target_{m}.parquet")
-            assert p.index.equals(eligibility[s]) and "state" not in p
+            assert p.index.equals(target.index) and "state" not in p
             predictions[k] = p
             if m.startswith("retrained"):
                 path = WP / "models" / s / m
                 assert len(list(path.glob("source_model_*.cbm"))) == 5
     common = eligibility["serious"].intersection(eligibility["non_serious"])
-    eligible = {"common231": common, **{s+"_ge20": ids for s, ids in eligibility.items()}}
-    common_metrics = pd.read_csv(OUT / "subset_metrics_common231.csv")
+    eligible = {"common236": common, **{s+"_ge20": ids for s, ids in eligibility.items()}}
+    common_metrics = pd.read_csv(OUT / "subset_metrics_common236.csv")
     full_metrics = pd.read_csv(OUT / "subset_metrics_full_threshold.csv")
-    assert len(common_metrics) == 11 and len(full_metrics) == 18
+    assert len(common_metrics) == 16 and len(full_metrics) == 18
     all_metrics = pd.concat([common_metrics, full_metrics])
     worst_gap = 0
     for row in all_metrics.itertuples(index=False):
@@ -104,7 +104,7 @@ def main():
             worst_gap = max(worst_gap, delta)
             assert delta < 1e-10, (row.population, row.method, metric, delta)
             assert getattr(row, metric+"_lo") <= getattr(row, metric+"_hi")
-    paired = pd.read_csv(OUT / "subset_paired_diffs_common231.csv")
+    paired = pd.read_csv(OUT / "subset_paired_diffs_common236.csv")
     cm = common_metrics.set_index("method")
     assert not paired[["a", "b", "metric"]].duplicated().any()
     for r in paired.itertuples(index=False):

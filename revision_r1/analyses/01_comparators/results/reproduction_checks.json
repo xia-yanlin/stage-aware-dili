@@ -66,18 +66,23 @@
       40
     ],
     "bootstrap": {
-      "seed": 20261126,
-      "metric_replicates": 2000,
-      "ranking_replicates": 5000,
+      "seed": 20261207,
+      "metric_replicates": 200000,
+      "ranking_replicates": 200000,
       "percentiles": [
         0.025,
         0.975
       ],
-      "sampling": "Sample drug identities with replacement independently within each observed State, preserving original state count. Share draws across methods within cohort and across metric types for the first 2000 draws. Reinitialize the seed for each cohort. Recompute ranking after sampling.",
+      "sampling": "Sample drugs with replacement within observed State. Share all target draws across methods and metrics. Recompute ranking after sampling.",
       "p": "Two-sided 2 * min(proportion(delta <= 0), proportion(delta >= 0)), capped at 1. Zero can occur at finite bootstrap resolution."
     },
     "holm_family_size": 34,
-    "phenotype_feature_count": 23
+    "phenotype_feature_count": 23,
+    "development_bootstrap": {
+      "seed": 20261126,
+      "metric_replicates": 2000,
+      "ranking_replicates": 5000
+    }
   },
   "development_n": 812,
   "development_state_counts": [

@@ -20,9 +20,9 @@ def combine(cohort, suffix):
 
 
 def split_cases(frame, subset):
-    selection = {"serious": frame.subset_code.eq(1),
-                 "non_serious": frame.subset_code.ne(1),
-                 "non_serious_coded": frame.subset_code.eq(2)}
+    selection = {"serious": frame.subset_code.ne(0),
+                 "non_serious": frame.subset_code.eq(0),
+                 "serious_ot_only": frame.subset_code.eq(2)}
     return frame.loc[selection[subset]]
 
 
@@ -50,14 +50,17 @@ def reconcile(cohort, scan_rows):
             "dili_serious", "dili_death", "dili_hospital", "dili_life_threat",
             "outcome_known", "dili_outcome_known"]
     original = old_context.set_index(key)[context.BASE_SUMS].sort_index()
-    recombined = context_panel.loc[context_panel.subset.ne("non_serious_coded")].groupby(key)[context.BASE_SUMS].sum()
+    # In the audited cohorts every nonempty outcome is one of the seven codes.
+    original["serious"] = original.outcome_known
+    original["dili_serious"] = original.dili_outcome_known
+    recombined = context_panel.loc[context_panel.subset.ne("serious_ot_only")].groupby(key)[context.BASE_SUMS].sum()
     orig_aligned, rebuilt_aligned = original.align(recombined, fill_value=0)
     context_differences = (orig_aligned - rebuilt_aligned).abs().max()
     initial_bg = np.sum([r["backgrounds"][cohort] for r in scan_rows if cohort in r["backgrounds"]], axis=0)
     reference_file = ("source_snapshot_report.json" if cohort == "source" else "target_reaction_repair_report.json")
     report = read_json(DATA / reference_file)["background"]
     expected_bg = np.array([report["background_N"], report["background_hepatic_events"]])
-    bg = dict(zip(SUBSETS, [initial_bg[1], initial_bg[0]+initial_bg[2], initial_bg[2]]))
+    bg = dict(zip(SUBSETS, [initial_bg[1]+initial_bg[2], initial_bg[0], initial_bg[2]]))
     counts = {}
     for subset in SUBSETS:
         sub = split_cases(cases, subset)
@@ -83,7 +86,7 @@ def reconcile(cohort, scan_rows):
     assert not delta.to_numpy().any(), (cohort, checks)
     assert (initial_bg.sum(axis=0) == expected_bg).all(), (cohort, checks)
     assert not context_differences[cols].any(), (cohort, checks)
-    reference = {"source": [761, 752, 717, 728], "target": [235, 259, 222, 231]}
+    reference = {"source": [790, 606, 717, 600], "target": [250, 249, 222, 236]}
     assert [*checks["subset_counts"].values(), checks["both_ge20"]] == reference[cohort], checks
     print(cohort, "all count gates passed", checks["background_expected"], flush=True)
     return frozen, cases, pt, context_panel, bg, checks
@@ -158,6 +161,15 @@ def build_cohort(cohort):
 def main():
     with ProcessPoolExecutor(max_workers=2) as pool:
         checks = dict(zip(COHORTS, pool.map(build_cohort, COHORTS)))
+    rows = []
+    for cohort in COHORTS:
+        counts = pd.read_csv(OUT / f"reconciliation_{cohort}.csv")
+        for subset in SUBSETS:
+            for threshold in (20, 10, 5, 1):
+                states = counts.loc[counts[f"{subset}_size"] >= threshold, "state"]
+                rows.append(dict(cohort=cohort, subset=subset, threshold=threshold, n=len(states),
+                                 **{f"n_state_{i}": int(states.eq(i).sum()) for i in range(3)}))
+    pd.DataFrame(rows).to_csv(OUT / "subset_counts.csv", index=False)
     details = {}
     for subset in SUBSETS:
         matrix.OUTPUT = CACHE / subset

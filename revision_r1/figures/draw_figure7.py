@@ -90,20 +90,25 @@ for r in top.itertuples():
     y=50+(r.target_rank-1)*13.2
     label(135,y,names[r.feature],9,'right')
     line(137.5,y,140,y)
-    diameter=3.6
-    while True:
-        offsets=pack(x,diameter)
-        if np.ptp(offsets)+diameter<12.8:break
-        diameter*=.92
-    offsets-=(max(offsets)+min(offsets))/2
-    # Scatter diameters are points. Correct for the slight canvas aspect change.
-    # Allow isolated observations to retain the reference marker size. Limit both
-    # neighbours to half their centre distance, including the adjacent row margin.
-    scaling=unit/(15.8*72/961)
-    centres=np.column_stack((x*scaling,offsets))
-    nearest=cKDTree(centres).query(centres,k=2)[0][:,1]
-    sizes=np.minimum.reduce([nearest*.97, np.full(len(x),3.8), 12.9-2*abs(offsets)])
-    collection=ax.scatter(x,y+offsets,s=(sizes*15.8*72/961)**2,
+    # Restore V1's uniform, legible beeswarm circles using deterministic density-shaped
+    # vertical offsets bounded strictly within the row band while keeping exact x coordinates.
+    kde_x = gaussian_kde(x, bw_method=0.18)(x)
+    kde_norm = kde_x / max(kde_x.max(), 1e-12)
+    # Deterministic alternating vertical placement within local density envelope
+    bins_id = np.floor((x - x.min()) / 4.2).astype(int)
+    offsets = np.zeros(len(x))
+    for b_id in np.unique(bins_id):
+        idx = np.flatnonzero(bins_id == b_id)
+        m = len(idx)
+        if m == 1:
+            offsets[idx[0]] = 0.0
+        else:
+            # Spread evenly across [-half, +half] proportional to local density, alternating sign
+            half = 4.6 * min(1.0, 0.25 + 0.75 * float(np.mean(kde_norm[idx])))
+            rank_pos = np.linspace(-half, half, m)
+            order_local = np.argsort(g.feature_value_percentile.to_numpy()[idx], kind='stable')
+            offsets[idx[order_local]] = rank_pos
+    collection=ax.scatter(x,y+offsets,s=21,alpha=0.84,
                           c=g.feature_value_percentile,cmap=cmap,vmin=0,vmax=1,lw=0,zorder=4)
     np.testing.assert_allclose(collection.get_offsets()[:,0],x)
     np.testing.assert_array_equal(collection.get_array(),g.feature_value_percentile)

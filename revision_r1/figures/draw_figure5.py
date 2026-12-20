@@ -105,15 +105,15 @@ for t in [.25,.5,.75]:
 x=B.ternary_x.to_numpy(); yy=B.ternary_y.to_numpy();xx,gg=np.meshgrid(np.linspace(0,1,180),np.linspace(0,h,180))
 zz=gaussian_kde(np.vstack([x,yy]))(np.vstack([xx.ravel(),gg.ravel()])).reshape(xx.shape)
 zz=np.ma.masked_where((xx<gg/(2*h))|(xx>1-gg/(2*h)),zz)
-ax.contour(xx,gg,zz,levels=np.array([.18,.35,.55,.75])*zz.max(),colors='#8d9dab',linewidths=.8)
+ax.contour(xx,gg,zz,levels=np.array([.18,.35,.55,.75])*zz.max(),colors='#738496',linewidths=.95)
 for k,marker in enumerate(['o','s','^']):
     for mis in [False,True]:
         ix=(y==k)&(mismatch==mis)
-        ax.scatter(x[ix],yy[ix],s=24 if k<2 else 30,marker=marker,c=colors[k],edgecolors='#16202c' if mis else 'white',linewidths=.8 if mis else .35,alpha=.83,zorder=3)
-ax.text(.5,h+.036,'State 2 · Established concern',ha='center',color=colors[2],fontweight='bold',fontsize=9)
-ax.text(0,-.038,'State 0\nNo concern',ha='left',va='top',color=colors[0],fontweight='bold',fontsize=9)
-ax.text(1,-.038,'State 1\nAmbiguous concern',ha='right',va='top',color=colors[1],fontweight='bold',fontsize=9)
-handles=[Line2D([],[],ls='',marker=m,color=c,label=f'Observed State {k}',markersize=6) for k,(m,c) in enumerate(zip(['o','s','^'],colors))]+[Line2D([],[],ls='',marker='o',mfc='white',mec='#16202c',label='Argmax mismatch (134)',markersize=6)]
+        ax.scatter(x[ix],yy[ix],s=52 if k<2 else 58,marker=marker,c=colors[k],edgecolors='#16202c' if mis else 'white',linewidths=1.15 if mis else .45,alpha=.88,zorder=3)
+ax.text(.5,h+.036,'State 2 · Established concern',ha='center',color=colors[2],fontweight='bold',fontsize=9.5)
+ax.text(0,-.038,'State 0\nNo concern',ha='left',va='top',color=colors[0],fontweight='bold',fontsize=9.2)
+ax.text(1,-.038,'State 1\nAmbiguous concern',ha='right',va='top',color=colors[1],fontweight='bold',fontsize=9.2)
+handles=[Line2D([],[],ls='',marker=m,color=c,label=f'Observed State {k}',markersize=7.2) for k,(m,c) in enumerate(zip(['o','s','^'],colors))]+[Line2D([],[],ls='',marker='o',mfc='white',mec='#16202c',mew=1.2,label='Argmax mismatch (134)',markersize=7.2)]
 fig.legend(handles=handles,loc='center',bbox_to_anchor=(.77,.595),ncol=2,frameon=False,fontsize=8.5,columnspacing=1.5)
 fig.legend([Patch(color=c) for c in modelcolors],['Locked model','DILI count','IC025'],loc='center',bbox_to_anchor=(.73,.57),ncol=3,frameon=False,handlelength=1.2)
 titles=['RPS ↓','Any AUROC ↑','Any AUPRC ↑','Established AUROC ↑','Established AUPRC ↑'];cartists=[]
@@ -124,7 +124,7 @@ for i,(key,title) in enumerate(zip(C.metric_key.unique(),titles)):
     ax.set_title(title,pad=10,fontsize=9)
     for j,model in enumerate(['Locked model','DILI count','IC025']):
         row=C[(C.metric_key==key)&(C.model==model)].iloc[0]
-        bar=ax.bar(j,row.value,width=.58,color=modelcolors[j]);err=ax.errorbar(j,row.value,yerr=[[row.value-row.ci_low],[row.ci_high-row.value]],fmt='none',ecolor='#354c5f',capsize=3,lw=1.2)
+        bar=ax.bar(j,row.value,width=.62,color=modelcolors[j]);err=ax.errorbar(j,row.value,yerr=[[row.value-row.ci_low],[row.ci_high-row.value]],fmt='none',ecolor='#253244',capsize=3.5,lw=1.35)
         label=ax.annotate(f'{row.value:.2f}',(j,row.ci_high),xytext=(0,6),textcoords='offset points',ha='center',va='bottom',fontsize=8.5)
         assert bar[0].get_height()==row.value
         np.testing.assert_allclose(err[2][0].get_segments()[0][:,1],[row.ci_low,row.ci_high],atol=1e-15)
@@ -134,10 +134,10 @@ for i,(task,key,color) in enumerate(zip(tasks,['any_ece','conditional_ece'],['#0
     ax=fig.add_axes([.09+i*.49,.075,.405,.215]);style(ax)
     ax.plot([0,1],[0,1],ls=(0,(4,3)),color='#8194a5',lw=1.2,zorder=1)
     g=R[R.task==task];f=EM[EM.task==task]
-    ax.errorbar(g.mean_predicted_probability,g.observed_fraction,yerr=[g.observed_fraction-g.wilson_low,g.wilson_high-g.observed_fraction],fmt='-',color=color,capsize=3,lw=1.7,elinewidth=1.1,zorder=2)
-    ax.scatter(g.mean_predicted_probability,g.observed_fraction,s=g.n*2.1,c=color,edgecolors='white',lw=.8,zorder=4,clip_on=False)
-    ax.plot(f.mean_predicted_probability,f.observed_fraction,ls='--',color=blue,lw=1.5,zorder=3)
-    ax.scatter(f.mean_predicted_probability,f.observed_fraction,s=f.n*2.1,marker='^',facecolors='white',edgecolors=blue,lw=1.1,zorder=5,clip_on=False)
+    ax.errorbar(g.mean_predicted_probability,g.observed_fraction,yerr=[g.observed_fraction-g.wilson_low,g.wilson_high-g.observed_fraction],fmt='-',color=color,capsize=3.2,lw=1.9,elinewidth=1.25,zorder=2)
+    ax.scatter(g.mean_predicted_probability,g.observed_fraction,s=g.n*2.7,c=color,edgecolors='white',lw=.85,zorder=4,clip_on=False)
+    ax.plot(f.mean_predicted_probability,f.observed_fraction,ls='--',color=blue,lw=1.6,zorder=3)
+    ax.scatter(f.mean_predicted_probability,f.observed_fraction,s=f.n*2.5,marker='^',facecolors='white',edgecolors=blue,lw=1.2,zorder=5,clip_on=False)
     ax.set_xlim(0,1);ax.set_ylim(0,1);ax.set_xticks([0,.25,.5,.75,1]);ax.set_yticks([0,.25,.5,.75,1]);ax.set_title(task+(' (n=264)' if i==0 else ' (n=166)'),pad=10)
     ax.set_xlabel('Mean predicted probability',labelpad=7)
     if i==0:ax.set_ylabel('Observed fraction',labelpad=7)

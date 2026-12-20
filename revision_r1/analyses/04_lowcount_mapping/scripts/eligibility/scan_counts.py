@@ -11,7 +11,7 @@ PROJECT = raw_data_dir("dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.
 os.environ.update(TEMP=str(CACHE), TMP=str(CACHE), SQLITE_TMPDIR=str(CACHE))
 DB = PROJECT/'dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.sqlite'
 SOURCE_DB = PROJECT/'work/faers_history_evidence/staging/faers_history_evidence_v1_formal_attempt_002/faers_history_normalized.sqlite'
-sys.path[:0] = [str(LEGACY/'scripts'), str(REPO/'02_REPRODUCIBILITY_PROJECT/scripts')]
+sys.path[:0] = [str(REPO/'src/cohort'), str(REPO/'src/faers')]
 
 
 def readonly(path):
@@ -20,7 +20,7 @@ def readonly(path):
 
 def candidates(cohort):
     cutoff = SPEC['cohorts'][cohort]['cutoff'].lower()
-    f = pd.read_csv(LEGACY/'outputs'/f'{cohort}_{cutoff}_analysis_table.csv')
+    f = pd.read_csv(REPO/'data/cohort_panels'/f'{cohort}_{cutoff}_analysis_table.csv')
     f = f.loc[~f.label_v2_conflict & f.state.ge(0)].copy()
     assert f[ID].is_unique and len(f) == SPEC['cohorts'][cohort]['candidates']
     return f

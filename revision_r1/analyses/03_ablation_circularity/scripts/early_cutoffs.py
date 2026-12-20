@@ -19,9 +19,9 @@ from catboost import CatBoostClassifier
 from scipy.stats import spearmanr
 
 PROJECT=raw_data_dir("dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.sqlite")
-RP=REPO/'02_REPRODUCIBILITY_PROJECT'
-LOCAL=RP/'work/cohort_812_264_full_feature_upgrade_v2/scripts'
-for path in [RP/'scripts',RP/'work/report_only_cohort_rebuild_v1/scripts',LOCAL]:sys.path.insert(0,str(path))
+RP=REPO
+LOCAL=RP/'src/modeling'
+for path in [RP/'src/faers',RP/'src/cohort',LOCAL]:sys.path.insert(0,str(path))
 import build_snapshot_panels as snap
 import build_faers_2004_2025_dynamic_panel as term_source
 term_source.CONFIG = PROJECT / "configs/faers_ic025_feature_v1.json"

@@ -37,8 +37,8 @@ import pandas as pd
 
 
 PROJECT = raw_data_dir("dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.sqlite")
-if str(REPO_ROOT / "02_REPRODUCIBILITY_PROJECT/scripts") not in sys.path:
-    sys.path.insert(0, str(REPO_ROOT / "02_REPRODUCIBILITY_PROJECT/scripts"))
+if str(REPO_ROOT / "src/faers") not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT / "src/faers"))
 
 from faers_history_common import (
     detect_delimiter,

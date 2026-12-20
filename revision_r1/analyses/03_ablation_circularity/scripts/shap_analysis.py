@@ -11,7 +11,7 @@ def main():
     for ix in strata_draws(target.state.to_numpy(int),2000):
         m=x[ix].mean(axis=0);draws.append([m[mask].sum()/m.sum(),int(mask[np.argsort(-m,kind='stable')[:30]].sum())])
     ci=np.quantile(draws,[.025,.975],axis=0)
-    fig=pd.read_csv(REPO/'companion/figure7_source/Figure7_panelC_block_shares.csv')
+    fig=pd.read_csv(REPO/'revision_r1/figures/data/Figure7_panelC_block_shares.csv')
     ref=fig.loc[fig.dataset.eq('target_frozen_ensemble')&fig.block.eq('dynamic')].iloc[0]
     assert abs(share-ref.state_2_mean_abs_shap_share)<1e-12
     pd.DataFrame([{'quantity':'dynamic_share','estimate':share,'ci_low':ci[0,0],'ci_high':ci[1,0],'panelC_reference':ref.state_2_mean_abs_shap_share,'dynamic_mean_abs_sum':means[mask].sum(),'all_mean_abs_sum':means.sum(),'n_drugs':len(s),'dynamic_features':int(mask.sum()),'total_features':len(mask)}, {'quantity':'dynamic_count_in_top30','estimate':top,'ci_low':ci[0,1],'ci_high':ci[1,1],'n_drugs':len(s),'dynamic_features':int(mask.sum()),'total_features':len(mask)}]).to_csv(OUT/'dynamics_shap_share.csv',index=False)

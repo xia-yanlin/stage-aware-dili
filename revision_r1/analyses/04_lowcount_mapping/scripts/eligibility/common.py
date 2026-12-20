@@ -19,10 +19,10 @@ OUT = RESULTS
 CACHE = WP/'cache/eligibility'
 WP4 = MODULE
 REPO = REPO_ROOT
-WORK = REPO/'02_REPRODUCIBILITY_PROJECT/work'
-MAIN = WORK/'cohort_812_264_full_feature_upgrade_v2'
-FROZEN = MAIN/'outputs'
-LEGACY = WORK/'report_only_cohort_rebuild_v1'
+WORK = REPO/'data'
+MAIN = REPO
+FROZEN = REPO/'data/modeling_outputs'
+LEGACY = REPO
 SPEC = json.loads((CONFIG).read_text(encoding='utf-8'))
 ID = SPEC['id']
 PROB = [f'raw_probability_state_{i}' for i in range(3)]

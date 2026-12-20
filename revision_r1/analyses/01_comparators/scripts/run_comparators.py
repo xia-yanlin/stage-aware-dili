@@ -8,7 +8,7 @@ ANALYSES = REPO_ROOT / "revision_r1/analyses"
 MODULE = ANALYSES / "01_comparators"
 RESULTS = MODULE / "results"
 CONFIG = Path(__file__).with_name("spec.json")
-FROZEN_DATA = REPO_ROOT / "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs"
+FROZEN_DATA = REPO_ROOT / "data/modeling_outputs"
 
 
 import json

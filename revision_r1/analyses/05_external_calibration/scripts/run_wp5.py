@@ -20,8 +20,8 @@ from sklearn.metrics import roc_auc_score, average_precision_score
 
 WP=MODULE
 SPEC=json.loads((CONFIG).read_text(encoding='utf-8'))
-REPO=REPO_ROOT; DATA=REPO/'02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs'
-OLD=REPO/'02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_model_upgrade_v1/outputs'
+REPO=REPO_ROOT; DATA=REPO/'data/modeling_outputs'
+OLD=REPO/'data/external_outputs'
 OUT=RESULTS; OUT.mkdir(exist_ok=True)
 ID='analysis_active_moiety_id'; SEED=SPEC['seed']; INPUTS=set()
 

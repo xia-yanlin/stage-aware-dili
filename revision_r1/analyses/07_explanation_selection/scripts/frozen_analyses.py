@@ -4,8 +4,8 @@ import ast
 require_gate()
 t=read('target_feature_matrix.parquet').set_index(ID)
 sh=read('target_frozen_tree_shap.parquet')
-bridge=pd.read_csv(R/'companion/tables/Table_S8B_Case_Bridge.csv')
-signed=pd.read_csv(R/'companion/tables/Table_S8B_Signed_SHAP.csv')
+bridge=pd.read_csv(R/'data/supplementary_tables/Table_S8B_Case_Bridge.csv')
+signed=pd.read_csv(R/'data/supplementary_tables/Table_S8B_Signed_SHAP.csv')
 blocks=json.loads((D/'feature_matrix_manifest.json').read_text())['blocks']
 membership={f:b for b,fs in blocks.items() for f in fs}
 frames=[];checks=[]

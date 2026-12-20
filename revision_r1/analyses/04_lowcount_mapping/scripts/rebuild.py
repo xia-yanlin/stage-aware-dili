@@ -11,7 +11,7 @@ PROJECT = raw_data_dir("dynamic_model_v1/faers_2016_2025/faers_2004_2025_target.
 CACHE = WP/'cache'
 CACHE.mkdir(exist_ok=True)
 os.environ.update(TMP=str(CACHE), TEMP=str(CACHE), SQLITE_TMPDIR=str(CACHE))
-sys.path[:0] = [str(MAIN/'scripts'),str(LEGACY/'scripts'),str(REPO/'02_REPRODUCIBILITY_PROJECT/scripts')]
+sys.path[:0] = [str(REPO/'src/modeling'),str(REPO/'src/cohort'),str(REPO/'src/faers')]
 import build_snapshot_panels as snap
 import build_feature_matrices as feature
 import extract_report_context as ctx
@@ -24,7 +24,7 @@ ctx.LATER_MANIFEST = PROJECT/'dynamic_model_v1/faers_2016_2025/manifest.json'
 
 def candidates(name):
     cutoff = {'source':'2015q4','target':'2022q4'}[name]
-    f = pd.read_csv(LEGACY/'outputs'/f'{name}_{cutoff}_analysis_table.csv')
+    f = pd.read_csv(REPO/'data/cohort_panels'/f'{name}_{cutoff}_analysis_table.csv')
     ok = f.loc[~f.label_v2_conflict & f.state.ge(0)].copy()
     low = ok.loc[ok.cumulative_total_ps_cases.between(1,19)].copy()
     mature = ok.loc[ok.cumulative_total_ps_cases.ge(20)]

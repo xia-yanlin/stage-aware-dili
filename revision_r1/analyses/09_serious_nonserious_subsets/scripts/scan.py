@@ -6,7 +6,7 @@ REPO_ROOT = Path(__file__).resolve().parents[4]
 ANALYSES = REPO_ROOT / "revision_r1/analyses"
 MODULE = ANALYSES / "09_serious_nonserious_subsets"
 RESULTS = MODULE / "results"
-FROZEN_DATA = REPO_ROOT / "02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs"
+FROZEN_DATA = REPO_ROOT / "data/modeling_outputs"
 import sys
 sys.path.insert(0, str(REPO_ROOT / "revision_r1"))
 from raw_inputs import raw_data_dir

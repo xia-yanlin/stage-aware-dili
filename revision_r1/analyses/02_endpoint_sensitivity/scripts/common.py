@@ -12,7 +12,7 @@ import pandas as pd
 
 WP = MODULE
 SPEC = json.loads((CONFIG).read_text(encoding='utf-8-sig'))
-BASE = REPO_ROOT/'02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs'
+BASE = REPO_ROOT/'data/modeling_outputs'
 OUT = RESULTS
 ID = 'analysis_active_moiety_id'
 NAMES = ['no','ambiguous','less','most']

@@ -16,10 +16,10 @@ WP = MODULE
 OUT = RESULTS
 
 REPO = REPO_ROOT
-WORK = REPO / '02_REPRODUCIBILITY_PROJECT/work'
-MAIN = WORK / 'cohort_812_264_full_feature_upgrade_v2'
-FROZEN = MAIN / 'outputs'
-LEGACY = WORK / 'report_only_cohort_rebuild_v1'
+WORK = REPO / 'data'
+MAIN = REPO
+FROZEN = REPO / 'data/modeling_outputs'
+LEGACY = REPO
 ID = 'analysis_active_moiety_id'
 
 def target():

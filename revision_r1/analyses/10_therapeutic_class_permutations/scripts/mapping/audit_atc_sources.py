@@ -18,8 +18,8 @@ import pyarrow.parquet as pq
 
 W = MODULE
 P = raw_data_dir()
-FROZEN = REPO_ROOT / '02_REPRODUCIBILITY_PROJECT/work'
-F = FROZEN / "cohort_812_264_full_feature_upgrade_v2/outputs"
+FROZEN = REPO_ROOT / 'data'
+F = FROZEN / "modeling_outputs"
 ID = "analysis_active_moiety_id"
 files = sorted(p for p in P.rglob("*") if p.is_file())
 def one(name):
@@ -265,7 +265,7 @@ def other_sources():
     return soc
 
 def jader():
-    bridge=pd.read_csv(FROZEN/"cohort_812_264_model_upgrade_v1/outputs/jader_264/jan_target_264_bridge.csv")
+    bridge=pd.read_csv(FROZEN/"external_outputs/jader_264/jan_target_264_bridge.csv")
     jan=defaultdict(set)
     for r in bridge.itertuples():
         if r.jan_name_ja and pd.notna(r.jan_name_ja):jan[norm(r.jan_name_ja)].add(getattr(r,ID))

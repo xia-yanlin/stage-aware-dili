@@ -21,7 +21,7 @@ from sklearn.preprocessing import StandardScaler
 WP = MODULE
 OUT = RESULTS
 SPEC = json.loads((CONFIG).read_text())
-DATA = REPO_ROOT / '02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2/outputs'
+DATA = REPO_ROOT / 'data/modeling_outputs'
 ID = "analysis_active_moiety_id"
 
 

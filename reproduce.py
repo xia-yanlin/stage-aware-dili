@@ -6,18 +6,19 @@ import pandas as pd
 from catboost import CatBoostClassifier
 
 ROOT=Path(__file__).resolve().parent
-MAIN=ROOT/'02_REPRODUCIBILITY_PROJECT/work/cohort_812_264_full_feature_upgrade_v2'
+DATA=ROOT/'data/modeling_outputs'
+SRC=ROOT/'src/modeling'
 ID='analysis_active_moiety_id'
 
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--out',required=True,type=Path);a=ap.parse_args()
  out=a.out.resolve();out.mkdir(parents=True,exist_ok=False)
  checks={}
- data=MAIN/'outputs';work=out/'rebuilt';work.mkdir()
+ data=DATA;work=out/'rebuilt';work.mkdir()
  for cohort in ['source','target']:
   for suffix in ['strict_snapshot_analysis','strict_snapshot_quarter_panel','report_context_features','report_context_quarter_panel']:
    name=f'{cohort}_{suffix}.parquet';shutil.copy2(data/name,work/name)
- spec=importlib.util.spec_from_file_location('feature_builder',MAIN/'scripts/build_feature_matrices.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.OUTPUT=work;m.main()
+ spec=importlib.util.spec_from_file_location('feature_builder',SRC/'build_feature_matrices.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.OUTPUT=work;m.main()
  for cohort in ['source','target']:
   frozen=pd.read_parquet(data/f'{cohort}_feature_matrix.parquet');rebuilt=pd.read_parquet(work/f'{cohort}_feature_matrix.parquet')
   pd.testing.assert_frame_equal(frozen,rebuilt,check_exact=False,rtol=1e-12,atol=1e-12);checks[cohort+'_feature_rebuild']=True
@@ -51,7 +52,7 @@ def main():
  result=target[[ID]].copy()
  for i in range(3):result[f'probability_state_{i}']=p[:,i]
  result.to_csv(out/'regenerated_target_predictions.csv',index=False)
- subprocess.run([sys.executable,str(ROOT/'companion/run_checks.py'),'--out',str(out/'companion_results')],check=True)
+ subprocess.run([sys.executable,str(ROOT/'src/evidence_export/run_checks.py'),'--out',str(out/'companion_results')],check=True)
  report={'all_pass':all(checks.values()),'checks':checks,'rps':rps,'review':review,'native_prediction_max_difference':gap,'estimated_target_prior':q.tolist(),'python':sys.version,'scope':'Aggregate-feature rebuild, saved-model inference, sensitivity replay, metric and evidence export; no fresh model fitting.'}
  (out/'verification.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
  if not report['all_pass']:raise AssertionError([k for k,v in checks.items() if not v])
